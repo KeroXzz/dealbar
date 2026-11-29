@@ -8,162 +8,6 @@
   4
  ],
  "vs": {
-  "2834292": {
-   "id": "2834292",
-   "raw": "651° - Bosch Professional 12V System Akku Schlagbohrschrauber GSB 12V-15 (ohne Akku/ Ladegerät) (Prime)",
-   "title": "Bosch Professional 12V System Akku Schlagbohrschrauber GSB 12V-15",
-   "grad": 651,
-   "price": 54.99,
-   "cat": "Garten & Baumarkt",
-   "hints": [],
-   "pub": 1795764185.0,
-   "quelle": "https://www.mydealz.de/deals/bosch-professional-12v-system-akku-schlagbohrschrauber-gsb-12v-15-ohne-akku-ladegerat-prime-2834292",
-   "marke": "Bosch",
-   "asin": "B0071T3MOO",
-   "link": "https://www.amazon.de/dp/B0071T3MOO",
-   "t": 1795798812.5471268,
-   "state": "",
-   "list": 85,
-   "ids": [
-    "2834292",
-    "2833295",
-    "2872696",
-    "2883380",
-    "2883755",
-    "2882618"
-   ],
-   "label": "18:00"
-  },
-  "2833295": {
-   "id": "2833295",
-   "raw": "372° - [Prime] UGREEN USB C • Ladegerät 65W • PD Netzteil 3-Port Charger • Adapter PPS • 45W Schnellladegerät kompatibel",
-   "title": "UGREEN USB C • Ladegerät 65W • PD Netzteil 3-Port Charger • Adapter",
-   "grad": 372,
-   "price": 15.15,
-   "cat": "Technik",
-   "hints": [],
-   "pub": 1795764227.0,
-   "quelle": "https://www.mydealz.de/deals/prime-ugreen-usb-c-ladegerat-65w-pd-netzteil-3-port-charger-adapter-pps-45w-schnellladegerat-kompatibel-2833295",
-   "marke": "Ugreen",
-   "asin": "B09P647HJP",
-   "link": "https://www.amazon.de/dp/B09P647HJP",
-   "t": 1795798812.5471268,
-   "state": "",
-   "list": 85,
-   "ids": [
-    "2834292",
-    "2833295",
-    "2872696",
-    "2883380",
-    "2883755",
-    "2882618"
-   ],
-   "label": "18:00"
-  },
-  "2872696": {
-   "id": "2872696",
-   "raw": "352° - Black Friday Deal: s.Oliver Doublesoft Kuscheldecke 150x200cm | versch. Farben verfügbar (u.a. Rot, Rosa, Grün, Türkis, Grau, Beige) (Prime)",
-   "title": "Black Friday s.Oliver Doublesoft Kuscheldecke 150x200cm",
-   "grad": 352,
-   "price": 24.99,
-   "cat": "Haushalt",
-   "hints": [],
-   "pub": 1795784173.0,
-   "quelle": "https://www.mydealz.de/deals/black-friday-deal-soliver-doublesoft-kuscheldecke-150x200cm-versch-farben-verfugbar-ua-rot-rosa-grun-turkis-grau-beige-prime-2872696",
-   "marke": "s.Oliver",
-   "asin": "B08B8WR27G",
-   "link": "https://www.amazon.de/dp/B08B8WR27G",
-   "t": 1795798812.5471268,
-   "state": "",
-   "list": 85,
-   "ids": [
-    "2834292",
-    "2833295",
-    "2872696",
-    "2883380",
-    "2883755",
-    "2882618"
-   ],
-   "label": "18:00"
-  },
-  "2883380": {
-   "id": "2883380",
-   "raw": "230° - [Amazon Black Friday Deal] Google Pixel 11 Pistachio - 512GB -Smartphone ohne SIM-Lock - 10Fach Payback möglich",
-   "title": "Google Pixel 11 Pistachio",
-   "grad": 230,
-   "price": 699.0,
-   "cat": "Technik",
-   "hints": [],
-   "pub": 1795767373.0,
-   "quelle": "https://www.mydealz.de/deals/amazon-google-pixel-11-smartphone-ohne-sim-lock-obsidian-256gb-10-fach-payback-moglich-2883380",
-   "marke": "Google",
-   "asin": "B0H62VGK55",
-   "link": "https://www.amazon.de/dp/B0H62VGK55",
-   "t": 1795798812.5471268,
-   "state": "",
-   "list": 85,
-   "ids": [
-    "2834292",
-    "2833295",
-    "2872696",
-    "2883380",
-    "2883755",
-    "2882618"
-   ],
-   "label": "18:00"
-  },
-  "2883755": {
-   "id": "2883755",
-   "raw": "216° - Samsonite Neo Flux Spinner Check-in-Koffer, 75 cm",
-   "title": "Samsonite Neo Flux Spinner Check-in-Koffer",
-   "grad": 216,
-   "price": 93.99,
-   "cat": "Mode",
-   "hints": [],
-   "pub": 1795780170.0,
-   "quelle": "https://www.mydealz.de/deals/samsonite-neo-flux-spinner-check-in-koffer-75-cm-2883755",
-   "marke": "Samsonite",
-   "asin": "B0DQ1442XR",
-   "link": "https://www.amazon.de/dp/B0DQ1442XR",
-   "t": 1795798812.5471268,
-   "state": "",
-   "list": 85,
-   "ids": [
-    "2834292",
-    "2833295",
-    "2872696",
-    "2883380",
-    "2883755",
-    "2882618"
-   ],
-   "label": "18:00"
-  },
-  "2882618": {
-   "id": "2882618",
-   "raw": "214° - Levi's Herren Jeanshose 505 mit Reißverschluss, Regular Fit (verschiedene Größen)",
-   "title": "Levi's Herren Jeanshose 505 mit Reißverschluss",
-   "grad": 214,
-   "price": 44.95,
-   "cat": "Mode",
-   "hints": [],
-   "pub": 1795781583.0,
-   "quelle": "https://www.mydealz.de/deals/levis-herren-jeanshose-505-mit-reissverschluss-regular-fit-verschiedene-grossen-2882618",
-   "marke": "Levi's",
-   "asin": "B0G35BRLTM",
-   "link": "https://www.amazon.de/dp/B0G35BRLTM",
-   "t": 1795798812.5471268,
-   "state": "",
-   "list": 85,
-   "ids": [
-    "2834292",
-    "2833295",
-    "2872696",
-    "2883380",
-    "2883755",
-    "2882618"
-   ],
-   "label": "18:00"
-  },
   "2884426": {
    "id": "2884426",
    "raw": "283° - (Amazon Kindle, Thalia, Apple) Cherringham - Mord in eisiger Nacht: Landluft kann tödlich sein | abgeschlossener Fall | eBook | 4,3*>400",
@@ -633,6 +477,162 @@
     "2884995"
    ],
    "label": "08:00"
+  },
+  "2860639": {
+   "id": "2860639",
+   "raw": "457° - Hasbro Das Spiel des Lebens – Familienspiel für 2–4 Spieler ab 8 Jahren (mit Drehrad, Spielgeld, Karten & bunten Stiften) | Prime",
+   "title": "Hasbro Das Spiel des Lebens",
+   "grad": 457,
+   "price": 12.92,
+   "cat": null,
+   "hints": [],
+   "pub": 1795960419.0,
+   "quelle": "https://www.mydealz.de/deals/hasbro-das-spiel-des-lebens-familienspiel-fur-2-4-spieler-ab-8-jahren-mit-drehrad-spielgeld-karten-bunten-stiften-prime-2860639",
+   "marke": "Hasbro",
+   "asin": "B08JCY1H3S",
+   "link": "https://www.amazon.de/dp/B08JCY1H3S",
+   "t": 1795971625.3197844,
+   "state": "",
+   "list": 91,
+   "ids": [
+    "2860639",
+    "2885252",
+    "2885244",
+    "2885234",
+    "2885105",
+    "2885310"
+   ],
+   "label": "18:00"
+  },
+  "2885252": {
+   "id": "2885252",
+   "raw": "263° - (Prime) Philips Haarschneider Series 9000, digitale Touch-Steuerung, Titanklingen, 400 Längeneinstell., 120 min kabell. Betrieb, HC9450/15",
+   "title": "Philips Haarschneider Series 9000",
+   "grad": 263,
+   "price": 34.99,
+   "cat": "Beauty & Pflege",
+   "hints": [],
+   "pub": 1795947332.0,
+   "quelle": "https://www.mydealz.de/deals/philips-haarschneider-series-9000-digitale-touch-steuerung-titanklingen-400-langeneinstellungen-120-min-kabelloser-betrieb-hc945015-2885252",
+   "marke": "Philips",
+   "asin": "B00S3NPM6S",
+   "link": "https://www.amazon.de/dp/B00S3NPM6S",
+   "t": 1795971625.3197844,
+   "state": "",
+   "list": 91,
+   "ids": [
+    "2860639",
+    "2885252",
+    "2885244",
+    "2885234",
+    "2885105",
+    "2885310"
+   ],
+   "label": "18:00"
+  },
+  "2885244": {
+   "id": "2885244",
+   "raw": "210° - WMF Profi Bratpfannen-Set 24+28 cm Induktion, Edelstahlpfanne unbeschichtet, Cromargan Edelstahl, backofenfest",
+   "title": "WMF Profi Bratpfannen-Set 24+28 cm Induktion",
+   "grad": 210,
+   "price": 59.99,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1795947061.0,
+   "quelle": "https://www.mydealz.de/deals/wmf-profi-bratpfannen-set-2428-cm-induktion-edelstahlpfanne-unbeschichtet-cromargan-edelstahl-backofenfest-2885244",
+   "marke": "WMF",
+   "asin": "B0H7XKP1X6",
+   "link": "https://www.amazon.de/dp/B0H7XKP1X6",
+   "t": 1795971625.3197844,
+   "state": "",
+   "list": 91,
+   "ids": [
+    "2860639",
+    "2885252",
+    "2885244",
+    "2885234",
+    "2885105",
+    "2885310"
+   ],
+   "label": "18:00"
+  },
+  "2885234": {
+   "id": "2885234",
+   "raw": "199° - SteelSeries Arctis Nova Pro – Gaming-Headset mit GameDAC Gen 2 für Xbox, PC & PlayStation",
+   "title": "SteelSeries Arctis Nova Pro",
+   "grad": 199,
+   "price": 117.99,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1795947340.0,
+   "quelle": "https://www.mydealz.de/deals/steelseries-arctis-nova-pro-wireless-gaming-headset-mit-gamedac-gen-2-fur-xbox-pc-playstation-2885234",
+   "marke": "SteelSeries",
+   "asin": "B09ZLS5L29",
+   "link": "https://www.amazon.de/dp/B09ZLS5L29",
+   "t": 1795971625.3197844,
+   "state": "",
+   "list": 91,
+   "ids": [
+    "2860639",
+    "2885252",
+    "2885244",
+    "2885234",
+    "2885105",
+    "2885310"
+   ],
+   "label": "18:00"
+  },
+  "2885105": {
+   "id": "2885105",
+   "raw": "183° - ASUS TUF GAMING B650-PLUS Mainboard Sockel AMD AM5",
+   "title": "ASUS TUF GAMING B650-PLUS Mainboard Sockel AMD AM5",
+   "grad": 183,
+   "price": 105.0,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1795938690.0,
+   "quelle": "https://www.mydealz.de/deals/asus-tuf-gaming-b650-plus-mainboard-sockel-amd-am5-2885105",
+   "marke": "Asus",
+   "asin": "B0BHHY3M7L",
+   "link": "https://www.amazon.de/dp/B0BHHY3M7L",
+   "t": 1795971625.3197844,
+   "state": "",
+   "list": 91,
+   "ids": [
+    "2860639",
+    "2885252",
+    "2885244",
+    "2885234",
+    "2885105",
+    "2885310"
+   ],
+   "label": "18:00"
+  },
+  "2885310": {
+   "id": "2885310",
+   "raw": "177° - Sid Meier's Civilization VII (Code in the Box) - Nintendo Switch 2 | Amazon Prime",
+   "title": "Sid Meier's Civilization VII",
+   "grad": 177,
+   "price": 19.99,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1795952556.0,
+   "quelle": "https://www.mydealz.de/deals/sid-meiers-civilization-vii-code-in-the-box-nintendo-switch-2-amazon-prime-2885310",
+   "marke": "Nintendo",
+   "asin": "B0F83RQT6B",
+   "link": "https://www.amazon.de/dp/B0F83RQT6B",
+   "t": 1795971625.3197844,
+   "state": "",
+   "list": 91,
+   "ids": [
+    "2860639",
+    "2885252",
+    "2885244",
+    "2885234",
+    "2885105",
+    "2885310"
+   ],
+   "label": "18:00"
   }
  },
  "vs_seen": [
@@ -817,22 +817,17 @@
   "2881101",
   "2884981",
   "2884939",
-  "2884995"
+  "2884995",
+  "2860639",
+  "2885252",
+  "2885244",
+  "2885234",
+  "2885105",
+  "2885310"
  ],
- "vs_slot": "2026-11-29 08:00",
- "vs_poll": 1795956470.151348,
+ "vs_slot": "2026-11-29 18:00",
+ "vs_poll": 1795976435.755487,
  "vs_pool": {
-  "2883314": {
-   "id": "2883314",
-   "raw": "115° - Menz Premium Weihnachtsbaum künstlich 200 cm",
-   "title": "Menz Premium Weihnachtsbaum künstlich 200 cm",
-   "grad": 115,
-   "price": 66.0,
-   "cat": "Haushalt",
-   "hints": [],
-   "pub": 1795849586.0,
-   "quelle": "https://www.mydealz.de/deals/menz-premium-weihnachtsbaum-kunstlich-200-cm-2883314"
-  },
   "2883364": {
    "id": "2883364",
    "raw": "116° - Schiesser Schlafanzug, Pyjama, langarm - Prime",
@@ -843,17 +838,6 @@
    "hints": [],
    "pub": 1795853481.0,
    "quelle": "https://www.mydealz.de/deals/schiesser-schlafanzug-pyjama-langarm-2883364"
-  },
-  "2883507": {
-   "id": "2883507",
-   "raw": "113° - MSI MAG 272FDE Gaming-Monitor, 27 Zoll, Full HD, Rapid IPS, 200 Hz für 99€ [Amazon/Prime]",
-   "title": "MSI MAG 272FDE Gaming-Monitor",
-   "grad": 113,
-   "price": 99.0,
-   "cat": "Technik",
-   "hints": [],
-   "pub": 1795851905.0,
-   "quelle": "https://www.mydealz.de/deals/msi-mag-272fde-gaming-monitor-27-zoll-full-hd-rapid-ips-200-hz-fur-99eur-amazonprime-2883507"
   },
   "2883549": {
    "id": "2883549",
@@ -887,17 +871,6 @@
    "hints": [],
    "pub": 1795861284.0,
    "quelle": "https://www.mydealz.de/deals/baseus-enerfill-fm21-qi2-25w-powerbank-10000-mah-45w-gan-ladegerat-gratis-fur-3733-eur-versand-ohne-eile-i-prime-2884019"
-  },
-  "2884106": {
-   "id": "2884106",
-   "raw": "108° - Sailor Moon - Staffel 1 - Gesamtausgabe - Steelbook - [Blu-ray] Limited Edition | Prime",
-   "title": "Sailor Moon Staffel 1",
-   "grad": 108,
-   "price": 48.26,
-   "cat": "Sport & Freizeit",
-   "hints": [],
-   "pub": 1795846066.0,
-   "quelle": "https://www.mydealz.de/deals/sailor-moon-staffel-1-gesamtausgabe-steelbook-blu-ray-limited-edition-prime-2884106"
   },
   "2884090": {
    "id": "2884090",
@@ -954,61 +927,6 @@
    "pub": 1795854357.0,
    "quelle": "https://www.mydealz.de/deals/sunday-natural-magnesium-komplex-240-kapseln-400mg-pro-tag-aus-7-verbindungen-2884384"
   },
-  "2884383": {
-   "id": "2884383",
-   "raw": "103° - LEGO Technic Porsche 911 GT3 R REXY AO Racing Rennwagen 42224",
-   "title": "LEGO Technic Porsche 911 GT3 R REXY AO Racing Rennwagen 42224",
-   "grad": 103,
-   "price": 84.99,
-   "cat": null,
-   "hints": [],
-   "pub": 1795828361.0,
-   "quelle": "https://www.mydealz.de/deals/lego-technic-porsche-911-gt3-r-rexy-ao-racing-rennwagen-42224-2884383"
-  },
-  "2884378": {
-   "id": "2884378",
-   "raw": "128° - Grupo Erik Der Herr der Ringe LED Lampe Deko | Stimmungslicht Schreibtisch Nachttischlampe - Offizieller Der Herr der Ringe | Prime",
-   "title": "Grupo Erik Der Herr der Ringe LED Lampe Deko",
-   "grad": 128,
-   "price": 37.99,
-   "cat": "Haushalt",
-   "hints": [],
-   "pub": 1795843285.0,
-   "quelle": "https://www.mydealz.de/deals/grupo-erik-der-herr-der-ringe-led-lampe-deko-stimmungslicht-schreibtisch-nachttischlampe-offizieller-der-herr-der-ringe-prime-2884378"
-  },
-  "2884376": {
-   "id": "2884376",
-   "raw": "118° - LEGO Speed Champions 77253 Bugatti Vision GT Hypersportwagen @Prime",
-   "title": "LEGO Speed Champions 77253 Bugatti Vision GT Hypersportwagen @",
-   "grad": 118,
-   "price": 15.99,
-   "cat": null,
-   "hints": [],
-   "pub": 1795848295.0,
-   "quelle": "https://www.mydealz.de/deals/lego-speed-champions-77253-bugatti-vision-gt-hypersportwagen-at-prime-2884376"
-  },
-  "2884360": {
-   "id": "2884360",
-   "raw": "108° - Chernobyl (4K Ultra-HD) - Limited Collector's Mediabook LTD. / Amazon",
-   "title": "Chernobyl (4K Ultra-HD)",
-   "grad": 108,
-   "price": 53.2,
-   "cat": "Sport & Freizeit",
-   "hints": [],
-   "pub": 1795847257.0,
-   "quelle": "https://www.mydealz.de/deals/chernobyl-4k-ultra-hd-limited-collectors-mediabook-ltd-amazon-black-friday-2884360"
-  },
-  "2884407": {
-   "id": "2884407",
-   "raw": "127° - Dr. Oetker Knusper-Häuschen, Lebkuchenhaus und Dekorierset zum Basteln und Verzieren für die Weihnachtszeit- 1 x 403 g (Prime)",
-   "title": "Dr. Oetker Knusper-Häuschen",
-   "grad": 127,
-   "price": 7.41,
-   "cat": "Haushalt",
-   "hints": [],
-   "pub": 1795846126.0,
-   "quelle": "https://www.mydealz.de/deals/dr-oetker-knusper-hauschen-lebkuchenhaus-und-dekorierset-zum-basteln-und-verzieren-fur-die-weihnachtszeit-1-x-403-g-prime-2884407"
-  },
   "2884404": {
    "id": "2884404",
    "raw": "106° - [Prime] Mattel SOS Affenalarm / Tumblin' Monkeys Kinderspiel (Geschicklichkeitsspiel ab 5 Jahren, 2–4 Spieler)",
@@ -1020,17 +938,6 @@
    "pub": 1795884920.0,
    "quelle": "https://www.mydealz.de/deals/prime-mattel-sos-affenalarm-tumblin-monkeys-kinderspiel-geschicklichkeitsspiel-ab-5-jahren-2-4-spieler-2884404"
   },
-  "2884402": {
-   "id": "2884402",
-   "raw": "110° - [Prime] Theo Klein 6941 Miele Kinder-Waschmaschine (Spielzeug-Waschmaschine mit 4 Programmen und Originalgeräuschen, ab 3 Jahren)",
-   "title": "Theo Klein 6941 Miele Kinder-Waschmaschine",
-   "grad": 110,
-   "price": 33.99,
-   "cat": null,
-   "hints": [],
-   "pub": 1795848223.0,
-   "quelle": "https://www.mydealz.de/deals/prime-theo-klein-6941-miele-kinder-waschmaschine-spielzeug-waschmaschine-mit-4-programmen-und-originalgerauschen-ab-3-jahren-2884402"
-  },
   "2884401": {
    "id": "2884401",
    "raw": "111° - Kesser Weihnachtsbaum künstlich, unglaublich Realistisch - 120cm",
@@ -1041,30 +948,6 @@
    "hints": [],
    "pub": 1795888114.0,
    "quelle": "https://www.mydealz.de/deals/kesser-weihnachtsbaum-kunstlich-unglaublich-realistisch-120cm-2884401"
-  },
-  "2884397": {
-   "id": "2884397",
-   "raw": "165° - Bosch Aerotwin A621S Front Scheibenwischer-Set 650/500 mm für Tesla Model Y - Spar Abo ab 16,45 - Prime erforderlich 3397014621",
-   "title": "Bosch Aerotwin A621S Front Scheibenwischer-Set 650/500 mm für Tesla",
-   "grad": 165,
-   "price": 17.32,
-   "cat": "Garten & Baumarkt",
-   "hints": [
-    "nur im Spar-Abo"
-   ],
-   "pub": 1795827588.0,
-   "quelle": "https://www.mydealz.de/deals/bosch-aerotwin-a621s-front-scheibenwischer-set-650500-mm-fur-tesla-model-y-spar-abo-ab-1645-prime-erforderlich-3397014621-2884397"
-  },
-  "2884387": {
-   "id": "2884387",
-   "raw": "114° - Hyte THICC Q60 AiO-Wasserkühler (288x120x52mm, 2x 120mm PWM-Lüfter, 5\"-Display mit 720x1280, 6J Garantie)",
-   "title": "Hyte THICC Q60 AiO-Wasserkühler",
-   "grad": 114,
-   "price": 57.88,
-   "cat": "Technik",
-   "hints": [],
-   "pub": 1795847312.0,
-   "quelle": "https://www.mydealz.de/deals/hyte-thicc-q60-aio-wasserkuhler-288x120x52mm-2x-120mm-pwm-lufter-5-display-mit-720x1280-6j-garantie-2884387"
   },
   "2884422": {
    "id": "2884422",
@@ -1099,17 +982,6 @@
    "pub": 1795872526.0,
    "quelle": "https://www.mydealz.de/deals/playmobil-porsche-carrera-gt-71859-2884416"
   },
-  "2884413": {
-   "id": "2884413",
-   "raw": "140° - PLAYMOBIL | Mercedes‑Benz 300 SL | 72238 - Prime",
-   "title": "PLAYMOBIL Mercedes‑Benz 300 SL",
-   "grad": 140,
-   "price": 17.99,
-   "cat": null,
-   "hints": [],
-   "pub": 1795847365.0,
-   "quelle": "https://www.mydealz.de/deals/playmobil-mercedesbenz-300-sl-72238-2884413"
-  },
   "2884456": {
    "id": "2884456",
    "raw": "133° - Wera Zyklop Pocket Set 2, Knarren Satz, 17-teilig",
@@ -1132,72 +1004,6 @@
    "pub": 1795876002.0,
    "quelle": "https://www.mydealz.de/deals/ron-barcelo-anejo-rum-07-l-2884464"
   },
-  "2884467": {
-   "id": "2884467",
-   "raw": "VARTA Batterien AAA, 20 Stück (16+4), Longlife Power, Alkaline, 1,5 V",
-   "title": "VARTA Batterien AAA",
-   "grad": 0,
-   "price": 6.81,
-   "cat": "Technik",
-   "hints": [],
-   "pub": 1795829179.0,
-   "quelle": "https://www.mydealz.de/deals/varta-batterien-aaa-20-stuck-164-longlife-power-alkaline-15-v-2884467"
-  },
-  "2884465": {
-   "id": "2884465",
-   "raw": "Segway-Ninebot F2 Pro D II, E-Scooter",
-   "title": "Segway-Ninebot F2 Pro D II",
-   "grad": 0,
-   "price": 419.0,
-   "cat": "Sport & Freizeit",
-   "hints": [],
-   "pub": 1795829023.0,
-   "quelle": "https://www.mydealz.de/deals/segway-ninebot-f2-pro-d-ii-e-scooter-2884465"
-  },
-  "2884470": {
-   "id": "2884470",
-   "raw": "Amazon Basics Edelstahl-Bratpfanne mit Antihaftbeschichtung - induktionsgeeignet, mit bequemem Griff - 28 cm",
-   "title": "Basics Edelstahl-Bratpfanne mit Antihaftbeschichtung",
-   "grad": 0,
-   "price": 17.59,
-   "cat": "Haushalt",
-   "hints": [],
-   "pub": 1795829644.0,
-   "quelle": "https://www.mydealz.de/deals/sammelkartenspiel-top-trainer-box-30-jahre-2884470"
-  },
-  "2884469": {
-   "id": "2884469",
-   "raw": "adidas Men's Terrex Anylander Mid Wanderschuh",
-   "title": "adidas Men's Terrex Anylander Mid Wanderschuh",
-   "grad": 0,
-   "price": 45.3,
-   "cat": "Sport & Freizeit",
-   "hints": [],
-   "pub": 1795829618.0,
-   "quelle": "https://www.mydealz.de/deals/adidas-mens-terrex-anylander-mid-wanderschuh-2884469"
-  },
-  "2884480": {
-   "id": "2884480",
-   "raw": "Kindle (11. Generation) – 2024 - generalüberholt",
-   "title": "Kindle (11. Generation)",
-   "grad": 0,
-   "price": 76.99,
-   "cat": "Technik",
-   "hints": [],
-   "pub": 1795839546.0,
-   "quelle": "https://www.mydealz.de/deals/kindle-11-generation-2024-generaluberholt-2884480"
-  },
-  "2884486": {
-   "id": "2884486",
-   "raw": "Astro Bot (PS5)",
-   "title": "Astro Bot (PS5)",
-   "grad": 0,
-   "price": 29.99,
-   "cat": "Gaming",
-   "hints": [],
-   "pub": 1795842871.0,
-   "quelle": "https://www.mydealz.de/deals/astro-bot-ps5-2884486"
-  },
   "2884485": {
    "id": "2884485",
    "raw": "134° - Apple MacBook Pro 14,2\" 2026, M5 Pro 15-Core CPU / 16-Core GPU, 24GB RAM, 2TB SSD, 120 Hz, Space Schwarz [Eff. 2438€, 8fach Payback]",
@@ -1208,17 +1014,6 @@
    "hints": [],
    "pub": 1795859028.0,
    "quelle": "https://www.mydealz.de/deals/apple-macbook-pro-142-2026-m5-pro-15-core-cpu-16-core-gpu-24gb-ram-2tb-ssd-120-hz-space-schwarz-eff-2438eur-8fach-payback-2884485"
-  },
-  "2884494": {
-   "id": "2884494",
-   "raw": "Preisfehler - DDR5 32GB Einzelmodul",
-   "title": "DDR5 32GB Einzelmodul",
-   "grad": 0,
-   "price": 172.05,
-   "cat": "Technik",
-   "hints": [],
-   "pub": 1795845313.0,
-   "quelle": "https://www.mydealz.de/deals/preisfehler-ddr5-32gb-einzelmodul-2884494"
   },
   "2884491": {
    "id": "2884491",
@@ -1244,28 +1039,6 @@
    "pub": 1795856489.0,
    "quelle": "https://www.mydealz.de/deals/amazon-prime-falke-tk2-cool-wandersocken-44-45-und-46-48-2884488"
   },
-  "2884459": {
-   "id": "2884459",
-   "raw": "Tommy Jeans TJM Classic Runner Schuhe (Prime)",
-   "title": "Tommy Jeans TJM Classic Runner Schuhe",
-   "grad": 0,
-   "price": 26.95,
-   "cat": "Mode",
-   "hints": [],
-   "pub": 1795846979.0,
-   "quelle": "https://www.mydealz.de/deals/tommy-jeans-tjm-classic-runner-schuhe-2884459"
-  },
-  "2884454": {
-   "id": "2884454",
-   "raw": "[BF] Volksshake Veganes Bio Proteinpulver 23,99€/kg, 77g Protein / 100g, vollwertiges Aminosäurenprofil ohne Soja (Prime)",
-   "title": "Volksshake Veganes Bio Proteinpulver /kg",
-   "grad": 0,
-   "price": 23.99,
-   "cat": "Sport & Freizeit",
-   "hints": [],
-   "pub": 1795846772.0,
-   "quelle": "https://www.mydealz.de/deals/bf-volksshake-veganes-bio-proteinpulver-2399eurkg-77g-protein-100g-vollwertiges-aminosaurenprofil-ohne-soja-2884454"
-  },
   "2884505": {
    "id": "2884505",
    "raw": "109° - JURA ONO Kaffeemaschine | Amazon/Joybuy",
@@ -1277,43 +1050,6 @@
    "pub": 1795887504.0,
    "quelle": "https://www.mydealz.de/deals/jura-ono-kaffeemaschine-amazonjoybuy-2884505"
   },
-  "2884504": {
-   "id": "2884504",
-   "raw": "Django Unchained (2012) - HD Kauffilm - Tarantino - IMDb 8,5 | Blu-ray | Amazon Prime",
-   "title": "Django Unchained",
-   "grad": 0,
-   "price": 6.4,
-   "cat": "Sport & Freizeit",
-   "hints": [],
-   "pub": 1795846666.0,
-   "quelle": "https://www.mydealz.de/deals/django-unchained-2012-hd-kauffilm-tarantino-imdb-85-blu-ray-amazon-prime-2884504"
-  },
-  "2884502": {
-   "id": "2884502",
-   "raw": "126° - ABTEI Wundheil Zinksalbe - antibakterielle Wundcreme & Heilsalbe - 75 ml (Prime Spar-Abo)",
-   "title": "ABTEI Wundheil Zinksalbe",
-   "grad": 126,
-   "price": 2.74,
-   "cat": "Beauty & Pflege",
-   "hints": [
-    "nur im Spar-Abo"
-   ],
-   "pub": 1795850939.0,
-   "quelle": "https://www.mydealz.de/deals/abtei-wundheil-zinksalbe-antibakterielle-wundcreme-heilsalbe-75-ml-prime-spar-abo-2884502"
-  },
-  "2884501": {
-   "id": "2884501",
-   "raw": "[Amazon] 30x Lavazza Ristretto Kaffee Kapseln (Nespresso kompatibel) im Spar-Abo für 0,21€ / Kapsel",
-   "title": "30x Lavazza Ristretto Kaffee Kapseln",
-   "grad": 0,
-   "price": 6.28,
-   "cat": "Haushalt",
-   "hints": [
-    "nur im Spar-Abo"
-   ],
-   "pub": 1795846475.0,
-   "quelle": "https://www.mydealz.de/deals/amazon-30x-lavazza-ristretto-kaffee-kapseln-nespresso-kompatibel-im-spar-abo-fur-021eur-kapsel-2884501"
-  },
   "2884500": {
    "id": "2884500",
    "raw": "101° - Pulp Fiction (1994) * by Quentin Tarantino * 1 Oscar * IMDb 8,8/10 * Travolta & Samuel L. Jackson * Blu-ray * Prime",
@@ -1324,17 +1060,6 @@
    "hints": [],
    "pub": 1795867335.0,
    "quelle": "https://www.mydealz.de/deals/pulp-fiction-1994-by-quentin-tarantino-1-oscar-imdb-8810-travolta-samuel-l-jackson-blu-ray-prime-2884500"
-  },
-  "2884497": {
-   "id": "2884497",
-   "raw": "262° - [Prime/Sparabo] PFANDFEHLER: Guinness Draught EINWEG 4x0,44 L Dose (effektiv 0,81 € / Dose)",
-   "title": "PFANDFEHLER: Guinness Draught EINWEG 4x0",
-   "grad": 262,
-   "price": 4.99,
-   "cat": "Haushalt",
-   "hints": [],
-   "pub": 1795849027.0,
-   "quelle": "https://www.mydealz.de/deals/primesparabo-pfandfehler-guinness-draught-einweg-4x044-l-dose-effektiv-081-eur-dose-2884497"
   },
   "2884496": {
    "id": "2884496",
@@ -1348,17 +1073,6 @@
    ],
    "pub": 1795854616.0,
    "quelle": "https://www.mydealz.de/deals/tesafilm-transparent-klebeband-10-m-x-19-mm-8-rollen-prime-spar-abo-2884496"
-  },
-  "2884527": {
-   "id": "2884527",
-   "raw": "Fantomas - Trilogie * Louis de Funès (3x Blu-Ray) Amazon Prime",
-   "title": "Fantomas Trilogie * Louis de Funès",
-   "grad": 0,
-   "price": 23.07,
-   "cat": "Sport & Freizeit",
-   "hints": [],
-   "pub": 1795848903.0,
-   "quelle": "https://www.mydealz.de/deals/fantomas-trilogie-louis-de-funes-3x-blu-ray-amazon-prime-2884527"
   },
   "2884523": {
    "id": "2884523",
@@ -1393,50 +1107,6 @@
    "pub": 1795854736.0,
    "quelle": "https://www.mydealz.de/deals/rosle-95610-schlagbesen-27-cm-hochwertiger-schneebesen-mit-massivem-rundgriff-und-aufhangeose-silbern-2884521"
   },
-  "2884517": {
-   "id": "2884517",
-   "raw": "Person of Interest - Komplette Serie - Blu-ray (OV Ton) ~43,90€ | Stanley Kubrick - Collection 4K Blu (inkl. Full Metal Jacket, 2001 ~40,46€",
-   "title": "Person of Interest",
-   "grad": 0,
-   "price": 43.9,
-   "cat": "Sport & Freizeit",
-   "hints": [],
-   "pub": 1795847782.0,
-   "quelle": "https://www.mydealz.de/deals/person-of-interest-komplette-serie-blu-ray-ov-ton-4390eur-stanley-kubrick-collection-4k-blu-inkl-full-metal-jacket-2001-4046eur-2884517"
-  },
-  "2884515": {
-   "id": "2884515",
-   "raw": "155° - (Amazon Prime / Sparabo) Victorinox Ypso Sparschäler",
-   "title": "Victorinox Ypso Sparschäler",
-   "grad": 155,
-   "price": 3.72,
-   "cat": "Haushalt",
-   "hints": [],
-   "pub": 1795852168.0,
-   "quelle": "https://www.mydealz.de/deals/amazon-prime-sparabo-victorinox-ypso-sparschaler-2884515"
-  },
-  "2873328": {
-   "id": "2873328",
-   "raw": "611° - Adidas Terrex Anylander Mid Rain.Rdy Gr 39 bis 48 für 53,91€ [Amazon]",
-   "title": "Adidas Terrex Anylander Mid Rain.Rdy Gr 39 bis 48",
-   "grad": 611,
-   "price": 42.66,
-   "cat": "Sport & Freizeit",
-   "hints": [],
-   "pub": 1795849939.0,
-   "quelle": "https://www.mydealz.de/deals/adidas-terrex-anylander-mid-rainrdy-gr-39-bis-48-fur-5391eur-amazon-2873328"
-  },
-  "2849695": {
-   "id": "2849695",
-   "raw": "315° - adidas Wanderschuhe Terrex Anylander Rain.Rdy Gr 40 bis 47 1/3 (PRIME)",
-   "title": "adidas Wanderschuhe Terrex Anylander Rain.Rdy Gr 40 bis 47 1/3",
-   "grad": 315,
-   "price": 41.25,
-   "cat": "Sport & Freizeit",
-   "hints": [],
-   "pub": 1795849903.0,
-   "quelle": "https://www.mydealz.de/deals/adidas-wanderschuhe-terrex-anylander-rainrdy-gr-40-bis-47-13-prime-2849695"
-  },
   "2884546": {
    "id": "2884546",
    "raw": "106° - Tommy Jeans Damen T-Shirt Kurzarm 1XL - Prime",
@@ -1447,17 +1117,6 @@
    "hints": [],
    "pub": 1795876207.0,
    "quelle": "https://www.mydealz.de/deals/tommy-jeans-damen-t-shirt-kurzarm-1xl-prime-2884546"
-  },
-  "2884545": {
-   "id": "2884545",
-   "raw": "358° - WD Red Plus 4 TB NAS WD49EFZZ-SPCPAN0 Interne Festplatte 3,5 Zoll - 5400 U/Min, SATA 6Gb/s 8-fach Payback möglich",
-   "title": "WD Red Plus 4 TB NAS WD49EFZZ-SPCPAN0 Interne Festplatte 3",
-   "grad": 358,
-   "price": 150.99,
-   "cat": "Technik",
-   "hints": [],
-   "pub": 1795851269.0,
-   "quelle": "https://www.mydealz.de/deals/wd-red-plus-4-tb-nas-interne-festplatte-35-zoll-5400-umin-sata-6gbs-2884545"
   },
   "2884543": {
    "id": "2884543",
@@ -1503,61 +1162,6 @@
    "pub": 1795855882.0,
    "quelle": "https://www.mydealz.de/deals/danish-endurance-merino-wandersocken-3-paar-merino-funktionssocken-arbeitssocken-atmungsaktiv-stark-gepolstert-prime-2884534"
   },
-  "2884530": {
-   "id": "2884530",
-   "raw": "[Prime] Play-Doh Zahnarzt Dr. Wackelzahn Knete-Set (Knetset mit 8 Dosen inkl. Karies- und Metallic-Knete und Werkzeugen)",
-   "title": "Play-Doh Zahnarzt Dr. Wackelzahn Knete-Set",
-   "grad": 0,
-   "price": 10.99,
-   "cat": null,
-   "hints": [],
-   "pub": 1795849296.0,
-   "quelle": "https://www.mydealz.de/deals/prime-play-doh-zahnarzt-dr-wackelzahn-knete-set-knetset-mit-8-dosen-inkl-karies-und-metallic-knete-und-werkzeugen-2884530"
-  },
-  "2882863": {
-   "id": "2882863",
-   "raw": "119° - Xiaomi POCO F9 Pro 512/12GB bei Amazon | 2 Jahre Garantie",
-   "title": "Xiaomi POCO F9 Pro 512/12GB bei",
-   "grad": 119,
-   "price": 669.9,
-   "cat": "Technik",
-   "hints": [],
-   "pub": 1795851920.0,
-   "quelle": "https://www.mydealz.de/deals/xiaomi-poco-f9-ultra-51212gb-bei-amazon-2-jahre-garantie-2882863"
-  },
-  "2883100": {
-   "id": "2883100",
-   "raw": "113° - LG OLED83B68LA TV 83 Zoll",
-   "title": "LG OLED83B68LA TV 83 Zoll",
-   "grad": 113,
-   "price": 2099.0,
-   "cat": "Technik",
-   "hints": [],
-   "pub": 1795851914.0,
-   "quelle": "https://www.mydealz.de/deals/lg-oled83b68la-tv-83-zoll-2883100"
-  },
-  "2883145": {
-   "id": "2883145",
-   "raw": "124° - (PRIME) SanDisk 128GB Extreme V30 U3 MicroSD",
-   "title": "SanDisk 128GB Extreme V30 U3 MicroSD",
-   "grad": 124,
-   "price": 24.99,
-   "cat": "Technik",
-   "hints": [],
-   "pub": 1795851910.0,
-   "quelle": "https://www.mydealz.de/deals/prime-sandisk-128gb-extreme-v30-u3-microsd-2883145"
-  },
-  "2883789": {
-   "id": "2883789",
-   "raw": "143° - GIGABYTE X870E AORUS Elite WIFI7 ice",
-   "title": "GIGABYTE X870E AORUS Elite WIFI7 ice",
-   "grad": 143,
-   "price": 219.5,
-   "cat": "Technik",
-   "hints": [],
-   "pub": 1795851902.0,
-   "quelle": "https://www.mydealz.de/deals/gigabyte-x870e-aorus-elite-wifi7-2883789"
-  },
   "2884571": {
    "id": "2884571",
    "raw": "137° - (Prime @Adidas) Adidas Unisex Classic Three Stripes Back To School Backpack - in Crystal/Grey und Sandstone/ Brown -27 Liter",
@@ -1568,17 +1172,6 @@
    "hints": [],
    "pub": 1795857746.0,
    "quelle": "https://www.mydealz.de/deals/prime-at-adidas-adidas-unisex-classic-three-stripes-back-to-school-backpack-in-crystalgrey-und-sandstone-brown-27-liter-2884571"
-  },
-  "2884566": {
-   "id": "2884566",
-   "raw": "IGLOO IH45 Kompressor Kühlbox 43L – 12V & 230V",
-   "title": "IGLOO IH45 Kompressor Kühlbox 43L",
-   "grad": 0,
-   "price": 101.94,
-   "cat": "Haushalt",
-   "hints": [],
-   "pub": 1795852361.0,
-   "quelle": "https://www.mydealz.de/deals/igloo-ih45-kompressor-kuhlbox-43l-12v-230v-2884566"
   },
   "2884557": {
    "id": "2884557",
@@ -1645,17 +1238,6 @@
    "hints": [],
    "pub": 1795853815.0,
    "quelle": "https://www.mydealz.de/deals/microsoft-surface-pro-13-snapdragon-x-elite-16gb-ram-256gb-ssd-2-neuste-11-version-zum-geld-sparen-bei-bedarf-2880501"
-  },
-  "2881107": {
-   "id": "2881107",
-   "raw": "106° - Paladone Xbox Controller Wecker - Offiziell Lizenziertes Microsoft Digital-Schwarz-Uhrwerk mit Datum @ Prime",
-   "title": "Paladone Xbox Controller Wecker",
-   "grad": 106,
-   "price": 17.47,
-   "cat": "Gaming",
-   "hints": [],
-   "pub": 1795853393.0,
-   "quelle": "https://www.mydealz.de/deals/paladone-xbox-controller-wecker-offiziell-lizenziertes-microsoft-digital-schwarz-uhrwerk-mit-datum-at-prime-2881107"
   },
   "2884588": {
    "id": "2884588",
@@ -2861,13 +2443,13 @@
   },
   "2885069": {
    "id": "2885069",
-   "raw": "Rollei Pocket Cam Weiß, Schwarz usw. Vlog Kamera 48MP 1080P Tragbare Vlogging Camera, 180° kippbarer Kamerakopf, 1,69\" Display (Prime)",
+   "raw": "102° - Rollei Pocket Cam Weiß, Schwarz usw. Vlog Kamera 48MP 1080P Tragbare Vlogging Camera, 180° kippbarer Kamerakopf, 1,69\" Display (Prime)",
    "title": "Rollei Pocket Cam Weiß",
-   "grad": 0,
+   "grad": 102,
    "price": 22.0,
    "cat": "Technik",
    "hints": [],
-   "pub": 1795904930.0,
+   "pub": 1795973550.0,
    "quelle": "https://www.mydealz.de/deals/rollei-pocket-cam-weiss-vlog-kamera-48mp-1080p-tragbare-vlogging-camera-180-kippbarer-kamerakopf-169-display-prime-2885069"
   },
   "2885066": {
@@ -2982,13 +2564,13 @@
   },
   "2885096": {
    "id": "2885096",
-   "raw": "Lian Li O11 Vision Compact PC-Gehäuse",
+   "raw": "118° - Lian Li O11 Vision Compact PC-Gehäuse",
    "title": "Lian Li O11 Vision Compact PC-Gehäuse",
-   "grad": 0,
+   "grad": 118,
    "price": 99.99,
    "cat": "Technik",
    "hints": [],
-   "pub": 1795908578.0,
+   "pub": 1795964678.0,
    "quelle": "https://www.mydealz.de/deals/lian-li-o11-vision-compact-pc-gehause-2885096"
   },
   "2885093": {
@@ -3373,20 +2955,20 @@
   },
   "2885206": {
    "id": "2885206",
-   "raw": "Samsonite Attrix Spinner Check-in-Koffer, Braun (Dune) in L",
+   "raw": "101° - Samsonite Attrix Spinner Check-in-Koffer, Braun (Dune) in L",
    "title": "Samsonite Attrix Spinner Check-in-Koffer",
-   "grad": 0,
+   "grad": 101,
    "price": 185.81,
    "cat": "Mode",
    "hints": [],
-   "pub": 1795941649.0,
+   "pub": 1795956999.0,
    "quelle": "https://www.mydealz.de/deals/samsonite-attrix-spinner-check-in-koffer-braun-dune-in-l-2885206"
   },
   "2885169": {
    "id": "2885169",
-   "raw": "109° - Apple iPhone 17 (256 GB) Salbei – 6,3\" Super Retina XDR, A19 Chip & 48-MP-Kamera für 949 € statt 1.099 € (150 € Ersparnis)",
+   "raw": "144° - Apple iPhone 17 (256 GB) Salbei – 6,3\" Super Retina XDR, A19 Chip & 48-MP-Kamera für 949 € statt 1.099 € (150 € Ersparnis)",
    "title": "Apple iPhone 17",
-   "grad": 109,
+   "grad": 144,
    "price": 939.0,
    "cat": "Technik",
    "hints": [],
@@ -3461,24 +3043,24 @@
   },
   "2885215": {
    "id": "2885215",
-   "raw": "Schmidt Spiele 42188 - Die Sendung mit der Maus, Plüschtier, 25 cm, Orange, Braun | Die Sendung mit der Maus | Prime",
+   "raw": "144° - Schmidt Spiele 42188 - Die Sendung mit der Maus, Plüschtier, 25 cm, Orange, Braun | Die Sendung mit der Maus | Prime",
    "title": "Schmidt Spiele 42188",
-   "grad": 0,
+   "grad": 144,
    "price": 9.87,
    "cat": null,
    "hints": [],
-   "pub": 1795942237.0,
+   "pub": 1795957091.0,
    "quelle": "https://www.mydealz.de/deals/schmidt-spiele-42188-die-sendung-mit-der-maus-pluschtier-25-cm-orange-braun-die-sendung-mit-der-maus-prime-2885215"
   },
   "2885208": {
    "id": "2885208",
-   "raw": "Heidsieck & Co Monopole Blue Top Champagner (PRIME) ggf. weniger mit SparAbo",
-   "title": "Heidsieck & Co Monopole Blue Top Champagner ggf. weniger mit",
-   "grad": 0,
+   "raw": "133° - Heidsieck & Co Monopole Blue Top Champagner (PRIME) ggf. weniger mit SparAbo bis zu 21,24 Euro",
+   "title": "Heidsieck & Co Monopole Blue Top Champagner ggf. weniger mit bis zu",
+   "grad": 133,
    "price": 24.99,
    "cat": "Haushalt",
    "hints": [],
-   "pub": 1795941860.0,
+   "pub": 1795965068.0,
    "quelle": "https://www.mydealz.de/deals/heidsieck-co-monopole-blue-top-champagner-prime-2885208"
   },
   "2871163": {
@@ -3538,24 +3120,24 @@
   },
   "2885235": {
    "id": "2885235",
-   "raw": "UGREEN Festplattengehäuse 2,5 Zoll, 6Gbps, USB-C, SATA, werkzeugfrei",
+   "raw": "152° - UGREEN Festplattengehäuse 2,5 Zoll, 6Gbps, USB-C, SATA, werkzeugfrei",
    "title": "UGREEN Festplattengehäuse 2",
-   "grad": 0,
+   "grad": 152,
    "price": 8.53,
    "cat": "Technik",
    "hints": [],
-   "pub": 1795944040.0,
+   "pub": 1795970418.0,
    "quelle": "https://www.mydealz.de/deals/ugreen-festplattengehause-25-zoll-6gbps-usb-c-sata-werkzeugfrei-2885235"
   },
   "2885232": {
    "id": "2885232",
-   "raw": "Amazon Ember QLED – 50 Zoll 4K UHD Smart TV mit Fire TV, Dolby Vision & HDR10+",
+   "raw": "109° - Amazon Ember QLED – 50 Zoll 4K UHD Smart TV mit Fire TV, Dolby Vision & HDR10+",
    "title": "Ember QLED 50 Zoll 4K UHD Smart TV mit Fire TV",
-   "grad": 0,
+   "grad": 109,
    "price": 409.99,
    "cat": "Technik",
    "hints": [],
-   "pub": 1795943904.0,
+   "pub": 1795960433.0,
    "quelle": "https://www.mydealz.de/deals/amazon-ember-qled-50-zoll-4k-uhd-smart-tv-mit-fire-tv-dolby-vision-hdr10-2885232"
   },
   "2885228": {
@@ -3582,13 +3164,13 @@
   },
   "2885274": {
    "id": "2885274",
-   "raw": "Kikkoman 1 Liter (prime)",
+   "raw": "132° - Kikkoman 1 Liter (prime)",
    "title": "Kikkoman 1 Liter",
-   "grad": 0,
+   "grad": 132,
    "price": 7.89,
    "cat": "Haushalt",
    "hints": [],
-   "pub": 1795947087.0,
+   "pub": 1795960840.0,
    "quelle": "https://www.mydealz.de/deals/im-januar-gab-es-den-letzten-deal-hier-zum-ahnlichen-preis-2885274"
   },
   "2885273": {
@@ -3626,13 +3208,13 @@
   },
   "2885258": {
    "id": "2885258",
-   "raw": "MSI MAG A1000GLS PCIE5 -1000W 80 Plus Gold Netzteil",
+   "raw": "127° - MSI MAG A1000GLS PCIE5 -1000W 80 Plus Gold Netzteil",
    "title": "MSI MAG A1000GLS PCIE5 -1000W 80 Plus Gold Netzteil",
-   "grad": 0,
+   "grad": 127,
    "price": 99.9,
    "cat": "Technik",
    "hints": [],
-   "pub": 1795945973.0,
+   "pub": 1795957517.0,
    "quelle": "https://www.mydealz.de/deals/msi-mag-a1000gls-pcie5-1000w-80-plus-gold-netzteil-2885258"
   },
   "2885257": {
@@ -3703,20 +3285,20 @@
   },
   "2885299": {
    "id": "2885299",
-   "raw": "ZDK 2026 Smart Beamer, Full HD, 4K-Dekodierung, 550 ANSI-Lumen, Android 14, Wi-Fi 6, Bluetooth 5.4, elektrischer Fokus [Amazon]",
+   "raw": "112° - ZDK 2026 Smart Beamer, Full HD, 4K-Dekodierung, 550 ANSI-Lumen, Android 14, Wi-Fi 6, Bluetooth 5.4, elektrischer Fokus [Amazon]",
    "title": "ZDK 2026 Smart Beamer",
-   "grad": 0,
+   "grad": 112,
    "price": 109.99,
    "cat": "Technik",
    "hints": [],
-   "pub": 1795948967.0,
+   "pub": 1795974726.0,
    "quelle": "https://www.mydealz.de/deals/zdk-2026-smart-beamer-full-hd-4k-dekodierung-550-ansi-lumen-android-14-wi-fi-6-bluetooth-54-elektrischer-fokus-amazon-2885299"
   },
   "2885291": {
    "id": "2885291",
-   "raw": "115° - Lego Sonnenblumen (11502) bei Amazon und Thalia",
+   "raw": "161° - Lego Sonnenblumen (11502) bei Amazon und Thalia",
    "title": "Lego Sonnenblumen",
-   "grad": 115,
+   "grad": 161,
    "price": 32.99,
    "cat": null,
    "hints": [],
@@ -3747,13 +3329,13 @@
   },
   "2885282": {
    "id": "2885282",
-   "raw": "Wiltec 61998 Pizzaofen mit Cordieritstein (2000 W, bis 350 °C, Edelstahl, Glastür & Innenbeleuchtung)",
+   "raw": "113° - Wiltec 61998 Pizzaofen mit Cordieritstein (2000 W, bis 350 °C, Edelstahl, Glastür & Innenbeleuchtung)",
    "title": "Wiltec 61998 Pizzaofen mit Cordieritstein",
-   "grad": 0,
+   "grad": 113,
    "price": 100.5,
    "cat": "Haushalt",
    "hints": [],
-   "pub": 1795947766.0,
+   "pub": 1795959747.0,
    "quelle": "https://www.mydealz.de/deals/wiltec-61998-pizzaofen-mit-cordieritstein-2000-w-bis-350-c-edelstahl-glastur-innenbeleuchtung-2885282"
   },
   "2885280": {
@@ -3780,13 +3362,13 @@
   },
   "2885322": {
    "id": "2885322",
-   "raw": "Paw Patrol: Helfer auf vier Pfoten - Dinowelt (Switch 1, Switch 2 und PS5) für 29,99€ | Amazon Prime & MediaMarkt/Saturn",
+   "raw": "123° - Paw Patrol: Helfer auf vier Pfoten - Dinowelt (Switch 1, Switch 2 und PS5) für 29,99€ | Amazon Prime & MediaMarkt/Saturn",
    "title": "Paw Patrol: Helfer auf vier Pfoten",
-   "grad": 0,
+   "grad": 123,
    "price": 29.99,
    "cat": null,
    "hints": [],
-   "pub": 1795950730.0,
+   "pub": 1795960087.0,
    "quelle": "https://www.mydealz.de/deals/paw-patrol-helfer-auf-vier-pfoten-dinowelt-switch-1-switch-2-und-ps5-fur-2999eur-amazon-prime-mediamarktsaturn-2885322"
   },
   "2885312": {
@@ -3813,51 +3395,51 @@
   },
   "2885307": {
    "id": "2885307",
-   "raw": "fischer DuoPower 6x30 Universaldübel 100 Stück für 3,87 € (Prime / Spar-Abo) personalisiert",
+   "raw": "132° - fischer DuoPower 6x30 Universaldübel 100 Stück für 3,87 € (Prime / Spar-Abo) personalisiert",
    "title": "fischer DuoPower 6x30 Universaldübel 100 Stück personalisiert",
-   "grad": 0,
+   "grad": 132,
    "price": 3.87,
    "cat": "Haushalt",
    "hints": [
     "nur im Spar-Abo",
     "personalisierter Preis"
    ],
-   "pub": 1795949460.0,
+   "pub": 1795960347.0,
    "quelle": "https://www.mydealz.de/deals/fischer-duopower-6x30-universaldubel-100-stuck-fur-387-eur-prime-spar-abo-2885307"
   },
   "2885305": {
    "id": "2885305",
-   "raw": "LEGO Star Wars SMART Play: Jedi-Training an Yodas Hütte 75422",
+   "raw": "113° - LEGO Star Wars SMART Play: Jedi-Training an Yodas Hütte 75422",
    "title": "LEGO Star Wars SMART Play: Jedi-Training an Yodas Hütte 75422",
-   "grad": 0,
+   "grad": 113,
    "price": 34.99,
    "cat": null,
    "hints": [],
-   "pub": 1795949387.0,
+   "pub": 1795969729.0,
    "quelle": "https://www.mydealz.de/deals/lego-star-wars-smart-play-jedi-training-an-yodas-hutte-75422-2885305"
   },
   "2885304": {
    "id": "2885304",
-   "raw": "[Amazon] Sony Alpha 6400 Systemkamera inkl. 16–50 mm Objektiv | 24,2 MP APS-C",
+   "raw": "135° - [Amazon] Sony Alpha 6400 Systemkamera inkl. 16–50 mm Objektiv | 24,2 MP APS-C",
    "title": "Sony Alpha 6400 Systemkamera inkl. 16–50 mm Objektiv",
-   "grad": 0,
+   "grad": 135,
    "price": 629.0,
    "cat": "Technik",
    "hints": [],
-   "pub": 1795949363.0,
+   "pub": 1795959779.0,
    "quelle": "https://www.mydealz.de/deals/amazon-sony-alpha-6400-systemkamera-inkl-16-50-mm-objektiv-242-mp-aps-c-2885304"
   },
   "2885302": {
    "id": "2885302",
-   "raw": "M&M'S Peanut Schokolade Erdnuss Schokolinsen, 150g (Spar-Abo Prime)",
+   "raw": "102° - M&M'S Peanut Schokolade Erdnuss Schokolinsen, 150g (Spar-Abo Prime)",
    "title": "M&M'S Peanut Schokolade Erdnuss Schokolinsen",
-   "grad": 0,
+   "grad": 102,
    "price": 1.7,
    "cat": "Haushalt",
    "hints": [
     "nur im Spar-Abo"
    ],
-   "pub": 1795949161.0,
+   "pub": 1795961361.0,
    "quelle": "https://www.mydealz.de/deals/mms-peanut-schokolade-erdnuss-schokolinsen-150g-spar-abo-prime-2885302"
   },
   "2885301": {
@@ -3939,46 +3521,46 @@
   },
   "2885342": {
    "id": "2885342",
-   "raw": "Corsair Frame 5000D RS ARGB – modulares Airflow-Midi-Tower in Weiß (bis E-ATX, 4× 140-mm-ARGB-Lüfter, bis 420-mm-Radiator, USB-C 10 Gb/s)",
+   "raw": "131° - Corsair Frame 5000D RS ARGB – modulares Airflow-Midi-Tower in Weiß (bis E-ATX, 4× 140-mm-ARGB-Lüfter, bis 420-mm-Radiator, USB-C 10 Gb/s)",
    "title": "Corsair Frame 5000D RS ARGB",
-   "grad": 0,
+   "grad": 131,
    "price": 99.9,
    "cat": "Technik",
    "hints": [],
-   "pub": 1795952820.0,
+   "pub": 1795956541.0,
    "quelle": "https://www.mydealz.de/deals/corsair-frame-5000d-rs-argb-modulares-airflow-midi-tower-in-weiss-bis-e-atx-4-140-mm-argb-lufter-bis-420-mm-radiator-usb-c-10-gbs-2885342"
   },
   "2885337": {
    "id": "2885337",
-   "raw": "MSI MAG Forge 321R Airflow Mesh-Midi-Tower Glasfenster (ATX, 4× 120-mm-ARGB-Lüfter, USB-C 3.2 Gen 2x2, GPU bis 390 mm, bis 360-mm-Radiator)",
+   "raw": "121° - MSI MAG Forge 321R Airflow Mesh-Midi-Tower Glasfenster (ATX, 4× 120-mm-ARGB-Lüfter, USB-C 3.2 Gen 2x2, GPU bis 390 mm, bis 360-mm-Radiator)",
    "title": "MSI MAG Forge 321R Airflow Mesh-Midi-Tower Glasfenster",
-   "grad": 0,
+   "grad": 121,
    "price": 60.99,
    "cat": "Technik",
    "hints": [],
-   "pub": 1795952508.0,
+   "pub": 1795957985.0,
    "quelle": "https://www.mydealz.de/deals/msi-mag-forge-321r-airflow-mesh-midi-tower-glasfenster-atx-4-120-mm-argb-lufter-usb-c-32-gen-2x2-gpu-bis-390-mm-bis-360-mm-radiator-2885337"
   },
   "2885332": {
    "id": "2885332",
-   "raw": "MSI MPG Gungnir 110R – ARGB-Midi-Tower mit Glasfenster (ATX, 4× 120-mm-ARGB-Lüfter, USB-C 3.2 Gen 2x2, bis 360-mm-Radiator, GPU bis 340 mm)",
+   "raw": "127° - MSI MPG Gungnir 110R – ARGB-Midi-Tower mit Glasfenster (ATX, 4× 120-mm-ARGB-Lüfter, USB-C 3.2 Gen 2x2, bis 360-mm-Radiator, GPU bis 340 mm)",
    "title": "MSI MPG Gungnir 110R",
-   "grad": 0,
+   "grad": 127,
    "price": 50.5,
    "cat": "Technik",
    "hints": [],
-   "pub": 1795951853.0,
+   "pub": 1795958404.0,
    "quelle": "https://www.mydealz.de/deals/msi-mpg-gungnir-110r-argb-midi-tower-mit-glasfenster-atx-4-120-mm-argb-lufter-usb-c-32-gen-2x2-bis-360-mm-radiator-gpu-bis-340-mm-2885332"
   },
   "2885326": {
    "id": "2885326",
-   "raw": "MSI MAG Forge 100R Mid-Tower-PC-Gehäuse (ATX, 2x 120-mm-ARGB-Lüfter + 1x 120-mm-Lüfter, gehärtete Glas-Seitenwand, Mesh-Front, 2x USB 3.1)",
+   "raw": "115° - MSI MAG Forge 100R Mid-Tower-PC-Gehäuse (ATX, 2x 120-mm-ARGB-Lüfter + 1x 120-mm-Lüfter, gehärtete Glas-Seitenwand, Mesh-Front, 2x USB 3.1)",
    "title": "MSI MAG Forge 100R Mid-Tower-PC-Gehäuse",
-   "grad": 0,
+   "grad": 115,
    "price": 40.99,
    "cat": "Technik",
    "hints": [],
-   "pub": 1795951119.0,
+   "pub": 1795957876.0,
    "quelle": "https://www.mydealz.de/deals/msi-mag-forge-100r-mid-tower-pc-gehause-atx-2x-120-mm-argb-lufter-1x-120-mm-lufter-gehartete-glas-seitenwand-mesh-front-2x-usb-31-2885326"
   },
   "2884003": {
@@ -4005,13 +3587,13 @@
   },
   "2885357": {
    "id": "2885357",
-   "raw": "LG GBBS716AEV Fit & Max – 333 l Kühl-Gefrierkombination (EEK A, No Frost, 186 cm hoch, 220 l Kühl-/113 l Gefrierteil, WLAN, 29 dB)",
+   "raw": "108° - LG GBBS716AEV Fit & Max – 333 l Kühl-Gefrierkombination (EEK A, No Frost, 186 cm hoch, 220 l Kühl-/113 l Gefrierteil, WLAN, 29 dB)",
    "title": "LG GBBS716AEV Fit & Max",
-   "grad": 0,
+   "grad": 108,
    "price": 713.9,
    "cat": "Haushalt",
    "hints": [],
-   "pub": 1795954002.0,
+   "pub": 1795962433.0,
    "quelle": "https://www.mydealz.de/deals/lg-gbbs716aev-fit-max-333-l-kuhl-gefrierkombination-eek-a-no-frost-186-cm-hoch-220-l-kuhl-113-l-gefrierteil-wlan-29-db-2885357"
   },
   "2885348": {
@@ -4027,20 +3609,20 @@
   },
   "2885346": {
    "id": "2885346",
-   "raw": "Corsair 2800X RS-R RGB – Panorama-Mini-Tower mit Rückwärtslüftern (µATX, 3× 120-mm-ARGB, GPU bis 410 mm, bis 360-mm-Radiator, USB-C 20 Gb/s)",
+   "raw": "137° - Corsair 2800X RS-R RGB – Panorama-Mini-Tower mit Rückwärtslüftern (µATX, 3× 120-mm-ARGB, GPU bis 410 mm, bis 360-mm-Radiator, USB-C 20 Gb/s)",
    "title": "Corsair 2800X RS-R RGB",
-   "grad": 0,
+   "grad": 137,
    "price": 54.9,
    "cat": "Technik",
    "hints": [],
-   "pub": 1795953163.0,
+   "pub": 1795956526.0,
    "quelle": "https://www.mydealz.de/deals/corsair-2800x-rs-r-rgb-panorama-mini-tower-mit-ruckwartsluftern-atx-3-120-mm-argb-gpu-bis-410-mm-bis-360-mm-radiator-usb-c-20-gbs-2885346"
   },
   "2849479": {
    "id": "2849479",
-   "raw": "215° - KRUSTENZAUBER 26 cm Gusseisen Topf Brot Backen für gelungenes Brot zu Hause [Prime]",
+   "raw": "227° - KRUSTENZAUBER 26 cm Gusseisen Topf Brot Backen für gelungenes Brot zu Hause [Prime]",
    "title": "KRUSTENZAUBER 26 cm Gusseisen Topf Brot Backen für gelungenes Brot zu",
-   "grad": 215,
+   "grad": 227,
    "price": 47.99,
    "cat": "Haushalt",
    "hints": [],
@@ -4049,9 +3631,9 @@
   },
   "2840559": {
    "id": "2840559",
-   "raw": "405° - Meross - Matter Rauchmelder mit MSH450 Hub, WLAN Feuermelder (6 Stück)",
+   "raw": "420° - Meross - Matter Rauchmelder mit MSH450 Hub, WLAN Feuermelder (6 Stück)",
    "title": "Meross Matter Rauchmelder mit MSH450 Hub",
-   "grad": 405,
+   "grad": 420,
    "price": 112.49,
    "cat": "Technik",
    "hints": [],
@@ -4060,9 +3642,9 @@
   },
   "2876104": {
    "id": "2876104",
-   "raw": "222° - Klimmzugstange für Türrahmen zum Einhängen ohne Schrauben und kein Abrutschen, Profi Türreck, Pull-up Bar mit gepolsterten Griffen [Prime]",
+   "raw": "238° - Klimmzugstange für Türrahmen zum Einhängen ohne Schrauben und kein Abrutschen, Profi Türreck, Pull-up Bar mit gepolsterten Griffen [Prime]",
    "title": "Klimmzugstange für Türrahmen zum Einhängen ohne Schrauben und kein",
-   "grad": 222,
+   "grad": 238,
    "price": 69.0,
    "cat": "Sport & Freizeit",
    "hints": [],
@@ -4071,25 +3653,513 @@
   },
   "2885367": {
    "id": "2885367",
-   "raw": "[Prime] Jack & Jones 2er-Pack nur 12,50€ Pro Hose Herren Male Chino Hose verschiedene Grössen Chinohosen",
+   "raw": "175° - [Prime] Jack & Jones 2er-Pack nur 12,50€ Pro Hose Herren Male Chino Hose verschiedene Grössen Chinohosen",
    "title": "Jack & Jones 2er-Pack Pro Hose Herren Male Chino Hose verschiedene",
-   "grad": 0,
+   "grad": 175,
    "price": 24.99,
    "cat": "Mode",
    "hints": [],
-   "pub": 1795955971.0,
+   "pub": 1795959245.0,
    "quelle": "https://www.mydealz.de/deals/prime-jack-jones-2er-pack-nur-1250eur-pro-hose-herren-male-chino-hose-verschiedene-grossen-chinohosen-2885367"
   },
   "2885362": {
    "id": "2885362",
-   "raw": "(easybasics@Prime) OBI ENERGY TRACKER - Smarter Stromzähler Ausleser | Strommessgerät & Stromverbrauchsmesser mit App | Energiemessgerät",
+   "raw": "153° - (easybasics@Prime) OBI ENERGY TRACKER - Smarter Stromzähler Ausleser | Strommessgerät & Stromverbrauchsmesser mit App | Energiemessgerät",
    "title": "OBI ENERGY TRACKER",
-   "grad": 0,
+   "grad": 153,
    "price": 14.99,
    "cat": "Garten & Baumarkt",
    "hints": [],
-   "pub": 1795954839.0,
+   "pub": 1795962425.0,
    "quelle": "https://www.mydealz.de/deals/obi-energy-tracker-smarter-stromzahler-ausleser-strommessgerat-stromverbrauchsmesser-mit-app-energiemessgerat-2885362"
+  },
+  "2885382": {
+   "id": "2885382",
+   "raw": "Pentel Mattehop Gel-Tintenroller (K110) verschiedene Farben (Prime)",
+   "title": "Pentel Mattehop Gel-Tintenroller",
+   "grad": 0,
+   "price": 1.69,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1795957909.0,
+   "quelle": "https://www.mydealz.de/deals/pentel-mattehop-gel-tintenroller-k110-verschiedene-farben-prime-2885382"
+  },
+  "2885377": {
+   "id": "2885377",
+   "raw": "150° - Bugatti Herren Sneaker bei Amazon für 38 € (inkl. Porto mit Prime)",
+   "title": "Bugatti Herren Sneaker bei",
+   "grad": 150,
+   "price": 38.0,
+   "cat": "Mode",
+   "hints": [],
+   "pub": 1795962258.0,
+   "quelle": "https://www.mydealz.de/deals/bugatti-herren-sneaker-bei-amazon-fur-38-eur-inkl-porto-mit-prime-2885377"
+  },
+  "2885373": {
+   "id": "2885373",
+   "raw": "Bulk Creatin Monohydrat Pulver Geschmacksneutral 500g (Prime)",
+   "title": "Bulk Creatin Monohydrat Pulver Geschmacksneutral 500g",
+   "grad": 0,
+   "price": 9.99,
+   "cat": "Sport & Freizeit",
+   "hints": [],
+   "pub": 1795956898.0,
+   "quelle": "https://www.mydealz.de/deals/bulk-creatin-monohydrat-pulver-geschmacksneutral-500g-prime-2885373"
+  },
+  "2846675": {
+   "id": "2846675",
+   "raw": "933° - Frühes Prime-Angebot: Pampers Aqua Soft Touch Baby-Feuchttücher, 18x48 (864 Stück) ( Im SparAbo für 13,42 € möglich mit Coupon )",
+   "title": "Frühes Pampers Aqua Soft Touch Baby-Feuchttücher",
+   "grad": 933,
+   "price": 16.76,
+   "cat": null,
+   "hints": [
+    "mit Coupon"
+   ],
+   "pub": 1795959672.0,
+   "quelle": "https://www.mydealz.de/deals/fruhes-prime-angebot-pampers-aqua-soft-touch-baby-feuchttucher-18x48-864-stuck-im-sparabo-fur-1592-moglich-mit-coupon-2846675"
+  },
+  "2885386": {
+   "id": "2885386",
+   "raw": "Logitech MX Keys S Kabellos Tastatur - ITA QWERTY",
+   "title": "Logitech MX Keys S Kabellos Tastatur",
+   "grad": 0,
+   "price": 79.99,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1795958492.0,
+   "quelle": "https://www.mydealz.de/deals/logitech-mx-keys-s-kabellos-tastatur-ita-qwerty-2885386"
+  },
+  "2882882": {
+   "id": "2882882",
+   "raw": "256° - Die Quacksalber von Quedlinburg Das Duell - Brettspiel, Familienspiel - BGG 7.5 (Schmidt Spiele 49447) [Prime]",
+   "title": "Die Quacksalber von Quedlinburg Das Duell",
+   "grad": 256,
+   "price": 12.29,
+   "cat": null,
+   "hints": [],
+   "pub": 1795960833.0,
+   "quelle": "https://www.mydealz.de/deals/die-quacksalber-von-quedlinburg-das-duell-brettspiel-familienspiel-bgg-75-schmidt-spiele-49447-prime-2882882"
+  },
+  "2860639": {
+   "id": "2860639",
+   "raw": "457° - Hasbro Das Spiel des Lebens – Familienspiel für 2–4 Spieler ab 8 Jahren (mit Drehrad, Spielgeld, Karten & bunten Stiften) | Prime",
+   "title": "Hasbro Das Spiel des Lebens",
+   "grad": 457,
+   "price": 12.92,
+   "cat": null,
+   "hints": [],
+   "pub": 1795960419.0,
+   "quelle": "https://www.mydealz.de/deals/hasbro-das-spiel-des-lebens-familienspiel-fur-2-4-spieler-ab-8-jahren-mit-drehrad-spielgeld-karten-bunten-stiften-prime-2860639"
+  },
+  "2885410": {
+   "id": "2885410",
+   "raw": "172° - Sky Team Brettspiel @Prime",
+   "title": "Sky Team Brettspiel @",
+   "grad": 172,
+   "price": 14.19,
+   "cat": null,
+   "hints": [],
+   "pub": 1795967490.0,
+   "quelle": "https://www.mydealz.de/deals/sky-team-brettspiel-at-prime-2885410"
+  },
+  "2885409": {
+   "id": "2885409",
+   "raw": "138° - Schmidt Spiele DOG Deluxe: Familienspiel mit Holzspielbrett (2–6 Spieler, ab 8 Jahren, 30–45 Minuten, taktisches Kartenspiel) Amazon Prime",
+   "title": "Schmidt Spiele DOG Deluxe: Familienspiel mit Holzspielbrett",
+   "grad": 138,
+   "price": 18.99,
+   "cat": null,
+   "hints": [],
+   "pub": 1795965864.0,
+   "quelle": "https://www.mydealz.de/deals/schmidt-spiele-dog-deluxe-familienspiel-mit-holzspielbrett-2-6-spieler-ab-8-jahren-30-45-minuten-taktisches-kartenspiel-amazon-prime-2885409"
+  },
+  "2885408": {
+   "id": "2885408",
+   "raw": "110° - Dune: Imperium – Uprising: Eigenständiges Kennerspiel mit Teammodus (1–6 Spieler, 60–120 Min., ab 13 Jahren, auch als Erweiterung nutzbar)",
+   "title": "Dune: Imperium Uprising: Eigenständiges Kennerspiel mit Teammodus",
+   "grad": 110,
+   "price": 41.79,
+   "cat": null,
+   "hints": [],
+   "pub": 1795975641.0,
+   "quelle": "https://www.mydealz.de/deals/dune-imperium-uprising-eigenstandiges-kennerspiel-mit-teammodus-1-6-spieler-60-120-min-ab-13-jahren-auch-als-erweiterung-nutzbar-2885408"
+  },
+  "2885406": {
+   "id": "2885406",
+   "raw": "AirPods Pro 3 - jetzt günstiger",
+   "title": "AirPods Pro 3",
+   "grad": 0,
+   "price": 189.0,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1795961184.0,
+   "quelle": "https://www.mydealz.de/deals/airpods-pro-3-jetzt-gunstiger-2885406"
+  },
+  "2885404": {
+   "id": "2885404",
+   "raw": "153° - Die Quacksalber von Quedlinburg – Kennerspiel des Jahres 2018 (Brettspiel von Schmidt Spiele, 2–4 Spieler, ab 10 Jahren, ca. 45 Minuten)",
+   "title": "Die Quacksalber von Quedlinburg",
+   "grad": 153,
+   "price": 21.49,
+   "cat": null,
+   "hints": [],
+   "pub": 1795964659.0,
+   "quelle": "https://www.mydealz.de/deals/die-quacksalber-von-quedlinburg-kennerspiel-des-jahres-2018-brettspiel-von-schmidt-spiele-2-4-spieler-ab-10-jahren-ca-45-minuten-2885404"
+  },
+  "2885398": {
+   "id": "2885398",
+   "raw": "110° - Asmodee Zug um Zug Europa (Refresh) – Strategisches Familienspiel (2–5 Spieler, ab 8 Jahren, 30–60 Minuten, deutschsprachiges Grundspiel)",
+   "title": "Asmodee Zug um Zug Europa",
+   "grad": 110,
+   "price": 28.15,
+   "cat": null,
+   "hints": [],
+   "pub": 1795975572.0,
+   "quelle": "https://www.mydealz.de/deals/asmodee-zug-um-zug-europa-refresh-strategisches-familienspiel-2-5-spieler-ab-8-jahren-30-60-minuten-deutschsprachiges-grundspiel-2885398"
+  },
+  "2847551": {
+   "id": "2847551",
+   "raw": "220° - Champion Herren Rebound Low Sneakers schwarz (Gr.40-47,5) für 21,95€ und weiss (Gr. 38,5-47,5) für 28,45€! [Prime]",
+   "title": "Champion Herren Rebound Low Sneakers schwarz",
+   "grad": 220,
+   "price": 21.95,
+   "cat": "Mode",
+   "hints": [],
+   "pub": 1795962808.0,
+   "quelle": "https://www.mydealz.de/deals/champion-herren-rebound-low-sneakers-schwarz-und-weiss-ab-2490eur-prime-2847551"
+  },
+  "2885441": {
+   "id": "2885441",
+   "raw": "109° - Abroad – Strategisches Reisespiel durch Europa (1–5 Spieler, ab 12 Jahren, ca. 90 Minuten, deutsch, 240 Orte) | Amazon Prime",
+   "title": "Abroad Strategisches Reisespiel durch Europa",
+   "grad": 109,
+   "price": 28.87,
+   "cat": null,
+   "hints": [],
+   "pub": 1795974127.0,
+   "quelle": "https://www.mydealz.de/deals/abroad-strategisches-reisespiel-durch-europa-1-5-spieler-ab-12-jahren-ca-90-minuten-deutsch-240-orte-amazon-prime-2885441"
+  },
+  "2885439": {
+   "id": "2885439",
+   "raw": "Polar Women's Chelsea Ankle Boots - Nubuck Look, Memory Foam, Waterproof, Rubber Sole, Faux Fur Lining, Stitched & Folded Sole",
+   "title": "Polar Women's Chelsea Ankle Boots",
+   "grad": 0,
+   "price": 36.33,
+   "cat": "Sport & Freizeit",
+   "hints": [],
+   "pub": 1795963280.0,
+   "quelle": "https://www.mydealz.de/deals/polar-womens-chelsea-ankle-boots-nubuck-look-memory-foam-waterproof-rubber-sole-faux-fur-lining-stitched-folded-sole-2885439"
+  },
+  "2885435": {
+   "id": "2885435",
+   "raw": "122° - [Amazon Prime] Hugo Boss Bottled Beyond Eau de Parfum | 100ml für 44,87 € oder 43,52 bei Versand ohne Eile",
+   "title": "Hugo Boss Bottled Beyond Eau de Parfum",
+   "grad": 122,
+   "price": 44.87,
+   "cat": "Beauty & Pflege",
+   "hints": [],
+   "pub": 1795975165.0,
+   "quelle": "https://www.mydealz.de/deals/amazon-prime-hugo-boss-bottled-beyond-eau-de-parfum-100ml-fur-4487-eur-oder-4352-bei-versand-ohne-eile-2885435"
+  },
+  "2885425": {
+   "id": "2885425",
+   "raw": "124° - Schmidt Spiele DOG – Den letzten beißen die Hunde (Familienspiel, 2–6 Spieler, ab 8 Jahren, ca. 30–45 Min., strategisches Teamspiel) | Prime",
+   "title": "Schmidt Spiele DOG",
+   "grad": 124,
+   "price": 10.37,
+   "cat": null,
+   "hints": [],
+   "pub": 1795972989.0,
+   "quelle": "https://www.mydealz.de/deals/schmidt-spiele-dog-den-letzten-beissen-die-hunde-familienspiel-2-6-spieler-ab-8-jahren-ca-30-45-min-strategisches-teamspiel-prime-2885425"
+  },
+  "2885424": {
+   "id": "2885424",
+   "raw": "124° - Zug um Zug: Polarlichter - Familienspiel über Eisenbahnstrecken in Nordeuropa (2–5 Spieler, ab 8 Jahren, 30–60 Minuten, deutsche Ausgabe)",
+   "title": "Zug um Zug: Polarlichter",
+   "grad": 124,
+   "price": 40.19,
+   "cat": null,
+   "hints": [],
+   "pub": 1795973489.0,
+   "quelle": "https://www.mydealz.de/deals/zug-um-zug-polarlichter-familienspiel-uber-eisenbahnstrecken-in-nordeuropa-2-5-spieler-ab-8-jahren-30-60-minuten-deutsche-ausgabe-2885424"
+  },
+  "2885421": {
+   "id": "2885421",
+   "raw": "125° - Ravensburger Weltreise – Familienspiel für 2–6 Spieler (ab 8 Jahren, 30–45 Minuten, 173 Städtekarten, Würfellaufspiel mit Taktik & Wissen)",
+   "title": "Ravensburger Weltreise Familienspiel –6 Spieler",
+   "grad": 125,
+   "price": 24.99,
+   "cat": null,
+   "hints": [],
+   "pub": 1795973849.0,
+   "quelle": "https://www.mydealz.de/deals/ravensburger-weltreise-familienspiel-fur-2-6-spieler-ab-8-jahren-30-45-minuten-173-stadtekarten-wurfellaufspiel-mit-taktik-wissen-2885421"
+  },
+  "2885417": {
+   "id": "2885417",
+   "raw": "7 Wonders – Strategisches Kennerspiel für 3–7 Spieler (ab 10 Jahren, ca. 30 Minuten, deutsch, Kennerspiel des Jahres 2011) | Amazon Prime",
+   "title": "7 Wonders Strategisches Kennerspiel –7 Spieler",
+   "grad": 0,
+   "price": 32.49,
+   "cat": null,
+   "hints": [],
+   "pub": 1795961942.0,
+   "quelle": "https://www.mydealz.de/deals/7-wonders-strategisches-kennerspiel-fur-3-7-spieler-ab-10-jahren-ca-30-minuten-deutsch-kennerspiel-des-jahres-2011-amazon-prime-2885417"
+  },
+  "2884452": {
+   "id": "2884452",
+   "raw": "121° - soundcore by Anker Select 4 Go Bluetooth Mini Lautsprecher - Prime",
+   "title": "soundcore by Anker Select 4 Go Bluetooth Mini Lautsprecher",
+   "grad": 121,
+   "price": 18.0,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1795964685.0,
+   "quelle": "https://www.mydealz.de/deals/soundcore-by-anker-select-4-go-bluetooth-mini-lautsprecher-2884452"
+  },
+  "2885458": {
+   "id": "2885458",
+   "raw": "Plotter Cricut Joy 2 Ultimate-Bundle inklusive EasyPress",
+   "title": "Plotter Cricut Joy 2 Ultimate-Bundle inklusive EasyPress",
+   "grad": 0,
+   "price": 179.99,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1795965182.0,
+   "quelle": "https://www.mydealz.de/deals/cricut-joy-2-ultimate-bundle-2885458"
+  },
+  "2885455": {
+   "id": "2885455",
+   "raw": "[Amazon] Philips HomeRun 5000 Saug- & Wischroboter mit Absaugstation (XU5100/20, 10.000 Pa, LiDAR) für 275,99€ inkl. Versand",
+   "title": "Philips HomeRun 5000 Saug- & Wischroboter mit Absaugstation",
+   "grad": 0,
+   "price": 275.99,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1795965069.0,
+   "quelle": "https://www.mydealz.de/deals/amazon-philips-homerun-5000-saug-wischroboter-mit-absaugstation-xu510020-10000-pa-lidar-fur-27599eur-inkl-versand-2885455"
+  },
+  "2885453": {
+   "id": "2885453",
+   "raw": "[Amazon] Breville PrimaLatte II Kaffee- & Espressomaschine (VCF108X, 19 Bar, autom. Milchaufschäumer) für 109,93€ inkl. Versand",
+   "title": "Breville PrimaLatte II Kaffee- & Espressomaschine",
+   "grad": 0,
+   "price": 109.93,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1795964952.0,
+   "quelle": "https://www.mydealz.de/deals/amazon-breville-primalatte-ii-kaffee-espressomaschine-vcf108x-19-bar-autom-milchaufschaumer-fur-10993eur-inkl-versand-2885453"
+  },
+  "2885452": {
+   "id": "2885452",
+   "raw": "Creative Aurvana Ace Mimi True Wireless In-Ears (xMEMS, LDAC, LE Audio, Mimi-Personalisierung) für 51,99 € inkl. Versand (PVG: 100,45 €)",
+   "title": "Creative Aurvana Ace Mimi True Wireless In-Ears",
+   "grad": 0,
+   "price": 51.99,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1795964921.0,
+   "quelle": "https://www.mydealz.de/deals/creative-aurvana-ace-mimi-true-wireless-in-ears-xmems-ldac-le-audio-mimi-personalisierung-fur-5199-eur-inkl-versand-pvg-10045-eur-2885452"
+  },
+  "2885449": {
+   "id": "2885449",
+   "raw": "128° - Adidas Run 70s 2.0 - Sneaker - Herren - in weiß und blau",
+   "title": "Adidas Run 70s 2.0",
+   "grad": 128,
+   "price": 34.95,
+   "cat": "Mode",
+   "hints": [],
+   "pub": 1795972428.0,
+   "quelle": "https://www.mydealz.de/deals/adidas-run-70s-20-sneaker-herren-in-weiss-und-blau-2885449"
+  },
+  "2885442": {
+   "id": "2885442",
+   "raw": "105° - Victorinox Signature Lite Onyx Black - Schweizer Taschenmesser",
+   "title": "Victorinox Signature Lite Onyx Black",
+   "grad": 105,
+   "price": 54.08,
+   "cat": "Sport & Freizeit",
+   "hints": [],
+   "pub": 1795975625.0,
+   "quelle": "https://www.mydealz.de/deals/victorinox-signature-lite-onyx-black-schweizer-taschenmesser-2885442"
+  },
+  "2885475": {
+   "id": "2885475",
+   "raw": "107° - Vikings – Die komplette Serie: 27 DVDs für 53,53 € | 27 Blu-rays für 65,44 € bei Amazon",
+   "title": "Vikings Die komplette Serie: 27 DVDs",
+   "grad": 107,
+   "price": 53.53,
+   "cat": "Sport & Freizeit",
+   "hints": [],
+   "pub": 1795975099.0,
+   "quelle": "https://www.mydealz.de/deals/vikings-die-komplette-serie-27-dvds-fur-5353-eur-bei-amazon-2885475"
+  },
+  "2885470": {
+   "id": "2885470",
+   "raw": "[Amazon.fr] Levi's 511 Slim Fit Herren Jeans (Farbe: Throttle, viele Größen) für 35,50€ inkl. Versand (PVG: 53,54€)",
+   "title": "Levi's 511 Slim Fit Herren Jeans",
+   "grad": 0,
+   "price": 35.5,
+   "cat": "Mode",
+   "hints": [],
+   "pub": 1795966727.0,
+   "quelle": "https://www.mydealz.de/deals/amazonfr-levis-511-slim-fit-herren-jeans-farbe-throttle-viele-grossen-fur-3550eur-inkl-versand-pvg-5354eur-2885470"
+  },
+  "2885468": {
+   "id": "2885468",
+   "raw": "196° - Treedix USB-Kabeltester TRX10-AC-0023 -Prime",
+   "title": "Treedix USB-Kabeltester TRX10-AC-0023",
+   "grad": 196,
+   "price": 39.94,
+   "cat": "Garten & Baumarkt",
+   "hints": [],
+   "pub": 1795970326.0,
+   "quelle": "https://www.mydealz.de/deals/treedix-usb-kabeltester-trx10-ac-0023-2885468"
+  },
+  "2885485": {
+   "id": "2885485",
+   "raw": "[Amazon.fr] Philips Hue Starter-Set: Hue Bridge Pro + 3x E27 A60 (1100 lm) + Smart Button (37452200) für 169,91€ inkl. Versand",
+   "title": "Philips Hue Starter-Set: Hue Bridge Pro + 3x E27 A60",
+   "grad": 0,
+   "price": 164.99,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1795968908.0,
+   "quelle": "https://www.mydealz.de/deals/amazonfr-philips-hue-starter-set-hue-bridge-pro-3x-e27-a60-1100-lm-smart-button-37452200-fur-16991eur-inkl-versand-2885485"
+  },
+  "2885484": {
+   "id": "2885484",
+   "raw": "Bosch C80-Li Autobatterie Ladegerät, 15 Ampere, mit Erhaltungsladungs-Funktion",
+   "title": "Bosch C80-Li Autobatterie Ladegerät",
+   "grad": 0,
+   "price": 103.94,
+   "cat": "Garten & Baumarkt",
+   "hints": [],
+   "pub": 1795968788.0,
+   "quelle": "https://www.mydealz.de/deals/bosch-c80-li-autobatterie-ladegerat-15-ampere-mit-erhaltungsladungs-funktion-2885484"
+  },
+  "2885483": {
+   "id": "2885483",
+   "raw": "152° - [Amazon] Shelly 1PM Gen4 4er-Pack (Matter, Zigbee, WLAN, Bluetooth, 16A, Strommessung) für 59,99€ inkl. Versand (15€/Stk.)",
+   "title": "Shelly 1PM Gen4 4er-Pack",
+   "grad": 152,
+   "price": 59.99,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1795973565.0,
+   "quelle": "https://www.mydealz.de/deals/amazon-shelly-1pm-gen4-4er-pack-matter-zigbee-wlan-bluetooth-16a-strommessung-fur-5999eur-inkl-versand-15eurstk-2885483"
+  },
+  "2885479": {
+   "id": "2885479",
+   "raw": "MIXA CICA REPAIR Hand Balsam, Intensiv Reparierende Handcreme 50 ML 2,27€ / NIVEA Intensive Care Handcreme, 75 ml 1,89€ (Spar-Abo Prime)",
+   "title": "MIXA CICA REPAIR Hand Balsam",
+   "grad": 0,
+   "price": 2.27,
+   "cat": "Beauty & Pflege",
+   "hints": [
+    "nur im Spar-Abo"
+   ],
+   "pub": 1795967325.0,
+   "quelle": "https://www.mydealz.de/deals/mixa-cica-repair-hand-balsam-intensiv-reparierende-handcreme-50-ml-227eur-nivea-intensive-care-handcreme-75-ml-189eur-spar-abo-prime-2885479"
+  },
+  "2885503": {
+   "id": "2885503",
+   "raw": "129° - Liebeskind Berlin Umhängetasche „Clarice M“ I Schultertasche Leder Damen",
+   "title": "Liebeskind Berlin Umhängetasche „Clarice M“ I Schultertasche Leder",
+   "grad": 129,
+   "price": 85.99,
+   "cat": "Mode",
+   "hints": [],
+   "pub": 1795975119.0,
+   "quelle": "https://www.mydealz.de/deals/liebeskind-berlin-umhangetasche-clarice-m-i-schultertasche-leder-damen-2885503"
+  },
+  "2885496": {
+   "id": "2885496",
+   "raw": "128° - Switch 2 Spiel - Just Dance Decades of Hits",
+   "title": "Switch 2 Spiel",
+   "grad": 128,
+   "price": 29.99,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1795975067.0,
+   "quelle": "https://www.mydealz.de/deals/switch-2-spiel-just-dance-decades-of-hits-2885496"
+  },
+  "2885491": {
+   "id": "2885491",
+   "raw": "Intel Core Ultra 5 Desktop-Prozessoren (Sockel LGA1851, Arrow Lake) – 225, 225F & 235",
+   "title": "Intel Core Ultra 5 Desktop-Prozessoren",
+   "grad": 0,
+   "price": 129.99,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1795969391.0,
+   "quelle": "https://www.mydealz.de/deals/intel-core-ultra-5-desktop-prozessoren-sockel-lga1851-arrow-lake-225-225f-235-2885491"
+  },
+  "2885490": {
+   "id": "2885490",
+   "raw": "119° - 2er Set Continental MTB-Schlauch 27,5 x 1,75 bis 2,5 (47-584/62-584) SV (Sclaverand-/Presta-Ventil) Länge 42 mm (Prime)",
+   "title": "2er Set Continental MTB-Schlauch 27",
+   "grad": 119,
+   "price": 3.99,
+   "cat": "Sport & Freizeit",
+   "hints": [],
+   "pub": 1795975125.0,
+   "quelle": "https://www.mydealz.de/deals/2er-set-continental-mtb-schlauch-275-x-175-bis-25-47-58462-584-sv-sclaverand-presta-ventil-lange-42-mm-prime-2885490"
+  },
+  "2885505": {
+   "id": "2885505",
+   "raw": "196° - POC Auric Cut Multi-Impact Ski- und Snowboardhelm mit Multi-Impact-EPP - Größe: M-L (55-58cm)",
+   "title": "POC Auric Cut Multi-Impact Ski- und Snowboardhelm mit Multi-Impact-EPP",
+   "grad": 196,
+   "price": 85.99,
+   "cat": "Sport & Freizeit",
+   "hints": [],
+   "pub": 1795973461.0,
+   "quelle": "https://www.mydealz.de/deals/poc-auric-cut-multi-impact-ski-und-snowboardhelm-mit-multi-impact-epp-2885505"
+  },
+  "2885506": {
+   "id": "2885506",
+   "raw": "110° - LEGO Icons - SpongeBob Bikini Bottom (11386) / 127,45 Euro bei Müller durch Corporate Benefits möglich [Amazon/Müller]",
+   "title": "LEGO Icons SpongeBob Bikini Bottom",
+   "grad": 110,
+   "price": 143.2,
+   "cat": null,
+   "hints": [],
+   "pub": 1795975598.0,
+   "quelle": "https://www.mydealz.de/deals/lego-icons-spongebob-bikini-bottom-11386-12745-euro-bei-muller-durch-corporate-benefits-moglich-amazonmuller-2885506"
+  },
+  "2885518": {
+   "id": "2885518",
+   "raw": "3er Pack Hue B39 White&Color 500lm (E14 Kerzenlampe) - Neue Version (auf 0,2% dimmbar)",
+   "title": "3er Pack Hue B39 White&Color 500lm",
+   "grad": 0,
+   "price": 108.27,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1795973438.0,
+   "quelle": "https://www.mydealz.de/deals/3er-pack-hue-b39-whitecolor-500lm-e14-kerzenlampe-neue-version-auf-02-dimmbar-2885518"
+  },
+  "2885517": {
+   "id": "2885517",
+   "raw": "Arcade1up PAC-MAN Deluxe Arcade Machine (Prime)",
+   "title": "Arcade1up PAC-MAN Deluxe Arcade Machine",
+   "grad": 0,
+   "price": 478.79,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1795973358.0,
+   "quelle": "https://www.mydealz.de/deals/arcade1up-pac-man-deluxe-arcade-machine-prime-2885517"
+  },
+  "2885513": {
+   "id": "2885513",
+   "raw": "[Prime] LISEN USB-C-Kabel 4er-Pack (0,5m + 1m + 1m + 2m) – 60W PD/QC, 480 Mbit/s, Baumwoll-Geflecht, Schwarz",
+   "title": "LISEN USB-C-Kabel 4er-Pack",
+   "grad": 0,
+   "price": 5.97,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1795972869.0,
+   "quelle": "https://www.mydealz.de/deals/prime-lisen-usb-c-kabel-4er-pack-05m-1m-1m-2m-60w-pdqc-480-mbits-baumwoll-geflecht-schwarz-2885513"
   }
  }
 }
