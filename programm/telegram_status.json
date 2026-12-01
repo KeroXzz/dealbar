@@ -838,7 +838,7 @@
   "2856201"
  ],
  "vs_slot": "2026-11-30 18:00",
- "vs_poll": 1796079820.3062677,
+ "vs_poll": 1796099777.667186,
  "vs_pool": {
   "2884765": {
    "id": "2884765",
@@ -862,17 +862,6 @@
    "pub": 1795985327.0,
    "quelle": "https://www.mydealz.de/deals/ghostbusters-o-sos-fantomes-alle-4-teile-4k-ultra-hd-mit-deutschem-ton-2885066"
   },
-  "2885057": {
-   "id": "2885057",
-   "raw": "110° - ASUS TUF Gaming B550M-Plus WiFi II - PC Mainboard",
-   "title": "ASUS TUF Gaming B550M-Plus WiFi II",
-   "grad": 110,
-   "price": 106.99,
-   "cat": "Technik",
-   "hints": [],
-   "pub": 1795980821.0,
-   "quelle": "https://www.mydealz.de/deals/asus-tuf-gaming-b550m-plus-wifi-ii-pc-mainboard-2885057"
-  },
   "2885100": {
    "id": "2885100",
    "raw": "114° - Logitech G Pro X SE Gaming-Headset mit Mikrofon",
@@ -894,17 +883,6 @@
    "hints": [],
    "pub": 1796036187.0,
    "quelle": "https://www.mydealz.de/deals/asterix-maxi-collection-nintendo-switch-6-spiele-pegi-modul-at-prime-2885160"
-  },
-  "2885300": {
-   "id": "2885300",
-   "raw": "107° - LLP Little Live Pets Mama Surprise Mini-Spielset Häschen (interaktives Spielset, Überraschungsbaby, Geräuschen und Reaktionen; ab 5 Jahren)",
-   "title": "LLP Little Live Pets Mama Surprise Mini-Spielset Häschen",
-   "grad": 107,
-   "price": 12.79,
-   "cat": null,
-   "hints": [],
-   "pub": 1795980898.0,
-   "quelle": "https://www.mydealz.de/deals/llp-little-live-pets-mama-surprise-mini-spielset-haschen-interaktives-spielset-uberraschungsbaby-gerauschen-und-reaktionen-ab-5-jahren-2885300"
   },
   "2885348": {
    "id": "2885348",
@@ -939,17 +917,6 @@
    "pub": 1796058211.0,
    "quelle": "https://www.mydealz.de/deals/polar-womens-chelsea-ankle-boots-nubuck-look-memory-foam-waterproof-rubber-sole-faux-fur-lining-stitched-folded-sole-2885439"
   },
-  "2885417": {
-   "id": "2885417",
-   "raw": "158° - 7 Wonders – Strategisches Kennerspiel für 3–7 Spieler (ab 10 Jahren, ca. 30 Minuten, deutsch, Kennerspiel des Jahres 2011) | Amazon Prime",
-   "title": "7 Wonders Strategisches Kennerspiel –7 Spieler",
-   "grad": 158,
-   "price": 32.49,
-   "cat": null,
-   "hints": [],
-   "pub": 1795980900.0,
-   "quelle": "https://www.mydealz.de/deals/7-wonders-strategisches-kennerspiel-fur-3-7-spieler-ab-10-jahren-ca-30-minuten-deutsch-kennerspiel-des-jahres-2011-amazon-prime-2885417"
-  },
   "2885458": {
    "id": "2885458",
    "raw": "112° - Plotter Cricut Joy 2 Ultimate-Bundle inklusive EasyPress",
@@ -972,19 +939,6 @@
    "pub": 1795996084.0,
    "quelle": "https://www.mydealz.de/deals/creative-aurvana-ace-mimi-true-wireless-in-ears-xmems-ldac-le-audio-mimi-personalisierung-fur-5199-eur-inkl-versand-pvg-10045-eur-2885452"
   },
-  "2885479": {
-   "id": "2885479",
-   "raw": "129° - MIXA CICA REPAIR Hand Balsam, Intensiv Reparierende Handcreme 50 ML 2,27€ / NIVEA Intensive Care Handcreme, 75 ml 1,89€ (Spar-Abo Prime)",
-   "title": "MIXA CICA REPAIR Hand Balsam",
-   "grad": 129,
-   "price": 2.27,
-   "cat": "Beauty & Pflege",
-   "hints": [
-    "nur im Spar-Abo"
-   ],
-   "pub": 1795980837.0,
-   "quelle": "https://www.mydealz.de/deals/mixa-cica-repair-hand-balsam-intensiv-reparierende-handcreme-50-ml-227eur-nivea-intensive-care-handcreme-75-ml-189eur-spar-abo-prime-2885479"
-  },
   "2885518": {
    "id": "2885518",
    "raw": "154° - 3er Pack Hue B39 White&Color 500lm (E14 Kerzenlampe) - Neue Version (auf 0,2% dimmbar)",
@@ -995,50 +949,6 @@
    "hints": [],
    "pub": 1795984000.0,
    "quelle": "https://www.mydealz.de/deals/3er-pack-hue-b39-whitecolor-500lm-e14-kerzenlampe-neue-version-auf-02-dimmbar-2885518"
-  },
-  "2885517": {
-   "id": "2885517",
-   "raw": "128° - Arcade1up PAC-MAN Deluxe Arcade Machine (Prime)",
-   "title": "Arcade1up PAC-MAN Deluxe Arcade Machine",
-   "grad": 128,
-   "price": 478.79,
-   "cat": "Gaming",
-   "hints": [],
-   "pub": 1795980808.0,
-   "quelle": "https://www.mydealz.de/deals/arcade1up-pac-man-deluxe-arcade-machine-prime-2885517"
-  },
-  "2885552": {
-   "id": "2885552",
-   "raw": "120° - Crying Freeman: Der Sohn des Drachen (Uncut, HD) – Digitaler Kauf bei Amazon Prime Video",
-   "title": "Crying Freeman: Der Sohn des Drachen",
-   "grad": 120,
-   "price": 1.84,
-   "cat": "Sport & Freizeit",
-   "hints": [],
-   "pub": 1795980098.0,
-   "quelle": "https://www.mydealz.de/deals/crying-freeman-der-sohn-des-drachen-2885552"
-  },
-  "2885550": {
-   "id": "2885550",
-   "raw": "128° - Prime: Wolfcraft Japansäge, Ryoba 330mm",
-   "title": "Wolfcraft Japansäge",
-   "grad": 128,
-   "price": 31.68,
-   "cat": "Garten & Baumarkt",
-   "hints": [],
-   "pub": 1795982410.0,
-   "quelle": "https://www.mydealz.de/deals/prime-wolfcraft-japansage-ryoba-330mm-2885550"
-  },
-  "2885548": {
-   "id": "2885548",
-   "raw": "132° - LAVITA Wand-WC Hänge Toilette mit WC-Sitz",
-   "title": "LAVITA Wand-WC Hänge Toilette mit WC-Sitz",
-   "grad": 132,
-   "price": 270.64,
-   "cat": "Garten & Baumarkt",
-   "hints": [],
-   "pub": 1795979886.0,
-   "quelle": "https://www.mydealz.de/deals/lavita-wand-wc-hange-toilette-mit-wc-sitz-2885548"
   },
   "2885542": {
    "id": "2885542",
@@ -1062,63 +972,6 @@
    "pub": 1795984584.0,
    "quelle": "https://www.mydealz.de/deals/lego-batman-batman-v-superman-batmobile-76331-fur-1899-euro-amazon-prime-2885540"
   },
-  "2885566": {
-   "id": "2885566",
-   "raw": "204° - Braun Rasierer Herren Elektrisch Series 9 Pro+, 9677cce, Silber",
-   "title": "Braun Rasierer Herren Elektrisch Series 9 Pro+",
-   "grad": 204,
-   "price": 279.99,
-   "cat": "Beauty & Pflege",
-   "hints": [],
-   "pub": 1795981398.0,
-   "quelle": "https://www.mydealz.de/deals/braun-rasierer-herren-elektrisch-series-9-pro-9677cce-silber-2885566"
-  },
-  "2885571": {
-   "id": "2885571",
-   "raw": "181° - [Prime] Baseus FC11 Powerbank CCC 45W 20000mAh CCC Flugtauglich 2x USB-C Kabel Schwarz Power Bank LED Display Schnellladen",
-   "title": "Baseus FC11 Powerbank CCC 45W 20000mAh CCC Flugtauglich 2x USB-C Kabel",
-   "grad": 181,
-   "price": 29.99,
-   "cat": "Technik",
-   "hints": [],
-   "pub": 1795980135.0,
-   "quelle": "https://www.mydealz.de/deals/prime-baseus-fc11-powerbank-ccc-45w-20000mah-ccc-flugtauglich-2x-usb-c-kabel-schwarz-power-bank-led-display-schnellladen-2885571"
-  },
-  "2885587": {
-   "id": "2885587",
-   "raw": "245° - (Amazon Kindle) Elfenschwur 1: Blut und Kristall (Elfenschwur-Reihe) | Fantasy | eBook | 4,6*>4940 Bew.",
-   "title": "Elfenschwur 1: Blut und Kristall",
-   "grad": 245,
-   "price": null,
-   "cat": "Sport & Freizeit",
-   "hints": [],
-   "pub": 1795981685.0,
-   "quelle": "https://www.mydealz.de/deals/amazon-kindle-elfenschwur-1-blut-und-kristall-elfenschwur-reihe-fantasy-ebook-464940-bew-2885587"
-  },
-  "2871508": {
-   "id": "2871508",
-   "raw": "118° - [Amazon Prime] Lillet Blanc 0,75 l im Spar-Abo für 10,47 € (mit 5 Abos 9,37 €)",
-   "title": "Lillet Blanc 0",
-   "grad": 118,
-   "price": 10.47,
-   "cat": "Haushalt",
-   "hints": [
-    "nur im Spar-Abo"
-   ],
-   "pub": 1795980881.0,
-   "quelle": "https://www.mydealz.de/deals/amazon-prime-lillet-blanc-075-l-im-spar-abo-fur-1047-eur-mit-5-abos-937-eur-2871508"
-  },
-  "2885600": {
-   "id": "2885600",
-   "raw": "[Amazon.it] Timex Marlin Jet Chronograph 40 mm Grün/Silber (TW2Y89800) für 154,25€ inkl. Versand (PVG: 259€)",
-   "title": "Timex Marlin Jet Chronograph 40 mm Grün/Silber",
-   "grad": 0,
-   "price": 154.25,
-   "cat": "Mode",
-   "hints": [],
-   "pub": 1795981707.0,
-   "quelle": "https://www.mydealz.de/deals/amazonit-timex-marlin-jet-chronograph-40-mm-grunsilber-tw2y89800-fur-15425eur-inkl-versand-pvg-259eur-2885600"
-  },
   "2885590": {
    "id": "2885590",
    "raw": "180° - [Prime] Levi‘s Herren Jeans 559 Relaxed Strt bequem gerades Bein 99% Baumwolle Straight Hose Levis",
@@ -1140,50 +993,6 @@
    "hints": [],
    "pub": 1796015466.0,
    "quelle": "https://www.mydealz.de/deals/amazon-prime-wagner-heissluftpistole-furno-750-2885622"
-  },
-  "2885621": {
-   "id": "2885621",
-   "raw": "Tenda WLAN Verstärker Repeater N300 A9 300 Mbit/s · 2 externen Antennen · LED abschaltbar · kompatibel zu Allen WLAN Geräten · weiß-Prime",
-   "title": "Tenda WLAN Verstärker Repeater N300 A9 300 Mbit/s · 2 externen",
-   "grad": 0,
-   "price": 10.99,
-   "cat": "Technik",
-   "hints": [],
-   "pub": 1795983099.0,
-   "quelle": "https://www.mydealz.de/deals/tenda-wlan-verstarker-repeater-n300-a9-300-mbits-2-externen-antennen-wps-led-abschaltbar-kompatibel-zu-allen-wlan-geraten-weiss-2885621"
-  },
-  "2885617": {
-   "id": "2885617",
-   "raw": "Azzaro Wanted By Night EdP 100 ml-SparAbo 38,99€ - Prime",
-   "title": "Azzaro Wanted By Night EdP 100 ml",
-   "grad": 0,
-   "price": 45.93,
-   "cat": "Beauty & Pflege",
-   "hints": [],
-   "pub": 1795982439.0,
-   "quelle": "https://www.mydealz.de/deals/azzaro-wanted-by-night-edp-100-ml-sparabo-3899eur-2885617"
-  },
-  "2885610": {
-   "id": "2885610",
-   "raw": "Azzaro The Most Wanted Intense EdP 100ml - sogar 40,77 mit SparAbo",
-   "title": "Azzaro The Most Wanted Intense EdP 100ml",
-   "grad": 0,
-   "price": 47.97,
-   "cat": "Beauty & Pflege",
-   "hints": [],
-   "pub": 1795982058.0,
-   "quelle": "https://www.mydealz.de/deals/azzaro-the-most-wanted-intense-edp-100ml-sogar-4077-mit-sparabo-2885610"
-  },
-  "2885604": {
-   "id": "2885604",
-   "raw": "[Amazon Prime] STANLEY 1913 IceFlow Bottle Twist Flip 0,47 L (Azure, Isolierflasche) für 20€ inkl. Versand (PVG: 27,83€)",
-   "title": "STANLEY 1913 IceFlow Bottle Twist Flip 0",
-   "grad": 0,
-   "price": 20.0,
-   "cat": "Haushalt",
-   "hints": [],
-   "pub": 1795981796.0,
-   "quelle": "https://www.mydealz.de/deals/amazon-prime-stanley-1913-iceflow-bottle-twist-flip-047-l-azure-isolierflasche-fur-20eur-inkl-versand-pvg-2783eur-2885604"
   },
   "2885602": {
    "id": "2885602",
@@ -1217,17 +1026,6 @@
    "hints": [],
    "pub": 1795985015.0,
    "quelle": "https://www.mydealz.de/deals/otterbox-clear-case-mit-magsafe-fur-iphone-14-plus-tiara-prime-2885633"
-  },
-  "2885626": {
-   "id": "2885626",
-   "raw": "PlayStationVR2 Virtual-Reality-Brille",
-   "title": "PlayStationVR2 Virtual-Reality-Brille",
-   "grad": 0,
-   "price": 329.0,
-   "cat": "Gaming",
-   "hints": [],
-   "pub": 1795983684.0,
-   "quelle": "https://www.mydealz.de/deals/playstationvr2-virtual-reality-brille-2885626"
   },
   "2833537": {
    "id": "2833537",
@@ -3278,13 +3076,13 @@
   },
   "2886284": {
    "id": "2886284",
-   "raw": "Ravensburger Wort für Wort – Lernspiel zum Lesen & Schreiben (ab 6 Jahren, 1–4 Spieler, 3 Schwierigkeitsstufen, ca. 15–30 Minuten) Prime",
+   "raw": "107° - Ravensburger Wort für Wort – Lernspiel zum Lesen & Schreiben (ab 6 Jahren, 1–4 Spieler, 3 Schwierigkeitsstufen, ca. 15–30 Minuten) Prime",
    "title": "Ravensburger Wort für Wort",
-   "grad": 0,
+   "grad": 107,
    "price": 12.99,
    "cat": null,
    "hints": [],
-   "pub": 1796054292.0,
+   "pub": 1796084243.0,
    "quelle": "https://www.mydealz.de/deals/ravensburger-wort-fur-wort-lernspiel-zum-lesen-schreiben-ab-6-jahren-1-4-spieler-3-schwierigkeitsstufen-ca-15-30-minuten-prime-2886284"
   },
   "2886282": {
@@ -3300,13 +3098,13 @@
   },
   "2886278": {
    "id": "2886278",
-   "raw": "[Prime] Bosch HR7DCX+ (N13) – Nickel-Zündkerzen im 4er-Set für verschiedene Fahrzeugmodelle",
+   "raw": "116° - [Prime] Bosch HR7DCX+ (N13) – Nickel-Zündkerzen im 4er-Set für verschiedene Fahrzeugmodelle",
    "title": "Bosch HR7DCX+",
-   "grad": 0,
+   "grad": 116,
    "price": 5.27,
    "cat": "Garten & Baumarkt",
    "hints": [],
-   "pub": 1796053785.0,
+   "pub": 1796087576.0,
    "quelle": "https://www.mydealz.de/deals/prime-bosch-hr7dcx-n13-nickel-zundkerzen-im-4er-set-fur-verschiedene-fahrzeugmodelle-2886278"
   },
   "2886275": {
@@ -3986,9 +3784,9 @@
   },
   "2886446": {
    "id": "2886446",
-   "raw": "115° - LEGO Fortnite Schlachtenbus 77073 | Spielzeug zum Videospiel mit 9 Minifiguren (8 exklusive im Set) [Amazon]",
+   "raw": "131° - LEGO Fortnite Schlachtenbus 77073 | Spielzeug zum Videospiel mit 9 Minifiguren (8 exklusive im Set) [Amazon]",
    "title": "LEGO Fortnite Schlachtenbus 77073",
-   "grad": 115,
+   "grad": 131,
    "price": 60.9,
    "cat": null,
    "hints": [],
@@ -4019,15 +3817,15 @@
   },
   "2886438": {
    "id": "2886438",
-   "raw": "Meßmer Fenchel mild-würzig Kräutertee (25 Beutel, 75 g) per Spar-Abo (Prime)",
+   "raw": "107° - Meßmer Fenchel mild-würzig Kräutertee (25 Beutel, 75 g) per Spar-Abo (Prime)",
    "title": "Meßmer Fenchel mild-würzig Kräutertee",
-   "grad": 0,
+   "grad": 107,
    "price": 1.44,
    "cat": "Haushalt",
    "hints": [
     "nur im Spar-Abo"
    ],
-   "pub": 1796071321.0,
+   "pub": 1796096006.0,
    "quelle": "https://www.mydealz.de/deals/messmer-fenchel-mild-wurzig-krautertee-25-beutel-75-g-per-spar-abo-prime-2886438"
   },
   "2886433": {
@@ -4054,13 +3852,13 @@
   },
   "2886450": {
    "id": "2886450",
-   "raw": "Bosch Accessories Professional Diamanttrennscheibe Standard for Universal (Beton, Mauerwerk, 230 x 22,23mm, Zubehör Winkelschleifer) [PRIME]",
+   "raw": "129° - Bosch Accessories Professional Diamanttrennscheibe Standard for Universal (Beton, Mauerwerk, 230 x 22,23mm, Zubehör Winkelschleifer) [PRIME]",
    "title": "Bosch Accessories Professional Diamanttrennscheibe Standard for",
-   "grad": 0,
+   "grad": 129,
    "price": 16.99,
    "cat": "Garten & Baumarkt",
    "hints": [],
-   "pub": 1796072633.0,
+   "pub": 1796079970.0,
    "quelle": "https://www.mydealz.de/deals/bosch-accessories-professional-diamanttrennscheibe-standard-for-universal-beton-mauerwerk-230-x-2223mm-zubehor-winkelschleifer-prime-2886450"
   },
   "2884277": {
@@ -4076,13 +3874,13 @@
   },
   "2886468": {
    "id": "2886468",
-   "raw": "Jack & Jones Herren Jeanshose Jack & Jones Male Locker Geschnitten Jjieddie Jjoriginal Mf 710 Noos Locker Geschnitten",
+   "raw": "163° - Jack & Jones Herren Jeanshose Jack & Jones Male Locker Geschnitten Jjieddie Jjoriginal Mf 710 Noos Locker Geschnitten",
    "title": "Jack & Jones Herren Jeanshose Jack & Jones Male Locker Geschnitten",
-   "grad": 0,
+   "grad": 163,
    "price": 10.7,
    "cat": "Mode",
    "hints": [],
-   "pub": 1796075899.0,
+   "pub": 1796079904.0,
    "quelle": "https://www.mydealz.de/deals/jack-jones-herren-jeanshose-jack-jones-male-locker-geschnitten-jjieddie-jjoriginal-mf-710-noos-locker-geschnitten-2886468"
   },
   "2886467": {
@@ -4120,9 +3918,9 @@
   },
   "2884112": {
    "id": "2884112",
-   "raw": "122° - Watchmen (2019) - Komplette HD Kaufserie - deutscher oder englischer Ton - IMDB 8,2 - HBO [Apple TV / Amazon Video]",
+   "raw": "135° - Watchmen (2019) - Komplette HD Kaufserie - deutscher oder englischer Ton - IMDB 8,2 - HBO [Apple TV / Amazon Video]",
    "title": "Watchmen (2019) Komplette HD Kaufserie",
-   "grad": 122,
+   "grad": 135,
    "price": 7.99,
    "cat": "Sport & Freizeit",
    "hints": [],
@@ -4131,9 +3929,9 @@
   },
   "2885151": {
    "id": "2885151",
-   "raw": "115° - Shaun of the Dead | 2004 | HD digital | IMDB 7,8 | Simon Pegg @ Amazon Video",
+   "raw": "117° - Shaun of the Dead | 2004 | HD digital | IMDB 7,8 | Simon Pegg @ Amazon Video",
    "title": "Shaun of the Dead",
-   "grad": 115,
+   "grad": 117,
    "price": 3.99,
    "cat": "Sport & Freizeit",
    "hints": [],
@@ -4161,6 +3959,204 @@
    "hints": [],
    "pub": 1796078208.0,
    "quelle": "https://www.mydealz.de/deals/zoom-m2-mictrak-32-bit-float-stereo-audiorekorder-im-mikrofon-format-usb-c-xy-135-db-spl-2886477"
+  },
+  "2886507": {
+   "id": "2886507",
+   "raw": "108° - PHILIPS OneBlade 360 Face & Body - elektrischer Rasierer, Trimmer & Bodygroomer, 3x 360 Klingen QP2834/31 25,50€ / QP2724/31 29,99€ (Prime)",
+   "title": "PHILIPS OneBlade 360 Face & Body",
+   "grad": 108,
+   "price": 25.5,
+   "cat": "Beauty & Pflege",
+   "hints": [],
+   "pub": 1796099374.0,
+   "quelle": "https://www.mydealz.de/deals/philips-oneblade-360-face-body-elektrischer-rasierer-trimmer-bodygroomer-3x-360-klingen-qp283431-prime-2886507"
+  },
+  "2886506": {
+   "id": "2886506",
+   "raw": "Reddening Switch 2 Controller 2 Stück, Switch Controller für Switch 2/Switch/Lite/OLED/PC",
+   "title": "Reddening Switch 2 Controller 2 Stück",
+   "grad": 0,
+   "price": 31.44,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1796080877.0,
+   "quelle": "https://www.mydealz.de/deals/reddening-switch-2-controller-2-stuck-switch-controller-fur-switch-2switchliteoledpc-2886506"
+  },
+  "2886534": {
+   "id": "2886534",
+   "raw": "INBUS Winkelschraubendreher Set 11tlg, 1.27–8mm, mit Kugelkopf Made in Germany 9,95€ / Teleskop Radmuttern-Schlüssel Set 4tlg, 19,95€",
+   "title": "INBUS Winkelschraubendreher Set 11tlg",
+   "grad": 0,
+   "price": 9.95,
+   "cat": "Garten & Baumarkt",
+   "hints": [],
+   "pub": 1796083190.0,
+   "quelle": "https://www.mydealz.de/deals/inbus-winkelschraubendreher-set-11tlg-127-8mm-mit-kugelkopf-made-in-germany-995eur-teleskop-radmuttern-schlussel-set-4tlg-1995eur-2886534"
+  },
+  "2886531": {
+   "id": "2886531",
+   "raw": "[Amazon Prime] Spätzlereibe, Spätzlehobel, Fackelmann",
+   "title": "Spätzlereibe",
+   "grad": 0,
+   "price": 4.99,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1796082913.0,
+   "quelle": "https://www.mydealz.de/deals/amazon-prime-spatzlereibe-spatzlehobel-fackelmann-2886531"
+  },
+  "2886526": {
+   "id": "2886526",
+   "raw": "Victorinox Swiss Classic Frühstücksmesser / Brötchenmesser Set 6-teilig | Wellenschliff [Amazon Prime]",
+   "title": "Victorinox Swiss Classic Frühstücksmesser / Brötchenmesser Set",
+   "grad": 0,
+   "price": 19.28,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1796082501.0,
+   "quelle": "https://www.mydealz.de/deals/victorinox-swiss-classic-fruhstucksmesser-brotchenmesser-set-6-teilig-wellenschliff-amazon-prime-2886526"
+  },
+  "2886521": {
+   "id": "2886521",
+   "raw": "LEGO Technic Aston Martin Aramco AMR25 F1 Auto 42240",
+   "title": "LEGO Technic Aston Martin Aramco AMR25 F1 Auto 42240",
+   "grad": 0,
+   "price": 149.99,
+   "cat": null,
+   "hints": [],
+   "pub": 1796082063.0,
+   "quelle": "https://www.mydealz.de/deals/lego-technic-aston-martin-aramco-amr25-f1-auto-42240-2886521"
+  },
+  "2886552": {
+   "id": "2886552",
+   "raw": "adidas Herren Grand Court Base 00s Schuhe",
+   "title": "adidas Herren Grand Court Base 00s Schuhe",
+   "grad": 0,
+   "price": 39.99,
+   "cat": "Mode",
+   "hints": [],
+   "pub": 1796084970.0,
+   "quelle": "https://www.mydealz.de/deals/adidas-herren-grand-court-base-00s-schuhe-2886552"
+  },
+  "2886542": {
+   "id": "2886542",
+   "raw": "Zweierpack Philips Sonicare 3100 elektrische Schallzahnbürste HX3675/13 42,99€ /OneBlade Intimate, Intimrasur mit Hautschutz 24,50€ (Prime)",
+   "title": "Zweierpack Philips Sonicare 3100 elektrische Schallzahnbürste",
+   "grad": 0,
+   "price": 42.99,
+   "cat": "Beauty & Pflege",
+   "hints": [],
+   "pub": 1796083938.0,
+   "quelle": "https://www.mydealz.de/deals/zweierpack-philips-sonicare-3100-elektrische-schallzahnburste-hx367513-4299eur-oneblade-intimate-intimrasur-mit-hautschutz-2450eur-prime-2886542"
+  },
+  "2886537": {
+   "id": "2886537",
+   "raw": "Turtle Beach PlayTrek Hartschalen-Reiseetui Mario Kart, Nintendo Switch 2 Amazon Prime",
+   "title": "Turtle Beach PlayTrek Hartschalen-Reiseetui Mario Kart",
+   "grad": 0,
+   "price": 19.99,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1796083395.0,
+   "quelle": "https://www.mydealz.de/deals/turtle-beach-playtrek-hartschalen-reiseetui-mario-kart-nintendo-switch-2-amazon-prime-2886537"
+  },
+  "2886555": {
+   "id": "2886555",
+   "raw": "Philips Sonicare kabellose Power Flosser Munddusche und DiamondClean 9000 elektrische Zahnbürste",
+   "title": "Philips Sonicare kabellose Power Flosser Munddusche und DiamondClean",
+   "grad": 0,
+   "price": 114.0,
+   "cat": "Beauty & Pflege",
+   "hints": [],
+   "pub": 1796085361.0,
+   "quelle": "https://www.mydealz.de/deals/sammelkartenspiel-top-trainer-box-30-jahre-2886555"
+  },
+  "2886553": {
+   "id": "2886553",
+   "raw": "KNIPEX Cobra-Set",
+   "title": "KNIPEX Cobra-Set",
+   "grad": 0,
+   "price": 119.0,
+   "cat": "Garten & Baumarkt",
+   "hints": [],
+   "pub": 1796085109.0,
+   "quelle": "https://www.mydealz.de/deals/sammelkartenspiel-top-trainer-box-30-jahre-2886553"
+  },
+  "2886575": {
+   "id": "2886575",
+   "raw": "Philips Multigroom 3000er-Serie All-in-One 7-teiliger Trimmer MG3930/15 24,50€ / Braun All-in-One Series 3 Multigroom AIO3535n 29,99€ (Prime",
+   "title": "Philips Multigroom 3000er-Serie All-in-One 7-teiliger Trimmer",
+   "grad": 0,
+   "price": 24.5,
+   "cat": "Beauty & Pflege",
+   "hints": [],
+   "pub": 1796093391.0,
+   "quelle": "https://www.mydealz.de/deals/philips-multigroom-3000er-serie-all-in-one-7-teiliger-trimmer-mg393015-2450eur-braun-all-in-one-series-3-multigroom-aio3535n-2999eur-prime-2886575"
+  },
+  "2886574": {
+   "id": "2886574",
+   "raw": "Ninja Foodi Power Nutri Mixer & Smoothie Maker, 3-in-1, 1200 W, Silber",
+   "title": "Ninja Foodi Power Nutri Mixer & Smoothie Maker",
+   "grad": 0,
+   "price": 110.0,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1796093021.0,
+   "quelle": "https://www.mydealz.de/deals/sammelkartenspiel-top-trainer-box-30-jahre-2886574"
+  },
+  "2886573": {
+   "id": "2886573",
+   "raw": "Dreo Luftbefeuchter für das Schlafzimmer, Kaltnebel-Ultraschallgerät mit 30",
+   "title": "Dreo Luftbefeuchter für das Schlafzimmer",
+   "grad": 0,
+   "price": 39.09,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1796092968.0,
+   "quelle": "https://www.mydealz.de/deals/dreo-luftbefeuchter-fur-das-schlafzimmer-kaltnebel-ultraschallgerat-mit-30-2886573"
+  },
+  "2886583": {
+   "id": "2886583",
+   "raw": "FUJIFILM instax Wide Evo Hybrid-Sofortbildkamera mit Display für Große Bilder | Selfiespiegel",
+   "title": "FUJIFILM instax Wide Evo Hybrid-Sofortbildkamera mit Display für Große",
+   "grad": 0,
+   "price": 270.0,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1796095732.0,
+   "quelle": "https://www.mydealz.de/deals/sammelkartenspiel-top-trainer-box-30-jahre-2886583"
+  },
+  "2886580": {
+   "id": "2886580",
+   "raw": "Brother DCP-J1360DW, 3-in-1 Tintendrucker, Duplex, ADF, 16 Seiten/Min.",
+   "title": "Brother DCP-J1360DW",
+   "grad": 0,
+   "price": 112.0,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1796094791.0,
+   "quelle": "https://www.mydealz.de/deals/sammelkartenspiel-top-trainer-box-30-jahre-2886580"
+  },
+  "2886577": {
+   "id": "2886577",
+   "raw": "Hercules DJMonitor 32 - Aktive Monitorlautsprecher 2 x 15 W RMS",
+   "title": "Hercules DJMonitor 32",
+   "grad": 0,
+   "price": 19.0,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1796094189.0,
+   "quelle": "https://www.mydealz.de/deals/sammelkartenspiel-top-trainer-box-30-jahre-2886577"
+  },
+  "2886584": {
+   "id": "2886584",
+   "raw": "Philips Avent ultra air Schnuller SCF349/55",
+   "title": "Philips Avent ultra air Schnuller SCF349/55",
+   "grad": 0,
+   "price": 7.5,
+   "cat": null,
+   "hints": [],
+   "pub": 1796097053.0,
+   "quelle": "https://www.mydealz.de/deals/philips-avent-ultra-air-schnuller-scf34955-2886584"
   }
  }
 }
