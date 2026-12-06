@@ -911,7 +911,7 @@
   "2889344"
  ],
  "vs_slot": "2026-12-06 08:00",
- "vs_poll": 1796549287.9088914,
+ "vs_poll": 1796569224.4121244,
  "vs_pool": {
   "2889086": {
    "id": "2889086",
@@ -923,17 +923,6 @@
    "hints": [],
    "pub": 1796491011.0,
    "quelle": "https://www.mydealz.de/deals/adidas-unisex-kids-streettalk-sneaker-kinderschuhe-grosse-355-eu-prime-2889086"
-  },
-  "2889172": {
-   "id": "2889172",
-   "raw": "147° - Lagavulin 16 Whisky prime",
-   "title": "Lagavulin 16 Whisky",
-   "grad": 147,
-   "price": 55.05,
-   "cat": "Haushalt",
-   "hints": [],
-   "pub": 1796421395.0,
-   "quelle": "https://www.mydealz.de/deals/lagavulin-16-whisky-prime-2889172"
   },
   "2889239": {
    "id": "2889239",
@@ -1001,61 +990,6 @@
    "pub": 1796453943.0,
    "quelle": "https://www.mydealz.de/deals/lego-botanicals-schaukelnde-pflanzen-11506-2889310"
   },
-  "2889338": {
-   "id": "2889338",
-   "raw": "146° - [Amazon] Sonos Play - Mobiler WLAN Speaker in Weiß",
-   "title": "Sonos Play Mobiler WLAN Speaker in Weiß",
-   "grad": 146,
-   "price": 223.2,
-   "cat": "Technik",
-   "hints": [],
-   "pub": 1796423804.0,
-   "quelle": "https://www.mydealz.de/deals/amazon-sonos-play-streaming-mobile-speaker-in-weiss-2889338"
-  },
-  "2889334": {
-   "id": "2889334",
-   "raw": "236° - Sonos Beam (Gen 2) The Smart Soundbar for TV, Music and More (White)",
-   "title": "Sonos Beam (Gen 2) The Smart Soundbar for TV, Music and More (White)",
-   "grad": 236,
-   "price": 279.2,
-   "cat": "Technik",
-   "hints": [],
-   "pub": 1796419737.0,
-   "quelle": "https://www.mydealz.de/deals/sonos-beam-gen-2-the-smart-soundbar-for-tv-music-and-more-white-2889334"
-  },
-  "2889321": {
-   "id": "2889321",
-   "raw": "189° - Fissler, Original-Profi Collection Pfannenset 2-teilig Amazon",
-   "title": "Fissler, Original-Profi Collection Pfannenset 2-teilig",
-   "grad": 189,
-   "price": 92.98,
-   "cat": "Haushalt",
-   "hints": [],
-   "pub": 1796420037.0,
-   "quelle": "https://www.mydealz.de/deals/fissler-original-profi-collection-pfannenset-2-teilig-amazon-2889321"
-  },
-  "2889357": {
-   "id": "2889357",
-   "raw": "[Amazon] Ravensburger Scotland Yard: Sherlock Holmes Edition (DE, 27344) für 20 € mit Prime (−26 %) | Brettspiel",
-   "title": "Ravensburger Scotland Yard: Sherlock Holmes Edition",
-   "grad": 0,
-   "price": 20.0,
-   "cat": null,
-   "hints": [],
-   "pub": 1796420235.0,
-   "quelle": "https://www.mydealz.de/deals/amazon-ravensburger-scotland-yard-sherlock-holmes-edition-de-27344-fur-20-eur-mit-prime-26-brettspiel-2889357"
-  },
-  "2889353": {
-   "id": "2889353",
-   "raw": "152° - [Prime/MM] LG GSXV90MCDE Side-by-Side Kühlschrank mit Gefrierfach (635 L, Energiekl. E) InstaView, Door-in-Door, Craft Ice, Wasserspender",
-   "title": "LG GSXV90MCDE Side-by-Side Kühlschrank mit Gefrierfach",
-   "grad": 152,
-   "price": 1299.0,
-   "cat": "Haushalt",
-   "hints": [],
-   "pub": 1796424144.0,
-   "quelle": "https://www.mydealz.de/deals/primemm-lg-gsxv90mcde-side-by-side-kuhlschrank-mit-gefrierfach-635-l-energiekl-e-instaview-door-in-door-craft-ice-wasserspender-2889353"
-  },
   "2889348": {
    "id": "2889348",
    "raw": "143° - Belkin AirTag Hülle mit Schlaufe (Secure Holder Schutzhülle für Apple Air Tag, Accessoire mit Kratzschutz) [Prime & Sparabo]",
@@ -1066,43 +1000,6 @@
    "hints": [],
    "pub": 1796455468.0,
    "quelle": "https://www.mydealz.de/deals/belkin-airtag-hulle-mit-schlaufe-prime-sparabo-2889348"
-  },
-  "2889345": {
-   "id": "2889345",
-   "raw": "229° - Sonos Five WLAN Speaker Five White",
-   "title": "Sonos Five WLAN Speaker Five White",
-   "grad": 229,
-   "price": 383.2,
-   "cat": "Technik",
-   "hints": [],
-   "pub": 1796421378.0,
-   "quelle": "https://www.mydealz.de/deals/sonos-five-wlan-speaker-five-white-2889345"
-  },
-  "2889344": {
-   "id": "2889344",
-   "raw": "176° - [Amazon] Sonos Sub Mini in Schwarz durch Coupon",
-   "title": "Sonos Sub Mini in Schwarz durch",
-   "grad": 176,
-   "price": 319.2,
-   "cat": "Technik",
-   "hints": [
-    "mit Coupon"
-   ],
-   "pub": 1796421009.0,
-   "quelle": "https://www.mydealz.de/deals/amazon-sonos-sub-mini-in-schwarz-durch-coupon-2889344"
-  },
-  "2889342": {
-   "id": "2889342",
-   "raw": "193° - Funny Frisch Ofen Chips Smoky BBQ Style 115g (Prime Spar-Abo)",
-   "title": "Funny Frisch Ofen Chips Smoky BBQ Style 115g",
-   "grad": 193,
-   "price": 1.0,
-   "cat": "Haushalt",
-   "hints": [
-    "nur im Spar-Abo"
-   ],
-   "pub": 1796421016.0,
-   "quelle": "https://www.mydealz.de/deals/funny-frisch-ofen-chips-smoky-bbq-style-prime-spar-abo-2889342"
   },
   "2889341": {
    "id": "2889341",
@@ -1115,30 +1012,6 @@
    "pub": 1796457674.0,
    "quelle": "https://www.mydealz.de/deals/vertigo-aus-dem-reich-der-toten-hd-kauf-imdb-82-prime-video-2889341"
   },
-  "2889361": {
-   "id": "2889361",
-   "raw": "235° - Sonos ERA 100 SL weiß",
-   "title": "Sonos ERA 100 SL weiß",
-   "grad": 235,
-   "price": 127.2,
-   "cat": "Technik",
-   "hints": [],
-   "pub": 1796421940.0,
-   "quelle": "https://www.mydealz.de/deals/sonos-era-100-sl-weiss-2889361"
-  },
-  "2889365": {
-   "id": "2889365",
-   "raw": "115° - Spirit of Yorkshire Filey Bay Port Finish Batch 1 Whisky 0.7l 46% (Spar-Abo)",
-   "title": "Spirit of Yorkshire Filey Bay Port Finish Batch 1 Whisky 0.7l 46%",
-   "grad": 115,
-   "price": 43.11,
-   "cat": "Haushalt",
-   "hints": [
-    "nur im Spar-Abo"
-   ],
-   "pub": 1796435305.0,
-   "quelle": "https://www.mydealz.de/deals/spirit-of-yorkshire-filey-bay-port-finish-batch-1-whisky-07l-46-spar-abo-2889365"
-  },
   "2889362": {
    "id": "2889362",
    "raw": "130° - PHILIPS Ambilight TV 65PQS8501/12 65 Zoll 4K QLED Smart-TV, 2026",
@@ -1149,17 +1022,6 @@
    "hints": [],
    "pub": 1796459525.0,
    "quelle": "https://www.mydealz.de/deals/philips-ambilight-tv-65pqs850112-65-zoll-4k-qled-smart-tv-2026-2889362"
-  },
-  "2889377": {
-   "id": "2889377",
-   "raw": "The Art of Gravity Falls Alex Hirsch Hardcover Buch Englisch - Prime",
-   "title": "The Art of Gravity Falls Alex Hirsch Hardcover Buch Englisch",
-   "grad": 0,
-   "price": 33.49,
-   "cat": "Sport & Freizeit",
-   "hints": [],
-   "pub": 1796423373.0,
-   "quelle": "https://www.mydealz.de/deals/the-art-of-gravity-falls-alex-hirsch-hardcover-buch-englisch-2889377"
   },
   "2889376": {
    "id": "2889376",
@@ -1173,17 +1035,6 @@
    ],
    "pub": 1796450177.0,
    "quelle": "https://www.mydealz.de/deals/lego-city-60511-klassischer-dampfzug-fur-5039-eur-statt-6299-eur-1260-eur-coupon-2889376"
-  },
-  "2889375": {
-   "id": "2889375",
-   "raw": "[Prime] Hisense WF3S8043BB3 Waschmachine mit Dampffunkunktion 8kg 1400 U/min WIFI",
-   "title": "Hisense WF3S8043BB3 Waschmachine mit Dampffunkunktion 8kg 1400 U/min",
-   "grad": 0,
-   "price": 299.04,
-   "cat": "Haushalt",
-   "hints": [],
-   "pub": 1796423144.0,
-   "quelle": "https://www.mydealz.de/deals/prime-hisense-wf3s8043bb3-waschmachine-mit-dampffunkunktion-8kg-1400-umin-wifi-2889375"
   },
   "2889374": {
    "id": "2889374",
@@ -1208,39 +1059,6 @@
    "hints": [],
    "pub": 1796461867.0,
    "quelle": "https://www.mydealz.de/deals/amazon-basics-aufbewahrungsbehalter-aus-tristan-kunststoff-22tlg-prime-2889373"
-  },
-  "2889372": {
-   "id": "2889372",
-   "raw": "202° - EA Sports FC 27 Standard Edition Nintendo Switch 2, FC27 für 27,99€ - Prime",
-   "title": "EA Sports FC 27 Standard Edition Nintendo Switch 2",
-   "grad": 202,
-   "price": 27.99,
-   "cat": "Gaming",
-   "hints": [],
-   "pub": 1796426174.0,
-   "quelle": "https://www.mydealz.de/deals/ea-sports-fc-27-standard-edition-nintendo-switch-2-fur-2799eur-2889372"
-  },
-  "2882803": {
-   "id": "2882803",
-   "raw": "935° - Pokémon Sammelkartenspiel: Super-Premium-Kollektion Prismatische Entwicklungen (Amazon Einladung)",
-   "title": "Pokémon Sammelkartenspiel: Super-Premium-Kollektion Prismatische",
-   "grad": 935,
-   "price": 104.99,
-   "cat": null,
-   "hints": [],
-   "pub": 1796425210.0,
-   "quelle": "https://www.mydealz.de/deals/pokemon-sammelkartenspiel-super-premium-kollektion-prismatische-entwicklungen-amazon-einladung-2882803"
-  },
-  "2889389": {
-   "id": "2889389",
-   "raw": "[Prime] Bauknecht BFP 5O41 PLT X, freistehender Geschirrspüler, 60 cm, 14 Maßgedecke, PowerClean, ActiveDry",
-   "title": "Bauknecht BFP 5O41 PLT X",
-   "grad": 0,
-   "price": 374.1,
-   "cat": "Haushalt",
-   "hints": [],
-   "pub": 1796425437.0,
-   "quelle": "https://www.mydealz.de/deals/prime-bauknecht-bfp-5o41-plt-x-freistehender-geschirrspuler-60-cm-14-massgedecke-powerclean-activedry-2889389"
   },
   "2889385": {
    "id": "2889385",
@@ -1310,17 +1128,6 @@
    "pub": 1796450046.0,
    "quelle": "https://www.mydealz.de/deals/adidas-run-70s-20-weiss-blau-fur-3279eur-amazon-2889398"
   },
-  "2889424": {
-   "id": "2889424",
-   "raw": "180° - Metroid Prime 4: Beyond ►24,91€ | Physisch - Modul | Nintendo Switch | Amazon Prime",
-   "title": "Metroid 4: Beyond",
-   "grad": 180,
-   "price": 23.74,
-   "cat": "Gaming",
-   "hints": [],
-   "pub": 1796436560.0,
-   "quelle": "https://www.mydealz.de/deals/metroid-prime-4-beyond-nintendo-switch-amazon-prime-2889424"
-  },
   "2889417": {
    "id": "2889417",
    "raw": "137° - STAR WARS Zero Company ►31,99€ I Disc | PlayStation 5 I Amazon Prime | PS5",
@@ -1386,17 +1193,6 @@
    "hints": [],
    "pub": 1796462388.0,
    "quelle": "https://www.mydealz.de/deals/skechers-slip-ins-mokassinshausschuhe-murette-scofield-warm-gefuttert-relaxed-fit-primeeschuhemodivi-2889437"
-  },
-  "2845398": {
-   "id": "2845398",
-   "raw": "545° - The Last Ninja Collection + Bonus Games (7 Spiele) | Modul ►24,68€ | Nintendo Switch | Hommage an goldene Zeiten | USK | Amazon Prime",
-   "title": "The Last Ninja Collection + Bonus Games",
-   "grad": 545,
-   "price": 24.68,
-   "cat": "Gaming",
-   "hints": [],
-   "pub": 1796433847.0,
-   "quelle": "https://www.mydealz.de/deals/the-last-ninja-collection-bonus-games-7-spiele-modul-2620eur-nintendo-switch-hommage-an-goldene-zeiten-usk-amazon-prime-2845398"
   },
   "2889448": {
    "id": "2889448",
@@ -1958,13 +1754,13 @@
   },
   "2889577": {
    "id": "2889577",
-   "raw": "Bose QuietComfort Kabellose Kopfhörer mit Mikrofon und Noise-Cancelling in schwarz oder weiß",
+   "raw": "106° - Bose QuietComfort Kabellose Kopfhörer mit Mikrofon und Noise-Cancelling in schwarz oder weiß",
    "title": "Bose QuietComfort Kabellose Kopfhörer mit Mikrofon und",
-   "grad": 0,
+   "grad": 106,
    "price": 151.96,
    "cat": "Technik",
    "hints": [],
-   "pub": 1796463063.0,
+   "pub": 1796552505.0,
    "quelle": "https://www.mydealz.de/deals/bose-quietcomfort-kabellose-kopfhorer-mit-mikrofon-und-noise-cancelling-2889577"
   },
   "2889573": {
@@ -2428,15 +2224,15 @@
   },
   "2889680": {
    "id": "2889680",
-   "raw": "Torabhaig Cnoc Na Mòine Chapter No. 3 Single Malt Scotch Whisky 0,7l 46% (Prime Spar-Abo) (39,94€ bei 5 Spar-Abos)",
+   "raw": "116° - Torabhaig Cnoc Na Mòine Chapter No. 3 Single Malt Scotch Whisky 0,7l 46% (Prime Spar-Abo) (39,94€ bei 5 Spar-Abos)",
    "title": "Torabhaig Cnoc Na Mòine Chapter No. 3 Single Malt Scotch Whisky 0",
-   "grad": 0,
+   "grad": 116,
    "price": 42.29,
    "cat": "Haushalt",
    "hints": [
     "nur im Spar-Abo"
    ],
-   "pub": 1796471531.0,
+   "pub": 1796552552.0,
    "quelle": "https://www.mydealz.de/deals/torabhaig-cnoc-na-moine-chapter-no-3-single-malt-scotch-whisky-07l-46-prime-spar-abo-3994eur-bei-5-spar-abos-2889680"
   },
   "2889717": {
@@ -2586,13 +2382,13 @@
   },
   "2889733": {
    "id": "2889733",
-   "raw": "Engelbert Strauss Workertasche e.s.motion, Größe one size, Farbe:lehm/torf PRIME",
+   "raw": "110° - Engelbert Strauss Workertasche e.s.motion, Größe one size, Farbe:lehm/torf PRIME",
    "title": "Engelbert Strauss Workertasche e.s.motion",
-   "grad": 0,
+   "grad": 110,
    "price": 16.54,
    "cat": "Garten & Baumarkt",
    "hints": [],
-   "pub": 1796476844.0,
+   "pub": 1796551442.0,
    "quelle": "https://www.mydealz.de/deals/engelbert-strauss-workertasche-esmotion-groayeone-size-farbelehmtorf-prime-2889733"
   },
   "2889736": {
@@ -3311,9 +3107,9 @@
   },
   "2890045": {
    "id": "2890045",
-   "raw": "110° - (Reisegröße) Sebamed Every Day Shampoo 50 ml, Haarshampoo für Damen und Herren (Prime Spar-Abo)",
+   "raw": "120° - (Reisegröße) Sebamed Every Day Shampoo 50 ml, Haarshampoo für Damen und Herren (Prime Spar-Abo)",
    "title": "(Reisegröße) Sebamed Every Day Shampoo 50 ml, Haarshampoo für Damen",
-   "grad": 110,
+   "grad": 120,
    "price": 0.95,
    "cat": "Beauty & Pflege",
    "hints": [
@@ -3324,13 +3120,13 @@
   },
   "2890042": {
    "id": "2890042",
-   "raw": "Einhell Original Stativ 85-170 cm, 5/8\" Stativgewinde inkl 1/4\" Gewinde-Adapter zB für Akku-Lampe, 85 cm - 170 cm Arbeitshöhe (Prime)",
+   "raw": "153° - Einhell Original Stativ 85-170 cm, 5/8\" Stativgewinde inkl 1/4\" Gewinde-Adapter zB für Akku-Lampe, 85 cm - 170 cm Arbeitshöhe (Prime)",
    "title": "Einhell Original Stativ 85-170 cm",
-   "grad": 0,
+   "grad": 153,
    "price": 31.99,
    "cat": "Garten & Baumarkt",
    "hints": [],
-   "pub": 1796536975.0,
+   "pub": 1796554172.0,
    "quelle": "https://www.mydealz.de/deals/einhell-original-stativ-85-170-cm-58-stativgewinde-inkl-14-gewinde-adapter-zb-fur-akku-lampe-85-cm-170-cm-arbeitshohe-prime-2890042"
   },
   "2890036": {
@@ -3401,24 +3197,24 @@
   },
   "2890090": {
    "id": "2890090",
-   "raw": "Sharknado – More Sharks, More Nado! – 10th Anniversary Edition - 4K Ultra HD Blu-ray @ Prime",
+   "raw": "137° - Sharknado – More Sharks, More Nado! – 10th Anniversary Edition - 4K Ultra HD Blu-ray @ Prime",
    "title": "Sharknado More Sharks",
-   "grad": 0,
+   "grad": 137,
    "price": 12.5,
    "cat": "Sport & Freizeit",
    "hints": [],
-   "pub": 1796545112.0,
+   "pub": 1796555104.0,
    "quelle": "https://www.mydealz.de/deals/sharknado-more-sharks-more-nado-10th-anniversary-edition-4k-ultra-hd-blu-ray-at-prime-2890090"
   },
   "2890088": {
    "id": "2890088",
-   "raw": "Super Mario Odyssey - Nintendo Switch - USK 6 - Modul - Prime / Otto UP",
+   "raw": "111° - Super Mario Odyssey - Nintendo Switch - USK 6 - Modul - Prime / Otto UP",
    "title": "Super Mario Odyssey",
-   "grad": 0,
+   "grad": 111,
    "price": 44.95,
    "cat": "Gaming",
    "hints": [],
-   "pub": 1796544759.0,
+   "pub": 1796565102.0,
    "quelle": "https://www.mydealz.de/deals/super-mario-odyssey-nintendo-switch-usk-prime-otto-up-2890088"
   },
   "2890084": {
@@ -3434,20 +3230,20 @@
   },
   "2890080": {
    "id": "2890080",
-   "raw": "[amazon prime] STONE REEF Innensechskantschlüssel Set 13 tlg 1,27-10 mm Kugelkopf farbig",
+   "raw": "162° - [amazon prime] STONE REEF Innensechskantschlüssel Set 13 tlg 1,27-10 mm Kugelkopf farbig",
    "title": "STONE REEF Innensechskantschlüssel Set 13 tlg 1",
-   "grad": 0,
+   "grad": 162,
    "price": 9.49,
    "cat": "Garten & Baumarkt",
    "hints": [],
-   "pub": 1796544073.0,
+   "pub": 1796551271.0,
    "quelle": "https://www.mydealz.de/deals/amazon-prime-stone-reef-innensechskantschlussel-set-13-tlg-127-10-mm-kugelkopf-farbig-2890080"
   },
   "2876458": {
    "id": "2876458",
-   "raw": "121° - PiCK UP! Original Thekenaufsteller (24 x 28 g = 672 g) per Spar-Abo (Prime)",
+   "raw": "151° - PiCK UP! Original Thekenaufsteller (24 x 28 g = 672 g) per Spar-Abo (Prime)",
    "title": "PiCK UP! Original Thekenaufsteller",
-   "grad": 121,
+   "grad": 151,
    "price": 9.07,
    "cat": "Haushalt",
    "hints": [
@@ -3490,6 +3286,259 @@
    "hints": [],
    "pub": 1796548205.0,
    "quelle": "https://www.mydealz.de/deals/knoppers-kokosriegel-5-x-40-g-200-g-prime-2890120"
+  },
+  "2890142": {
+   "id": "2890142",
+   "raw": "(Prime) BOSS Anett SM Flap Wallet Geldbörse",
+   "title": "BOSS Anett SM Flap Wallet Geldbörse",
+   "grad": 0,
+   "price": 14.8,
+   "cat": "Mode",
+   "hints": [],
+   "pub": 1796549476.0,
+   "quelle": "https://www.mydealz.de/deals/boss-anett-sm-flap-wallet-geldborse-2890142"
+  },
+  "2890131": {
+   "id": "2890131",
+   "raw": "132° - [Prime] 1L Bodum Kenya French Press Kaffeebereiter",
+   "title": "1L Bodum Kenya French Press Kaffeebereiter",
+   "grad": 132,
+   "price": 8.2,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1796558420.0,
+   "quelle": "https://www.mydealz.de/deals/prime-bodum-kenya-french-press-kaffeebereiter-2890131"
+  },
+  "2885847": {
+   "id": "2885847",
+   "raw": "441° - Paladone Super Mario Lampe Pilz / Mushroom Icon Light - Figurenlicht Nachtlicht - Prime",
+   "title": "Paladone Super Mario Lampe Pilz / Mushroom Icon Light",
+   "grad": 441,
+   "price": 7.74,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1796551224.0,
+   "quelle": "https://www.mydealz.de/deals/super-mario-lampe-pilz-mushroom-icon-light-prime-2885847"
+  },
+  "2890173": {
+   "id": "2890173",
+   "raw": "Axus AXD55 Digitalpiano, 88 gewichtete Hammertasten und Sustainpedal",
+   "title": "Axus AXD55 Digitalpiano",
+   "grad": 0,
+   "price": 95.11,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1796552692.0,
+   "quelle": "https://www.mydealz.de/deals/axus-axd55-digitalpiano-88-gewichtete-hammertasten-und-sustainpedal-2890173"
+  },
+  "2890172": {
+   "id": "2890172",
+   "raw": "141° - INIU Zigarettenanzünder USB C Adapter 60W, Auto KFZ Ladegerät 16V",
+   "title": "INIU Zigarettenanzünder USB C Adapter 60W",
+   "grad": 141,
+   "price": 4.34,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1796558862.0,
+   "quelle": "https://www.mydealz.de/deals/iniu-zigarettenanzunder-usb-c-adapter-60w-auto-kfz-ladegerat-16v-2890172"
+  },
+  "2890165": {
+   "id": "2890165",
+   "raw": "Super Mario - Nintendo Spardose Paladone offiziell @ Prime",
+   "title": "Super Mario Nintendo Spardose Paladone offiziell @",
+   "grad": 0,
+   "price": 13.49,
+   "cat": null,
+   "hints": [],
+   "pub": 1796552164.0,
+   "quelle": "https://www.mydealz.de/deals/super-mario-nintendo-spardose-at-prime-2890165"
+  },
+  "2890161": {
+   "id": "2890161",
+   "raw": "Arcade1Up Time Crisis Deluxe Machine",
+   "title": "Arcade1Up Time Crisis Deluxe Machine",
+   "grad": 0,
+   "price": 476.9,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1796551649.0,
+   "quelle": "https://www.mydealz.de/deals/arcade1up-time-crisis-deluxe-machine-2890161"
+  },
+  "2890189": {
+   "id": "2890189",
+   "raw": "Contour Unimouse Ergonomische Maus | Einstellbare Neigung von 35°-70°, 6 programmierbare Tasten, Daumenauflage",
+   "title": "Contour Unimouse Ergonomische Maus",
+   "grad": 0,
+   "price": 75.0,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1796553694.0,
+   "quelle": "https://www.mydealz.de/deals/contour-unimouse-ergonomische-maus-einstellbare-neigung-von-35-70-6-programmierbare-tasten-daumenauflage-2890189"
+  },
+  "2890184": {
+   "id": "2890184",
+   "raw": "154° - [Amazon Prime/Mediamarkt Abholung] Fireshine Games Balatro Special Edition - [Nintendo Switch]",
+   "title": "Fireshine Games Balatro Special Edition",
+   "grad": 154,
+   "price": 18.99,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1796563740.0,
+   "quelle": "https://www.mydealz.de/deals/amazon-primemediamarkt-abholung-fireshine-games-balatro-special-edition-nintendo-switch-2890184"
+  },
+  "2890182": {
+   "id": "2890182",
+   "raw": "LEGO Speed Champions BMW M3 (E30) 77263",
+   "title": "LEGO Speed Champions BMW M3",
+   "grad": 0,
+   "price": 18.99,
+   "cat": null,
+   "hints": [],
+   "pub": 1796553219.0,
+   "quelle": "https://www.mydealz.de/deals/lego-speed-champions-bmw-m3-e30-77263-2890182"
+  },
+  "2890203": {
+   "id": "2890203",
+   "raw": "Scheppach TB99 Werkzeugkoffer gefüllt 90-tlg Werkzeug Set | Werkstattkoffer bestückt mit Schraubenschlüssel, Hammer, Zange, Schraubenzieher",
+   "title": "Scheppach TB99 Werkzeugkoffer gefüllt 90-tlg Werkzeug Set",
+   "grad": 0,
+   "price": 42.0,
+   "cat": "Garten & Baumarkt",
+   "hints": [],
+   "pub": 1796555586.0,
+   "quelle": "https://www.mydealz.de/deals/scheppach-tb99-werkzeugkoffer-gefullt-90-tlg-werkzeug-set-werkstattkoffer-bestuckt-mit-schraubenschlussel-hammer-zange-schraubenzieher-2890203"
+  },
+  "2890200": {
+   "id": "2890200",
+   "raw": "HUAWEI Watch GT 6 Pro Smartwatch, GPS Sportuhr mit EKG, 46mm, Schwarz",
+   "title": "HUAWEI Watch GT 6 Pro Smartwatch",
+   "grad": 0,
+   "price": 239.0,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1796554859.0,
+   "quelle": "https://www.mydealz.de/deals/huawei-watch-gt-6-pro-smartwatch-gps-sportuhr-mit-ekg-46mm-schwarz-2890200"
+  },
+  "2890199": {
+   "id": "2890199",
+   "raw": "119° - Zoch Heckmeck am Bratwurmeck (2–7 Spieler ab 8 Jahren, mit 8 Würfeln, 16 Spielplättchen, ca. 20 Minuten Spielzeit, Made in Germany) Prime",
+   "title": "Zoch Heckmeck am Bratwurmeck",
+   "grad": 119,
+   "price": 7.49,
+   "cat": null,
+   "hints": [],
+   "pub": 1796567208.0,
+   "quelle": "https://www.mydealz.de/deals/zoch-heckmeck-am-bratwurmeck-2-7-spieler-ab-8-jahren-mit-8-wurfeln-16-spielplattchen-ca-20-minuten-spielzeit-made-in-germany-prime-2890199"
+  },
+  "2890198": {
+   "id": "2890198",
+   "raw": "127° - 4 Ersatzbürsten Beurer SC Premium Whiten Bürstenköpfe für elektrische Zahnbürste & Philips Sonicare Schallzahnbürsten (Prime)",
+   "title": "4 Ersatzbürsten Beurer SC Premium Whiten Bürstenköpfe für elektrische",
+   "grad": 127,
+   "price": 6.75,
+   "cat": "Beauty & Pflege",
+   "hints": [],
+   "pub": 1796565527.0,
+   "quelle": "https://www.mydealz.de/deals/4-ersatzbursten-beurer-sc-premium-whiten-burstenkopfe-fur-elektrische-zahnburste-philips-sonicare-schallzahnbursten-prime-2890198"
+  },
+  "2890227": {
+   "id": "2890227",
+   "raw": "Pokémon-Sammelkartenspiel: Deckbau-Kollektion (1 holografische Karte, 39 Trainerkarten & 1 Boosterpack) Pokemon",
+   "title": "Pokémon-Sammelkartenspiel: Deckbau-Kollektion",
+   "grad": 0,
+   "price": 10.99,
+   "cat": null,
+   "hints": [],
+   "pub": 1796558057.0,
+   "quelle": "https://www.mydealz.de/deals/pokemon-sammelkartenspiel-deckbau-kollektion-1-holografische-karte-39-trainerkarten-1-boosterpack-2890227"
+  },
+  "2890225": {
+   "id": "2890225",
+   "raw": "143° - Schmidt Spielesammlung mit 300 Spielmöglichkeiten (Brett-, Würfel- und Kartenspiele, ab 6 Jahren, ab 1 Spieler) Amazon Prime",
+   "title": "Schmidt Spielesammlung mit 300 Spielmöglichkeiten",
+   "grad": 143,
+   "price": 15.99,
+   "cat": null,
+   "hints": [],
+   "pub": 1796564584.0,
+   "quelle": "https://www.mydealz.de/deals/schmidt-spielesammlung-mit-300-spielmoglichkeiten-brett-wurfel-und-kartenspiele-ab-6-jahren-ab-1-spieler-amazon-prime-2890225"
+  },
+  "2890251": {
+   "id": "2890251",
+   "raw": "213° - Anno 117: Pax Romana ~ 24,95€ | PlayStation 5 (PS5) | Amazon Prime / Otto Up+",
+   "title": "Anno 117: Pax Romana ~",
+   "grad": 213,
+   "price": 24.95,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1796564088.0,
+   "quelle": "https://www.mydealz.de/deals/anno-117-pax-romana-2495eur-playstation-5-ps5-amazon-prime-otto-up-2890251"
+  },
+  "2890239": {
+   "id": "2890239",
+   "raw": "Crocs Brooklyn Buckle Low Wedge Damen Plateau-Pantoletten (Schwarz, Gr. 33/34 bis 42/43) (Prime)",
+   "title": "Crocs Brooklyn Buckle Low Wedge Damen Plateau-Pantoletten",
+   "grad": 0,
+   "price": 22.0,
+   "cat": "Mode",
+   "hints": [],
+   "pub": 1796559074.0,
+   "quelle": "https://www.mydealz.de/deals/crocs-brooklyn-buckle-low-wedge-damen-plateau-pantoletten-schwarz-gr-3334-bis-4243-prime-2890239"
+  },
+  "2890262": {
+   "id": "2890262",
+   "raw": "141° - adidas Damen Ultimashow 2.0 Sneaker Gr. 36-40+44 [Prime]",
+   "title": "adidas Damen Ultimashow 2.0 Sneaker Gr. 36-40+44",
+   "grad": 141,
+   "price": 26.99,
+   "cat": "Sport & Freizeit",
+   "hints": [],
+   "pub": 1796566374.0,
+   "quelle": "https://www.mydealz.de/deals/adidas-damen-ultimashow-20-schuhe-gr-36-4044-2890262"
+  },
+  "2890255": {
+   "id": "2890255",
+   "raw": "(Prime) CLIF BAR Chocolate Almond Fudge 12x68g",
+   "title": "CLIF BAR Chocolate Almond Fudge 12x68g",
+   "grad": 0,
+   "price": 13.11,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1796560755.0,
+   "quelle": "https://www.mydealz.de/deals/clif-bar-chocolate-almond-fudge-12x68g-2890255"
+  },
+  "2890268": {
+   "id": "2890268",
+   "raw": "4x SONGMICS Schwerlastregal, pro Stück 15,25€, 90 x 40 x 180 cm Maße, 175 kg Tragkraft pro Boden, mit Stahlgestell, insg. 875 kg belastbar",
+   "title": "4x SONGMICS Schwerlastregal",
+   "grad": 0,
+   "price": 60.98,
+   "cat": "Garten & Baumarkt",
+   "hints": [],
+   "pub": 1796562074.0,
+   "quelle": "https://www.mydealz.de/deals/4x-songmics-schwerlastregal-pro-stuck-1525eur-90-x-40-x-180-cm-masse-175-kg-tragkraft-pro-boden-mit-stahlgestell-insg-875-kg-belastbar-2890268"
+  },
+  "2890281": {
+   "id": "2890281",
+   "raw": "Albaöl Airfryerspray 2x190ml",
+   "title": "Albaöl Airfryerspray 2x190ml",
+   "grad": 0,
+   "price": 5.08,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1796564424.0,
+   "quelle": "https://www.mydealz.de/deals/albaol-airfryerspray-2x190ml-2890281"
+  },
+  "2890300": {
+   "id": "2890300",
+   "raw": "Himalaya Botanique Whitening Zahnpasta Simply Peppermint 150 g NEU OVP",
+   "title": "Himalaya Botanique Whitening Zahnpasta Simply Peppermint 150 g NEU OVP",
+   "grad": 0,
+   "price": 5.47,
+   "cat": "Beauty & Pflege",
+   "hints": [],
+   "pub": 1796568298.0,
+   "quelle": "https://www.mydealz.de/deals/himalaya-botanique-whitening-zahnpasta-simply-peppermint-150-g-neu-ovp-2890300"
   }
  }
 }
