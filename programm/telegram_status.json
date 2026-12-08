@@ -8,164 +8,6 @@
   4
  ],
  "vs": {
-  "2877806": {
-   "id": "2877806",
-   "raw": "225° - [Prime] STANLEY Multi-Schraubendreher, 34-tlg. Set, STHT0-70885",
-   "title": "STANLEY Multi-Schraubendreher",
-   "grad": 225,
-   "price": 6.84,
-   "cat": "Garten & Baumarkt",
-   "hints": [],
-   "pub": 1796505695.0,
-   "quelle": "https://www.mydealz.de/deals/prime-stanley-multi-schraubendreher-34-tlg-set-stht0-70885-2877806",
-   "marke": "Stanley",
-   "asin": "B00DY1Y22Y",
-   "link": "https://www.amazon.de/dp/B00DY1Y22Y",
-   "t": 1796540403.9114065,
-   "state": "",
-   "list": 104,
-   "ids": [
-    "2877806",
-    "2889282",
-    "2889321",
-    "2889424",
-    "2889384",
-    "2889344"
-   ],
-   "label": "08:00"
-  },
-  "2889282": {
-   "id": "2889282",
-   "raw": "196° - (Prime) Bosch Professional 10 Stück HSS Spiralbohrer PointTeQ (für Metall, 2,4 x 30 x 57 mm, Zubehör Bohrschrauber) - auch andere Größen",
-   "title": "Bosch Professional 10 Stück HSS Spiralbohrer PointTeQ",
-   "grad": 196,
-   "price": 3.49,
-   "cat": "Garten & Baumarkt",
-   "hints": [],
-   "pub": 1796412911.0,
-   "quelle": "https://www.mydealz.de/deals/prime-bosch-professional-10-stuck-hss-spiralbohrer-pointteq-fur-metall-24-x-30-x-57-mm-zubehor-bohrschrauber-auch-andere-grossen-2889282",
-   "marke": "Bosch",
-   "asin": "B078W4JXT3",
-   "link": "https://www.amazon.de/dp/B078W4JXT3",
-   "t": 1796540403.9114065,
-   "state": "",
-   "list": 104,
-   "ids": [
-    "2877806",
-    "2889282",
-    "2889321",
-    "2889424",
-    "2889384",
-    "2889344"
-   ],
-   "label": "08:00"
-  },
-  "2889321": {
-   "id": "2889321",
-   "raw": "189° - Fissler, Original-Profi Collection Pfannenset 2-teilig Amazon",
-   "title": "Fissler, Original-Profi Collection Pfannenset 2-teilig",
-   "grad": 189,
-   "price": 92.98,
-   "cat": "Haushalt",
-   "hints": [],
-   "pub": 1796420037.0,
-   "quelle": "https://www.mydealz.de/deals/fissler-original-profi-collection-pfannenset-2-teilig-amazon-2889321",
-   "marke": "Fissler",
-   "asin": "B0CHRY437C",
-   "link": "https://www.amazon.de/dp/B0CHRY437C",
-   "t": 1796540403.9114065,
-   "state": "",
-   "list": 104,
-   "ids": [
-    "2877806",
-    "2889282",
-    "2889321",
-    "2889424",
-    "2889384",
-    "2889344"
-   ],
-   "label": "08:00"
-  },
-  "2889424": {
-   "id": "2889424",
-   "raw": "180° - Metroid Prime 4: Beyond ►24,91€ | Physisch - Modul | Nintendo Switch | Amazon Prime",
-   "title": "Metroid 4: Beyond",
-   "grad": 180,
-   "price": 23.74,
-   "cat": "Gaming",
-   "hints": [],
-   "pub": 1796436560.0,
-   "quelle": "https://www.mydealz.de/deals/metroid-prime-4-beyond-nintendo-switch-amazon-prime-2889424",
-   "marke": "Nintendo",
-   "asin": "B071KBX7CM",
-   "link": "https://www.amazon.de/dp/B071KBX7CM",
-   "t": 1796540403.9114065,
-   "state": "",
-   "list": 104,
-   "ids": [
-    "2877806",
-    "2889282",
-    "2889321",
-    "2889424",
-    "2889384",
-    "2889344"
-   ],
-   "label": "08:00"
-  },
-  "2889384": {
-   "id": "2889384",
-   "raw": "179° - SodaStream Quick Connect CO2-Zylinder, Reservezylinder für bis zu 60LSprudelwasser, Pink, kompatibel mit Duo... (Prime)",
-   "title": "SodaStream Quick Connect CO2-Zylinder",
-   "grad": 179,
-   "price": 15.23,
-   "cat": "Haushalt",
-   "hints": [],
-   "pub": 1796447369.0,
-   "quelle": "https://www.mydealz.de/deals/sodastream-quick-connect-co2-zylinder-reservezylinder-fur-bis-zu-60lsprudelwasser-pink-kompatibel-mit-duo-prime-2889384",
-   "marke": "SodaStream",
-   "asin": "B09CQHC29Z",
-   "link": "https://www.amazon.de/dp/B09CQHC29Z",
-   "t": 1796540403.9114065,
-   "state": "",
-   "list": 104,
-   "ids": [
-    "2877806",
-    "2889282",
-    "2889321",
-    "2889424",
-    "2889384",
-    "2889344"
-   ],
-   "label": "08:00"
-  },
-  "2889344": {
-   "id": "2889344",
-   "raw": "176° - [Amazon] Sonos Sub Mini in Schwarz durch Coupon",
-   "title": "Sonos Sub Mini in Schwarz durch",
-   "grad": 176,
-   "price": 319.2,
-   "cat": "Technik",
-   "hints": [
-    "mit Coupon"
-   ],
-   "pub": 1796421009.0,
-   "quelle": "https://www.mydealz.de/deals/amazon-sonos-sub-mini-in-schwarz-durch-coupon-2889344",
-   "marke": "Sonos",
-   "asin": "B0BF7MD3TS",
-   "link": "https://www.amazon.de/dp/B0BF7MD3TS",
-   "t": 1796540403.9114065,
-   "state": "",
-   "list": 104,
-   "ids": [
-    "2877806",
-    "2889282",
-    "2889321",
-    "2889424",
-    "2889384",
-    "2889344"
-   ],
-   "label": "08:00"
-  },
   "2890251": {
    "id": "2890251",
    "raw": "213° - Anno 117: Pax Romana ~ 24,95€ | PlayStation 5 (PS5) | Amazon Prime / Otto Up+",
@@ -637,6 +479,162 @@
     "2890955"
    ],
    "label": "18:00"
+  },
+  "2889752": {
+   "id": "2889752",
+   "raw": "258° - Hasbro Trivial Pursuit Classic Edition – Quiz-Brettspiel mit 2.400 Fragen (6 Wissensbereiche, 400 Karten, 2–6 Spieler, ab 16 Jahren) Prime",
+   "title": "Hasbro Trivial Pursuit Classic Edition",
+   "grad": 258,
+   "price": 17.86,
+   "cat": null,
+   "hints": [],
+   "pub": 1796639028.0,
+   "quelle": "https://www.mydealz.de/deals/hasbro-trivial-pursuit-classic-edition-quiz-brettspiel-mit-2400-fragen-6-wissensbereiche-400-karten-2-6-spieler-ab-16-jahren-prime-2889752",
+   "marke": "Hasbro",
+   "asin": "B06XYTLWN5",
+   "link": "https://www.amazon.de/dp/B06XYTLWN5",
+   "t": 1796713217.6306674,
+   "state": "",
+   "list": 108,
+   "ids": [
+    "2889752",
+    "2869196",
+    "2872406",
+    "2849318",
+    "2889176",
+    "2890796"
+   ],
+   "label": "08:00"
+  },
+  "2869196": {
+   "id": "2869196",
+   "raw": "241° - Cosori Dual Basket Airfryer – Heißluftfritteuse mit Sichtfenster, 2 Kammern, 8,5 l, NTC-Temperatursteuerung, Touch-Bedienung, Warmweiß",
+   "title": "Cosori Dual Basket Airfryer",
+   "grad": 241,
+   "price": 109.99,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1796636195.0,
+   "quelle": "https://www.mydealz.de/deals/cosori-dual-basket-airfryer-heissluftfritteuse-mit-sichtfenster-2-kammern-85-l-ntc-temperatursteuerung-touch-bedienung-warmweiss-2869196",
+   "marke": "Cosori",
+   "asin": "B0FJY73DG9",
+   "link": "https://www.amazon.de/dp/B0FJY73DG9",
+   "t": 1796713217.6306674,
+   "state": "",
+   "list": 108,
+   "ids": [
+    "2889752",
+    "2869196",
+    "2872406",
+    "2849318",
+    "2889176",
+    "2890796"
+   ],
+   "label": "08:00"
+  },
+  "2872406": {
+   "id": "2872406",
+   "raw": "235° - [Prime] UGREEN Zapix 2-in-1 Qi2 25W Magnetisches Kabelloses Ladegerät inkl Kabel kompatibel mit MagSafe für Iphone AirPods schwarz weiß",
+   "title": "UGREEN Zapix 2-in-1 Qi2 25W Magnetisches Kabelloses Ladegerät inkl",
+   "grad": 235,
+   "price": 28.49,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1796706531.0,
+   "quelle": "https://www.mydealz.de/deals/prime-ugreen-zapix-2-in-1-qi2-25w-magnetisches-kabelloses-ladegerat-inkl-kabel-kompatibel-mit-magsafe-fur-iphone-airpods-schwarz-weiss-2872406",
+   "marke": "Ugreen",
+   "asin": "B0FXGSDNL4",
+   "link": "https://www.amazon.de/dp/B0FXGSDNL4",
+   "t": 1796713217.6306674,
+   "state": "",
+   "list": 108,
+   "ids": [
+    "2889752",
+    "2869196",
+    "2872406",
+    "2849318",
+    "2889176",
+    "2890796"
+   ],
+   "label": "08:00"
+  },
+  "2849318": {
+   "id": "2849318",
+   "raw": "221° - [Amazon Prime] UGREEN Hi-Res Bluetooth 6.0 Adapter/ Empfänger LDAC 3,5mm AUX 10m für Lautsprecher Verstärker Stereoanlagen",
+   "title": "UGREEN Hi-Res Bluetooth 6.0 Adapter/ Empfänger LDAC 3",
+   "grad": 221,
+   "price": 16.61,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1796622978.0,
+   "quelle": "https://www.mydealz.de/deals/amazon-prime-ugreen-hi-res-bluetooth-60-adapter-empfanger-ldac-35mm-aux-10m-fur-lautsprecher-verstarker-stereoanlagen-2849318",
+   "marke": "Ugreen",
+   "asin": "B0G2C2LHF3",
+   "link": "https://www.amazon.de/dp/B0G2C2LHF3",
+   "t": 1796713217.6306674,
+   "state": "",
+   "list": 108,
+   "ids": [
+    "2889752",
+    "2869196",
+    "2872406",
+    "2849318",
+    "2889176",
+    "2890796"
+   ],
+   "label": "08:00"
+  },
+  "2889176": {
+   "id": "2889176",
+   "raw": "205° - Bosch Hochdruckreiniger EasyAquatak 110 | Prime",
+   "title": "Bosch Hochdruckreiniger EasyAquatak 110",
+   "grad": 205,
+   "price": 52.1,
+   "cat": "Garten & Baumarkt",
+   "hints": [],
+   "pub": 1796664040.0,
+   "quelle": "https://www.mydealz.de/deals/bosch-hochdruckreiniger-easyaquatak-110-prime-2889176",
+   "marke": "Bosch",
+   "asin": "B077ZKKBFM",
+   "link": "https://www.amazon.de/dp/B077ZKKBFM",
+   "t": 1796713217.6306674,
+   "state": "",
+   "list": 108,
+   "ids": [
+    "2889752",
+    "2869196",
+    "2872406",
+    "2849318",
+    "2889176",
+    "2890796"
+   ],
+   "label": "08:00"
+  },
+  "2890796": {
+   "id": "2890796",
+   "raw": "197° - FRITZ!Repeater 3000 AX Amazon oder Ebay 150,99€ von Fritz | WLAN Mesh Erweiterung | Wi-Fi 6 4,2 GBit/s Triband WLAN (2,4/5/5 GHz)",
+   "title": "FRITZ!Repeater 3000 AX oder Ebay von Fritz",
+   "grad": 197,
+   "price": 149.99,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1796644358.0,
+   "quelle": "https://www.mydealz.de/deals/fritzrepeater-3000-ax-amazon-oder-ebay-15099eur-von-fritz-wlan-mesh-erweiterung-wi-fi-6-42-gbits-triband-wlan-2455-ghz-2890796",
+   "marke": "Fritz",
+   "asin": "B0BKGZZP2P",
+   "link": "https://www.amazon.de/dp/B0BKGZZP2P",
+   "t": 1796713217.6306674,
+   "state": "",
+   "list": 108,
+   "ids": [
+    "2889752",
+    "2869196",
+    "2872406",
+    "2849318",
+    "2889176",
+    "2890796"
+   ],
+   "label": "08:00"
   }
  },
  "vs_seen": [
@@ -923,10 +921,16 @@
   "2877927",
   "2873032",
   "2873841",
-  "2890955"
+  "2890955",
+  "2889752",
+  "2869196",
+  "2872406",
+  "2849318",
+  "2889176",
+  "2890796"
  ],
- "vs_slot": "2026-12-07 18:00",
- "vs_poll": 1796692616.7819984,
+ "vs_slot": "2026-12-08 08:00",
+ "vs_poll": 1796712430.9347844,
  "vs_pool": {
   "2889804": {
    "id": "2889804",
@@ -949,17 +953,6 @@
    "hints": [],
    "pub": 1796645112.0,
    "quelle": "https://www.mydealz.de/deals/super-mario-lampe-pilz-mushroom-icon-light-prime-2885847"
-  },
-  "2890173": {
-   "id": "2890173",
-   "raw": "114° - Axus AXD55 Digitalpiano, 88 gewichtete Hammertasten und Sustainpedal",
-   "title": "Axus AXD55 Digitalpiano",
-   "grad": 114,
-   "price": 95.11,
-   "cat": "Technik",
-   "hints": [],
-   "pub": 1796590487.0,
-   "quelle": "https://www.mydealz.de/deals/axus-axd55-digitalpiano-88-gewichtete-hammertasten-und-sustainpedal-2890173"
   },
   "2890161": {
    "id": "2890161",
@@ -1016,17 +1009,6 @@
    "pub": 1796670879.0,
    "quelle": "https://www.mydealz.de/deals/philips-avent-connected-babykamera-scd64326-full-hd-app-nachtsicht-2-fach-zoom-gegensprechen-verschlusselt-amazon-2890345"
   },
-  "2890359": {
-   "id": "2890359",
-   "raw": "125° - Playmobil 72225 Adventskalender Dino-Expedition, 24‑Tage‑Abenteuer mit Forscher, Dinosauriern, Fossilien & Urwald‑Szene (Prime)",
-   "title": "Playmobil 72225 Adventskalender Dino-Expedition",
-   "grad": 125,
-   "price": 15.0,
-   "cat": "Haushalt",
-   "hints": [],
-   "pub": 1796588517.0,
-   "quelle": "https://www.mydealz.de/deals/playmobil-72225-adventskalender-dino-expedition-24tageabenteuer-mit-forscher-dinosauriern-fossilien-urwaldszene-prime-2890359"
-  },
   "2890354": {
    "id": "2890354",
    "raw": "134° - [Amazon Spar-Abo] 100 Kaffeekapseln by Amazon Ristretto Intenso, Nespresso-kompatibel, Intensität 11 - nur 12,4 Cent pro Kapsel",
@@ -1039,17 +1021,6 @@
    ],
    "pub": 1796621936.0,
    "quelle": "https://www.mydealz.de/deals/amazon-spar-abo-100-kaffeekapseln-by-amazon-ristretto-intenso-nespresso-kompatibel-intensitat-11-nur-124-cent-pro-kapsel-2890354"
-  },
-  "2890376": {
-   "id": "2890376",
-   "raw": "122° - Pulp Fiction (Back-To-Black-Serie) [Vinyl LP] | Soundtrack / OST @ Prime",
-   "title": "Pulp Fiction",
-   "grad": 122,
-   "price": 17.59,
-   "cat": "Sport & Freizeit",
-   "hints": [],
-   "pub": 1796590324.0,
-   "quelle": "https://www.mydealz.de/deals/pulp-fiction-back-to-black-serie-vinyl-lp-soundtrack-ost-at-prime-2890376"
   },
   "2890375": {
    "id": "2890375",
@@ -1072,28 +1043,6 @@
    "hints": [],
    "pub": 1796606253.0,
    "quelle": "https://www.mydealz.de/deals/amazon-prime-nimm2-lachgummi-softies-fruchtmix-225g-gefullte-fruchtgummis-in-6-sorten-mit-fruchtsaft-fullung-vitaminen-2890366"
-  },
-  "2890383": {
-   "id": "2890383",
-   "raw": "168° - CATAN Seefahrer Erweiterung zu dem Brettspiel Catan - Das Spiel (684679) / 3 - 4 Spieler / Spieldauer ca. 90 min. / BGG 7,2 [Amazon Prime]",
-   "title": "CATAN Seefahrer Erweiterung zu dem Brettspiel Catan",
-   "grad": 168,
-   "price": 19.99,
-   "cat": null,
-   "hints": [],
-   "pub": 1796591818.0,
-   "quelle": "https://www.mydealz.de/deals/catan-seefahrer-erweiterung-zu-dem-brettspiel-catan-das-spiel-684679-3-4-spieler-spieldauer-ca-90-min-bgg-72-amazon-prime-2890383"
-  },
-  "2890362": {
-   "id": "2890362",
-   "raw": "140° - [Vinyl] Kanonenfieber - Soldatenschicksale",
-   "title": "Kanonenfieber Soldatenschicksale",
-   "grad": 140,
-   "price": 15.99,
-   "cat": "Sport & Freizeit",
-   "hints": [],
-   "pub": 1796588515.0,
-   "quelle": "https://www.mydealz.de/deals/vinyl-kanonenfieber-soldatenschicksale-2890362"
   },
   "2890396": {
    "id": "2890396",
@@ -1128,74 +1077,6 @@
    "pub": 1796603384.0,
    "quelle": "https://www.mydealz.de/deals/echo-hub-amazonde-2890406"
   },
-  "2890404": {
-   "id": "2890404",
-   "raw": "143° - LEGO Duplo 10913 Steinebox (Amazon Prime/Joybuy)",
-   "title": "LEGO Duplo 10913 Steinebox",
-   "grad": 143,
-   "price": 16.99,
-   "cat": null,
-   "hints": [],
-   "pub": 1796588790.0,
-   "quelle": "https://www.mydealz.de/deals/lego-duplo-10913-steinebox-amazon-primejoybuy-2890404"
-  },
-  "2890415": {
-   "id": "2890415",
-   "raw": "170° - FLEXISPOT OS4 XXL-Chefsessel in Schwarz oder Braun mit dynamischer Lendenstütze, 2D-Armlehnen & Gummirollen für 239,99€ | 90€ CouponI Prime",
-   "title": "FLEXISPOT OS4 XXL-Chefsessel in Schwarz oder Braun mit dynamischer",
-   "grad": 170,
-   "price": 239.99,
-   "cat": "Haushalt",
-   "hints": [
-    "mit Coupon"
-   ],
-   "pub": 1796589217.0,
-   "quelle": "https://www.mydealz.de/deals/flexispot-os4-xxl-chefsessel-in-schwarz-oder-braun-mit-dynamischer-lendenstutze-2d-armlehnen-gummirollen-fur-23999eur-90-eur-couponi-prime-2890415"
-  },
-  "2890426": {
-   "id": "2890426",
-   "raw": "185° - Assassin's Creed Mirage PlayStation 5 - Uncut Amazon Prime",
-   "title": "Assassin's Creed Mirage PlayStation 5",
-   "grad": 185,
-   "price": 14.77,
-   "cat": "Gaming",
-   "hints": [],
-   "pub": 1796590437.0,
-   "quelle": "https://www.mydealz.de/deals/assassins-creed-mirage-playstation-5-uncut-amazon-prime-2890426"
-  },
-  "2888674": {
-   "id": "2888674",
-   "raw": "114° - STONE REEF Stufenbohrer 4-32 mm HSS (Prime)",
-   "title": "STONE REEF Stufenbohrer 4-32 mm HSS",
-   "grad": 114,
-   "price": 13.29,
-   "cat": "Garten & Baumarkt",
-   "hints": [],
-   "pub": 1796590554.0,
-   "quelle": "https://www.mydealz.de/deals/stone-reef-stufenbohrer-4-32-mm-hss-prime-2888674"
-  },
-  "2890431": {
-   "id": "2890431",
-   "raw": "257° - (Amazon Kindle) Der Verlobte | Ein packender Psychothriller mit Spannung bis zur letzten Ebook, 4 Sterne 890 Bewertungen",
-   "title": "Der Verlobte Ein packender Psychothriller mit Spannung bis zur letzten",
-   "grad": 257,
-   "price": null,
-   "cat": "Sport & Freizeit",
-   "hints": [],
-   "pub": 1796592184.0,
-   "quelle": "https://www.mydealz.de/deals/amazon-kindle-der-verlobte-ein-packender-psychothriller-mit-spannung-bis-zur-letzten-ebook-4-sterne-890-bewertungen-2890431"
-  },
-  "2853668": {
-   "id": "2853668",
-   "raw": "776° - (Amazon Kindle) Träger des Feuers: Band I - Die Wiedergeburt | Fantasy ( ab 10 Jahren) | eBook | 4,3*>930 Bew.",
-   "title": "Träger des Feuers: Band I",
-   "grad": 776,
-   "price": null,
-   "cat": "Sport & Freizeit",
-   "hints": [],
-   "pub": 1796590998.0,
-   "quelle": "https://www.mydealz.de/deals/amazon-kindle-trager-des-feuers-band-i-die-wiedergeburt-fantasy-10-jahren-ebook-43930-bew-2853668"
-  },
   "2890435": {
    "id": "2890435",
    "raw": "134° - (Amazon Kindle) A Wager with a Duke (The Wayward Yorks Book 1) English Ebook, 4,2 Sterne 1,2k Bewertungen",
@@ -1207,17 +1088,6 @@
    "pub": 1796599745.0,
    "quelle": "https://www.mydealz.de/deals/amazon-kindle-a-wager-with-a-duke-the-wayward-yorks-book-1-english-ebook-42-sterne-12k-bewertungen-2890435"
   },
-  "2862698": {
-   "id": "2862698",
-   "raw": "746° - Schneeflöckchen: Ein winterlicher Liebesroman / Gratis Ebook / Amazon Kindle / 4.3* >500 Bewertungen",
-   "title": "Schneeflöckchen: Ein winterlicher Liebesroman / Gratis Ebook / Kindle",
-   "grad": 746,
-   "price": null,
-   "cat": "Sport & Freizeit",
-   "hints": [],
-   "pub": 1796592749.0,
-   "quelle": "https://www.mydealz.de/deals/schneeflockchen-eine-winterlicher-liebesroman-gratis-ebook-amazon-kindle-43-500-bewertungen-2862698"
-  },
   "2890450": {
    "id": "2890450",
    "raw": "[Amazon] Ravensburger Nobody is perfect – Das kreative Partyspiel für 29,99 €",
@@ -1228,17 +1098,6 @@
    "hints": [],
    "pub": 1796594566.0,
    "quelle": "https://www.mydealz.de/deals/amazon-ravensburger-nobody-is-perfect-das-kreative-partyspiel-fur-2999-eur-2890450"
-  },
-  "2890449": {
-   "id": "2890449",
-   "raw": "[Prime] Deuter Phone Bag 0.7 Fahrrad-Rahmentasche – 0,7L, Smartphone-Fenster (bis 7,5 x 15 cm), Regenhülle & Reflektoren",
-   "title": "Deuter Phone Bag 0.7 Fahrrad-Rahmentasche",
-   "grad": 0,
-   "price": 19.99,
-   "cat": "Sport & Freizeit",
-   "hints": [],
-   "pub": 1796593893.0,
-   "quelle": "https://www.mydealz.de/deals/prime-deuter-phone-bag-07-fahrrad-rahmentasche-07l-smartphone-fenster-bis-75-x-15-cm-regenhulle-reflektoren-2890449"
   },
   "2890455": {
    "id": "2890455",
@@ -2743,13 +2602,13 @@
   },
   "2890822": {
    "id": "2890822",
-   "raw": "[Prime] Journey: Greatest Hits (Remastered) (180g) auf 2 LPs | 16 Tracks mit \"Don't Stop Believin'\", \"Any Way You Want It\" und mehr",
+   "raw": "108° - [Prime] Journey: Greatest Hits (Remastered) (180g) auf 2 LPs | 16 Tracks mit \"Don't Stop Believin'\", \"Any Way You Want It\" und mehr",
    "title": "Journey: Greatest Hits",
-   "grad": 0,
+   "grad": 108,
    "price": 26.39,
    "cat": "Sport & Freizeit",
    "hints": [],
-   "pub": 1796644096.0,
+   "pub": 1796706018.0,
    "quelle": "https://www.mydealz.de/deals/prime-journey-greatest-hits-remastered-180g-auf-2-lps-16-tracks-mit-dont-stop-believin-any-way-you-want-it-und-mehr-2890822"
   },
   "2890821": {
@@ -3810,9 +3669,9 @@
   },
   "2891057": {
    "id": "2891057",
-   "raw": "135° - PLAYMOBIL Christmas Weihnachtskugel Klassik mit Weihnachtsmann (72224) - Prime",
+   "raw": "146° - PLAYMOBIL Christmas Weihnachtskugel Klassik mit Weihnachtsmann (72224) - Prime",
    "title": "PLAYMOBIL Christmas Weihnachtskugel Klassik mit Weihnachtsmann",
-   "grad": 135,
+   "grad": 146,
    "price": 6.99,
    "cat": "Haushalt",
    "hints": [],
@@ -3997,9 +3856,9 @@
   },
   "2891120": {
    "id": "2891120",
-   "raw": "124° - VULKKANO SUB8 Aktiver Subwoofer 8 Zoll, 80W RMS, 30Hz-250Hz",
+   "raw": "132° - VULKKANO SUB8 Aktiver Subwoofer 8 Zoll, 80W RMS, 30Hz-250Hz",
    "title": "VULKKANO SUB8 Aktiver Subwoofer 8 Zoll",
-   "grad": 124,
+   "grad": 132,
    "price": 89.99,
    "cat": "Technik",
    "hints": [],
@@ -4107,9 +3966,9 @@
   },
   "2891169": {
    "id": "2891169",
-   "raw": "156° - Mechanische Tastatur - RK Royal Kludge S98DE",
+   "raw": "162° - Mechanische Tastatur - RK Royal Kludge S98DE",
    "title": "Mechanische Tastatur RK Royal Kludge S98DE",
-   "grad": 156,
+   "grad": 162,
    "price": 63.59,
    "cat": "Technik",
    "hints": [],
@@ -4118,9 +3977,9 @@
   },
   "2891168": {
    "id": "2891168",
-   "raw": "212° - [prime] Amazon Basics Innensechskantschlüssel-Set 36-teilig, Chrom-Vanadium-Stahl, Metrische und Zoll-Größen 2 Aufbewahrungsboxen",
+   "raw": "225° - [prime] Amazon Basics Innensechskantschlüssel-Set 36-teilig, Chrom-Vanadium-Stahl, Metrische und Zoll-Größen 2 Aufbewahrungsboxen",
    "title": "Basics Innensechskantschlüssel-Set 36-teilig",
-   "grad": 212,
+   "grad": 225,
    "price": 8.85,
    "cat": "Garten & Baumarkt",
    "hints": [],
@@ -4140,9 +3999,9 @@
   },
   "2891180": {
    "id": "2891180",
-   "raw": "155° - [Amazon] Amazon Basics Kettlebell 12Kg Gusseisen - Prime",
+   "raw": "215° - [Amazon] Amazon Basics Kettlebell 12Kg Gusseisen - Prime",
    "title": "Basics Kettlebell 12Kg Gusseisen",
-   "grad": 155,
+   "grad": 215,
    "price": 26.48,
    "cat": "Sport & Freizeit",
    "hints": [],
@@ -4151,9 +4010,9 @@
   },
   "2889585": {
    "id": "2889585",
-   "raw": "118° - Philips Evnia 27M2N3200NF 27 Zoll Monitor IPS, Full-HD, 144 Hz [Amazon, MM & Saturn)",
+   "raw": "124° - Philips Evnia 27M2N3200NF 27 Zoll Monitor IPS, Full-HD, 144 Hz [Amazon, MM & Saturn)",
    "title": "Philips Evnia 27M2N3200NF 27 Zoll Monitor IPS",
-   "grad": 118,
+   "grad": 124,
    "price": 79.0,
    "cat": "Technik",
    "hints": [],
@@ -4162,9 +4021,9 @@
   },
   "2891189": {
    "id": "2891189",
-   "raw": "130° - Prime: Massive Attack Mezzanine (Virgin 40 Limited Edition) [Vinyl LP]",
+   "raw": "212° - Prime: Massive Attack Mezzanine (Virgin 40 Limited Edition) [Vinyl LP]",
    "title": "Massive Attack Mezzanine",
-   "grad": 130,
+   "grad": 212,
    "price": 20.39,
    "cat": "Sport & Freizeit",
    "hints": [],
@@ -4173,9 +4032,9 @@
   },
   "2891188": {
    "id": "2891188",
-   "raw": "143° - XFX Swift AMD Radeon RX 9070GRE Triple Fan Gaming Edition mit 12 GB GDDR6, HDMI 3xDP, AMD RDNA 4 (RX-97GRE29BA)",
+   "raw": "195° - XFX Swift AMD Radeon RX 9070GRE Triple Fan Gaming Edition mit 12 GB GDDR6, HDMI 3xDP, AMD RDNA 4 (RX-97GRE29BA)",
    "title": "XFX Swift AMD Radeon RX 9070GRE Triple Fan Gaming Edition mit 12 GB",
-   "grad": 143,
+   "grad": 195,
    "price": 639.99,
    "cat": "Gaming",
    "hints": [],
@@ -4195,20 +4054,20 @@
   },
   "2891195": {
    "id": "2891195",
-   "raw": "Amazon Essentials Herren V-Neck Kurzarmhemd T-Shirt nur Größe S (Prime)",
+   "raw": "145° - Amazon Essentials Herren V-Neck Kurzarmhemd T-Shirt nur Größe S (Prime)",
    "title": "Essentials Herren V-Neck Kurzarmhemd T-Shirt nur Größe S",
-   "grad": 0,
+   "grad": 145,
    "price": 3.5,
    "cat": "Mode",
    "hints": [],
-   "pub": 1796682620.0,
+   "pub": 1796704763.0,
    "quelle": "https://www.mydealz.de/deals/amazon-essentials-herren-v-neck-kurzarmhemd-t-shirt-prime-2891195"
   },
   "2891206": {
    "id": "2891206",
-   "raw": "166° - Gutscheingold Kids @Amazon - 15% sparen beim Kauf der Geschenkarten (einlösbar bei EVENTIM, Decathlon, OTTO, H&M, C&A, Thalia)",
+   "raw": "388° - Gutscheingold Kids @Amazon - 15% sparen beim Kauf der Geschenkarten (einlösbar bei EVENTIM, Decathlon, OTTO, H&M, C&A, Thalia)",
    "title": "Gutscheingold Kids @ sparen beim Kauf der Geschenkarten",
-   "grad": 166,
+   "grad": 388,
    "price": 127.5,
    "cat": null,
    "hints": [
@@ -4219,9 +4078,9 @@
   },
   "2856289": {
    "id": "2856289",
-   "raw": "412° - Kinder Cards 5er Pack - Kekswaffeln mit Milch- & Kakaocreme, 128 g, 1,69€ möglich (Spar-Abo Prime)",
+   "raw": "527° - Kinder Cards 5er Pack - Kekswaffeln mit Milch- & Kakaocreme, 128 g, 1,69€ möglich (Spar-Abo Prime)",
    "title": "Kinder Cards 5er Pack",
-   "grad": 412,
+   "grad": 527,
    "price": 1.89,
    "cat": "Haushalt",
    "hints": [
@@ -4232,9 +4091,9 @@
   },
   "2874014": {
    "id": "2874014",
-   "raw": "228° - (Prime) Yankee Candle – Christmas Magic | 623 g - SparAbo:18,04€",
+   "raw": "278° - (Prime) Yankee Candle – Christmas Magic | 623 g - SparAbo:18,04€",
    "title": "Yankee Candle Christmas Magic",
-   "grad": 228,
+   "grad": 278,
    "price": 18.99,
    "cat": "Haushalt",
    "hints": [],
@@ -4254,14 +4113,159 @@
   },
   "2891217": {
    "id": "2891217",
-   "raw": "Siemens Staubsauger mit Beutel synchropower VS06B112A, Bodenstaubsauger mit Hygiene-Filter und inkl Hartbodendüse [Amazon]",
+   "raw": "186° - Siemens Staubsauger mit Beutel synchropower VS06B112A, Bodenstaubsauger mit Hygiene-Filter und inkl Hartbodendüse [Amazon]",
    "title": "Siemens Staubsauger mit Beutel synchropower VS06B112A",
-   "grad": 0,
+   "grad": 186,
    "price": 64.99,
    "cat": "Haushalt",
    "hints": [],
-   "pub": 1796687491.0,
+   "pub": 1796708039.0,
    "quelle": "https://www.mydealz.de/deals/siemens-staubsauger-mit-beutel-synchropower-vs06b112a-bodenstaubsauger-mit-hygiene-filter-und-inkl-hartbodenduse-amazon-2891217"
+  },
+  "2891234": {
+   "id": "2891234",
+   "raw": "COCK - Instant Tom Yum Garnele Paste, scharf & sauer, 900 GR (Spar -Abo Prime)",
+   "title": "COCK Instant Tom Yum Garnele Paste",
+   "grad": 0,
+   "price": 5.69,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1796702853.0,
+   "quelle": "https://www.mydealz.de/deals/cock-instant-tom-yum-garnele-paste-scharf-sauer-900-gr-spar-abo-prime-2891234"
+  },
+  "2872406": {
+   "id": "2872406",
+   "raw": "235° - [Prime] UGREEN Zapix 2-in-1 Qi2 25W Magnetisches Kabelloses Ladegerät inkl Kabel kompatibel mit MagSafe für Iphone AirPods schwarz weiß",
+   "title": "UGREEN Zapix 2-in-1 Qi2 25W Magnetisches Kabelloses Ladegerät inkl",
+   "grad": 235,
+   "price": 28.49,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1796706531.0,
+   "quelle": "https://www.mydealz.de/deals/prime-ugreen-zapix-2-in-1-qi2-25w-magnetisches-kabelloses-ladegerat-inkl-kabel-kompatibel-mit-magsafe-fur-iphone-airpods-schwarz-weiss-2872406"
+  },
+  "2891239": {
+   "id": "2891239",
+   "raw": "siku 1926 Geldtransporter Rheinmetall Survivor Spielzeug-Auto (1:50, Metall/Kunststoff, inkl. Stickerbögen & 4 Goldbarren) (Prime)",
+   "title": "siku 1926 Geldtransporter Rheinmetall Survivor Spielzeug-Auto",
+   "grad": 0,
+   "price": 8.0,
+   "cat": null,
+   "hints": [],
+   "pub": 1796706149.0,
+   "quelle": "https://www.mydealz.de/deals/siku-1926-geldtransporter-rheinmetall-survivor-spielzeug-auto-150-metallkunststoff-inkl-stickerbogen-4-goldbarren-prime-2891239"
+  },
+  "2891238": {
+   "id": "2891238",
+   "raw": "Amazon Basics Mikrofaser-Reinigungstücher (144er-Pack, 30,5 x 30,5 cm, Grau) (Prime)",
+   "title": "Basics Mikrofaser-Reinigungstücher",
+   "grad": 0,
+   "price": 21.7,
+   "cat": "Garten & Baumarkt",
+   "hints": [],
+   "pub": 1796705940.0,
+   "quelle": "https://www.mydealz.de/deals/amazon-basics-mikrofaser-reinigungstucher-144er-pack-305-x-305-cm-grau-prime-2891238"
+  },
+  "2891243": {
+   "id": "2891243",
+   "raw": "Frosch Fett-Entferner, Grapefruit, 0,5 l (Prime Spar-Abo)",
+   "title": "Frosch Fett-Entferner",
+   "grad": 0,
+   "price": 1.8,
+   "cat": "Haushalt",
+   "hints": [
+    "nur im Spar-Abo"
+   ],
+   "pub": 1796708229.0,
+   "quelle": "https://www.mydealz.de/deals/frosch-fett-entferner-grapefruit-05-l-prime-spar-abo-2891243"
+  },
+  "2891252": {
+   "id": "2891252",
+   "raw": "Turtle Beach Stealth Pro II Gaming-Headset (PC/PS5): kabellos, ANC, 60-mm-Treiber, Wechselakkus",
+   "title": "Turtle Beach Stealth Pro II Gaming-Headset",
+   "grad": 0,
+   "price": 229.0,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1796709179.0,
+   "quelle": "https://www.mydealz.de/deals/turtle-beach-stealth-pro-ii-gaming-headset-pcps5-kabellos-anc-60-mm-treiber-wechselakkus-2891252"
+  },
+  "2891249": {
+   "id": "2891249",
+   "raw": "Geschichten aus der Gruft - Die komplette Serie - 93 Episoden (Tales from the Cryptkeeper) UNCUT Edition | Blu-ray | Prime",
+   "title": "Geschichten aus der Gruft",
+   "grad": 0,
+   "price": 49.0,
+   "cat": "Sport & Freizeit",
+   "hints": [],
+   "pub": 1796709013.0,
+   "quelle": "https://www.mydealz.de/deals/geschichten-aus-der-gruft-die-komplette-serie-93-episoden-tales-from-the-cryptkeeper-uncut-edition-blu-ray-prime-2891249"
+  },
+  "2891247": {
+   "id": "2891247",
+   "raw": "Kickers - Gesamtausgabe + OVA - [ Blu-ray] @ Prime",
+   "title": "Kickers Gesamtausgabe + OVA",
+   "grad": 0,
+   "price": 39.97,
+   "cat": "Sport & Freizeit",
+   "hints": [],
+   "pub": 1796708956.0,
+   "quelle": "https://www.mydealz.de/deals/kickers-gesamtausgabe-ova-blu-ray-at-prime-2891247"
+  },
+  "2891271": {
+   "id": "2891271",
+   "raw": "GAME OF THRONES - 4K Blu-ray - Komplette Serie / alle Staffeln - dt. Ton @ Amazon US",
+   "title": "GAME OF THRONES",
+   "grad": 0,
+   "price": 132.5,
+   "cat": "Sport & Freizeit",
+   "hints": [],
+   "pub": 1796712143.0,
+   "quelle": "https://www.mydealz.de/deals/game-of-thrones-4k-blu-ray-komplette-serie-alle-staffeln-dt-ton-at-amazon-us-2891271"
+  },
+  "2891270": {
+   "id": "2891270",
+   "raw": "[Sammeldeal] PLAYMOBIL Christmas Weihnachtskugeln – 5 verschiedene Weihnachtsmann-Motive - Prime",
+   "title": "PLAYMOBIL Christmas Weihnachtskugeln",
+   "grad": 0,
+   "price": 6.99,
+   "cat": null,
+   "hints": [],
+   "pub": 1796712119.0,
+   "quelle": "https://www.mydealz.de/deals/sammeldeal-playmobil-christmas-weihnachtskugeln-3-verschiedene-weihnachtsmann-motive-prime-2891270"
+  },
+  "2891266": {
+   "id": "2891266",
+   "raw": "Einhell Akku-Bohrschrauber TE-CD 18/50 Li - Solo",
+   "title": "Einhell Akku-Bohrschrauber TE-CD 18/50 Li",
+   "grad": 0,
+   "price": 60.47,
+   "cat": "Garten & Baumarkt",
+   "hints": [],
+   "pub": 1796711240.0,
+   "quelle": "https://www.mydealz.de/deals/einhell-akku-bohrschrauber-te-cd-1850-li-solo-2891266"
+  },
+  "2891262": {
+   "id": "2891262",
+   "raw": "PLAYMOBIL Animals & Friends Elefant mit Tierpfleger (72068), 43 Teile, ab 4 Jahren - Prime",
+   "title": "PLAYMOBIL Animals & Friends Elefant mit Tierpfleger",
+   "grad": 0,
+   "price": 14.99,
+   "cat": null,
+   "hints": [],
+   "pub": 1796711081.0,
+   "quelle": "https://www.mydealz.de/deals/playmobil-animals-friends-elefant-mit-tierpfleger-72068-43-teile-ab-4-jahren-prime-2891262"
+  },
+  "2891261": {
+   "id": "2891261",
+   "raw": "Coway Airmega 100 Luftreiniger (bis 63 m², CADR 244 m³/h, HEPA H13, 20 dB Schlafmodus) für 83,99 € (PVG: 99,99 € / UVP: 149,99 €) @ Amazon",
+   "title": "Coway Airmega 100 Luftreiniger",
+   "grad": 0,
+   "price": 83.99,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1796710809.0,
+   "quelle": "https://www.mydealz.de/deals/coway-airmega-100-luftreiniger-bis-63-m2-cadr-244-m3h-hepa-h13-20-db-schlafmodus-fur-8399-eur-pvg-9999-eur-uvp-14999-eur-at-amazon-2891261"
   }
  }
 }
