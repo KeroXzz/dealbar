@@ -1010,43 +1010,8 @@
   "2895510"
  ],
  "vs_slot": "2026-12-15 08:00",
- "vs_poll": 1797324937.2056603,
+ "vs_poll": 1797344872.2907503,
  "vs_pool": {
-  "2894455": {
-   "id": "2894455",
-   "raw": "125° - (Amazon) Kindersitz CYBEX Pallas G3 i-Size Plus für 161,46€ durch Baby-Wunschliste (von ca. 15 Monaten bis 12 Jahre nutzbar, 2 Farben)",
-   "title": "Kindersitz CYBEX Pallas G3 i-Size Plus durch Baby-Wunschliste",
-   "grad": 125,
-   "price": 189.95,
-   "cat": null,
-   "hints": [],
-   "pub": 1797196240.0,
-   "quelle": "https://www.mydealz.de/deals/amazon-kindersitz-cybex-pallas-g3-i-size-plus-fur-16146eur-durch-baby-wunschliste-von-ca-15-monate-bis-12-jahre-nutzbar-farben-2894455?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=amazon-kindersitz-cybex-pallas-g3-i-size-plus-fur-16146eur-durch-baby-wunschliste-von-ca-15-monate-bis-12-jahre-nutzbar-farben-2894455"
-  },
-  "2894573": {
-   "id": "2894573",
-   "raw": "129° - [Amazon] Philips Airfryer 1000 Series NA154/00, 7,1L flexibler Korb, 2 Garzonen, 2450W Heißluftfritteuse für 78,79€ (PVG: 90,99€)",
-   "title": "Philips Airfryer 1000 Series NA154/00",
-   "grad": 129,
-   "price": 79.78,
-   "cat": "Haushalt",
-   "hints": [],
-   "pub": 1797231576.0,
-   "quelle": "https://www.mydealz.de/deals/amazon-philips-airfryer-1000-series-na15400-71l-flexibler-korb-2-garzonen-2450w-heissluftfritteuse-fur-7879eur-pvg-9099eur-2894573?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=amazon-philips-airfryer-1000-series-na15400-71l-flexibler-korb-2-garzonen-2450w-heissluftfritteuse-fur-7879eur-pvg-9099eur-2894573"
-  },
-  "2894621": {
-   "id": "2894621",
-   "raw": "143° - Amazon Basics 24 AAA Batterien Wiederaufladbar 800 mAh Spar-Abo",
-   "title": "Basics 24 AAA Batterien Wiederaufladbar 800 mAh",
-   "grad": 143,
-   "price": 11.03,
-   "cat": "Technik",
-   "hints": [
-    "nur im Spar-Abo"
-   ],
-   "pub": 1797199456.0,
-   "quelle": "https://www.mydealz.de/deals/amazon-basics-24-aaa-batterien-wiederaufladbar-800-mah-spar-abo-2894621?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=amazon-basics-24-aaa-batterien-wiederaufladbar-800-mah-spar-abo-2894621"
-  },
   "2894660": {
    "id": "2894660",
    "raw": "122° - Aqara Video Türklingel mit Kamera G410",
@@ -1057,17 +1022,6 @@
    "hints": [],
    "pub": 1797254833.0,
    "quelle": "https://www.mydealz.de/deals/aqara-video-turklingel-mit-kamera-g410-2894660?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=aqara-video-turklingel-mit-kamera-g410-2894660"
-  },
-  "2894726": {
-   "id": "2894726",
-   "raw": "117° - [Prime + Sparabo] Amazon Basics 12er-Pack wiederaufladbare AA-NiMH-Batterien, 2400 mAh, 1,2 V",
-   "title": "Basics 12er-Pack wiederaufladbare AA-NiMH-Batterien",
-   "grad": 117,
-   "price": 10.03,
-   "cat": "Technik",
-   "hints": [],
-   "pub": 1797205875.0,
-   "quelle": "https://www.mydealz.de/deals/prime-sparabo-amazon-basics-12er-pack-wiederaufladbare-aa-nimh-batterien-2400-mah-12-v-2894726?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=prime-sparabo-amazon-basics-12er-pack-wiederaufladbare-aa-nimh-batterien-2400-mah-12-v-2894726"
   },
   "2894735": {
    "id": "2894735",
@@ -1080,17 +1034,6 @@
    "pub": 1797268141.0,
    "quelle": "https://www.mydealz.de/deals/link-aussenkamera-2k-neueste-generation-kabellose-intelligente-sicherheitskamera-2k-videoauflosung-2894735?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=link-aussenkamera-2k-neueste-generation-kabellose-intelligente-sicherheitskamera-2k-videoauflosung-2894735"
   },
-  "2894757": {
-   "id": "2894757",
-   "raw": "139° - Philips Wasserkocher Daily Collection, Edelstahl, 1,7 L Tiefstpreis 2200W [Prime]",
-   "title": "Philips Wasserkocher Daily Collection",
-   "grad": 139,
-   "price": 24.69,
-   "cat": "Haushalt",
-   "hints": [],
-   "pub": 1797201726.0,
-   "quelle": "https://www.mydealz.de/deals/philips-wasserkocher-daily-collection-edelstahl-17-l-tiefstpreis-prime-2894757?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=philips-wasserkocher-daily-collection-edelstahl-17-l-tiefstpreis-prime-2894757"
-  },
   "2894767": {
    "id": "2894767",
    "raw": "117° - [Amazon Prime] BANDAI Dragon Ball Super Dragon Stars Figur Super Saiyan 2 Gohan 17 cm 36186 NEU OVP für 18,99 € statt 24,99 €",
@@ -1102,248 +1045,6 @@
    "pub": 1797249259.0,
    "quelle": "https://www.mydealz.de/deals/amazon-prime-bandai-dragon-ball-super-dragon-stars-figur-super-saiyan-2-gohan-17-cm-36186-neu-ovp-fur-1899-eur-statt-2499-eur-2894767?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=amazon-prime-bandai-dragon-ball-super-dragon-stars-figur-super-saiyan-2-gohan-17-cm-36186-neu-ovp-fur-1899-eur-statt-2499-eur-2894767"
   },
-  "2894824": {
-   "id": "2894824",
-   "raw": "116° - PHILIPS Shaver Series 3000 – Elektrischer Rasierer für Herren (S3145/00)",
-   "title": "PHILIPS Shaver Series 3000",
-   "grad": 116,
-   "price": 49.99,
-   "cat": "Beauty & Pflege",
-   "hints": [],
-   "pub": 1797203284.0,
-   "quelle": "https://www.mydealz.de/deals/philips-shaver-series-3000-elektrischer-rasierer-fur-herren-s314500-2894824?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=philips-shaver-series-3000-elektrischer-rasierer-fur-herren-s314500-2894824"
-  },
-  "2894818": {
-   "id": "2894818",
-   "raw": "133° - ASUS TUF Gaming LC III 360 ARGB All-in-One-Flüssig-CPU-Kühler (90RC0191-B0EAY0, 360 mm Radiator, 3x 120 mm ARGB-Lüfter, Intel LGA",
-   "title": "ASUS TUF Gaming LC III 360 ARGB All-in-One-Flüssig-CPU-Kühler",
-   "grad": 133,
-   "price": 79.9,
-   "cat": "Technik",
-   "hints": [],
-   "pub": 1797196619.0,
-   "quelle": "https://www.mydealz.de/deals/asus-tuf-gaming-lc-iii-360-argb-all-in-one-flussig-cpu-kuhler-90rc0191-b0eay0-360-mm-radiator-3x-120-mm-argb-lufter-intel-lga-2894818?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=asus-tuf-gaming-lc-iii-360-argb-all-in-one-flussig-cpu-kuhler-90rc0191-b0eay0-360-mm-radiator-3x-120-mm-argb-lufter-intel-lga-2894818"
-  },
-  "2894816": {
-   "id": "2894816",
-   "raw": "134° - TEEKANNE Schwedische Blaubeere Früchtetee XXL-Vorratspackung (1 × 40 Beutel Sparpack, 90 g, ohne Einzelumhüllung) (Prime)",
-   "title": "TEEKANNE Schwedische Blaubeere Früchtetee XXL-Vorratspackung",
-   "grad": 134,
-   "price": 2.55,
-   "cat": "Haushalt",
-   "hints": [],
-   "pub": 1797226534.0,
-   "quelle": "https://www.mydealz.de/deals/teekanne-schwedische-blaubeere-fruchtetee-xxl-vorratspackung-1-40-beutel-sparpack-90-g-ohne-einzelumhullung-prime-2894816?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=teekanne-schwedische-blaubeere-fruchtetee-xxl-vorratspackung-1-40-beutel-sparpack-90-g-ohne-einzelumhullung-prime-2894816"
-  },
-  "2894869": {
-   "id": "2894869",
-   "raw": "116° - Panasonic Haartrockner EH-NA63",
-   "title": "Panasonic Haartrockner EH-NA63",
-   "grad": 116,
-   "price": 48.0,
-   "cat": "Beauty & Pflege",
-   "hints": [],
-   "pub": 1797226484.0,
-   "quelle": "https://www.mydealz.de/deals/panasonic-haartrockner-eh-na63-2894869?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=panasonic-haartrockner-eh-na63-2894869"
-  },
-  "2894863": {
-   "id": "2894863",
-   "raw": "116° - Jacobs Kapsel Adventskalender, 24 Espresso/Lungo Kapseln, Nespresso* kompatible Kaffee Kapseln, 24 Kapseln @ Prime",
-   "title": "Jacobs Kapsel Adventskalender",
-   "grad": 116,
-   "price": 6.99,
-   "cat": "Haushalt",
-   "hints": [],
-   "pub": 1797207316.0,
-   "quelle": "https://www.mydealz.de/deals/jacobs-kapsel-adventskalender-24-espressolungo-kapseln-nespresso-kompatible-kaffee-kapseln-24-kapseln-at-prime-2894863?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=jacobs-kapsel-adventskalender-24-espressolungo-kapseln-nespresso-kompatible-kaffee-kapseln-24-kapseln-at-prime-2894863"
-  },
-  "2894892": {
-   "id": "2894892",
-   "raw": "143° - Tom Tailor Hemden für ca 10 Euro (Prime)",
-   "title": "Tom Tailor Hemden für ca",
-   "grad": 143,
-   "price": 8.51,
-   "cat": "Mode",
-   "hints": [],
-   "pub": 1797225416.0,
-   "quelle": "https://www.mydealz.de/deals/tom-tailor-hemden-fur-ca-10-euro-prime-2894892?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=tom-tailor-hemden-fur-ca-10-euro-prime-2894892"
-  },
-  "2894888": {
-   "id": "2894888",
-   "raw": "130° - Terminator II | Arnold Schwarzenegger | 4K Ultra HD + Blu-Ray | Prime",
-   "title": "Terminator II Arnold Schwarzenegger",
-   "grad": 130,
-   "price": 24.99,
-   "cat": "Sport & Freizeit",
-   "hints": [],
-   "pub": 1797199548.0,
-   "quelle": "https://www.mydealz.de/deals/terminator-ii-arnold-schwarzenegger-4k-ultra-hd-blu-ray-prime-2894888?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=terminator-ii-arnold-schwarzenegger-4k-ultra-hd-blu-ray-prime-2894888"
-  },
-  "2894897": {
-   "id": "2894897",
-   "raw": "131° - Hammerpreis! Roughneck Gorilla Vorschlaghammer aus Fiberglas mit stoßdämpfendem Griff, 5,5 kg",
-   "title": "Hammerpreis! Roughneck Gorilla Vorschlaghammer aus Fiberglas mit",
-   "grad": 131,
-   "price": 87.74,
-   "cat": "Garten & Baumarkt",
-   "hints": [],
-   "pub": 1797200389.0,
-   "quelle": "https://www.mydealz.de/deals/hammerpreis-roughneck-gorilla-vorschlaghammer-aus-fiberglas-mit-stossdampfendem-griff-55-kg-2894897?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=hammerpreis-roughneck-gorilla-vorschlaghammer-aus-fiberglas-mit-stossdampfendem-griff-55-kg-2894897"
-  },
-  "2894907": {
-   "id": "2894907",
-   "raw": "191° - Rayman 30th Anniversary Edition –► PS5 20,55 € - Amazon es - Prime",
-   "title": "Rayman 30th Anniversary Edition",
-   "grad": 191,
-   "price": 20.55,
-   "cat": "Gaming",
-   "hints": [],
-   "pub": 1797196927.0,
-   "quelle": "https://www.mydealz.de/deals/rayman-30th-anniversary-edition-ps5-2055-eur-amazon-es-2894907?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=rayman-30th-anniversary-edition-ps5-2055-eur-amazon-es-2894907"
-  },
-  "2894906": {
-   "id": "2894906",
-   "raw": "144° - SimsalaGrimm - Die komplette Serie - Special Edition ~ 35,20€ | 8 DVD + 3 Blu-ray | Amazon Prime",
-   "title": "SimsalaGrimm Die komplette Serie",
-   "grad": 144,
-   "price": 35.2,
-   "cat": "Sport & Freizeit",
-   "hints": [],
-   "pub": 1797199260.0,
-   "quelle": "https://www.mydealz.de/deals/simsalagrimm-die-komplette-serie-special-edition-3520eur-8-dvd-3-blu-ray-amazon-prime-2894906?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=simsalagrimm-die-komplette-serie-special-edition-3520eur-8-dvd-3-blu-ray-amazon-prime-2894906"
-  },
-  "2894934": {
-   "id": "2894934",
-   "raw": "275° - Nintendo Switch Pro Controller für 48,96€ (Amazon.fr)",
-   "title": "Nintendo Switch Pro Controller",
-   "grad": 275,
-   "price": 48.96,
-   "cat": "Gaming",
-   "hints": [],
-   "pub": 1797203236.0,
-   "quelle": "https://www.mydealz.de/deals/nintendo-switch-pro-controller-fur-4896eur-amazonfr-2894934?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=nintendo-switch-pro-controller-fur-4896eur-amazonfr-2894934"
-  },
-  "2894933": {
-   "id": "2894933",
-   "raw": "Tefal Express TT410D Toaster, 2 Scheiben, 850 W, Edelstahl/Schwarz – Extra breite Schlitze, 7 Bräunungsstufen, Auftau- & Aufwärmfunktion",
-   "title": "Tefal Express TT410D Toaster",
-   "grad": 0,
-   "price": 20.9,
-   "cat": "Haushalt",
-   "hints": [],
-   "pub": 1797201400.0,
-   "quelle": "https://www.mydealz.de/deals/tefal-express-tt410d-toaster-2-scheiben-850-w-edelstahlschwarz-extra-breite-schlitze-7-braunungsstufen-auftau-aufwarmfunktion-2894933?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=tefal-express-tt410d-toaster-2-scheiben-850-w-edelstahlschwarz-extra-breite-schlitze-7-braunungsstufen-auftau-aufwarmfunktion-2894933"
-  },
-  "2894932": {
-   "id": "2894932",
-   "raw": "135° - Le Mans 66 - Gegen jede Chance (Blu-ray) IMDb 8,1 (Prime)",
-   "title": "Le Mans 66",
-   "grad": 135,
-   "price": 7.07,
-   "cat": "Sport & Freizeit",
-   "hints": [],
-   "pub": 1797229884.0,
-   "quelle": "https://www.mydealz.de/deals/le-mans-66-gegen-jede-chance-blu-ray-imdb-81-prime-2894932?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=le-mans-66-gegen-jede-chance-blu-ray-imdb-81-prime-2894932"
-  },
-  "2891350": {
-   "id": "2891350",
-   "raw": "366° - Sid Meier's Civilization VII - Playstation 5 für 13,53€ (Amazon Prime, Joybuy Pllus)",
-   "title": "Sid Meier's Civilization VII",
-   "grad": 366,
-   "price": 13.53,
-   "cat": "Gaming",
-   "hints": [],
-   "pub": 1797202058.0,
-   "quelle": "https://www.mydealz.de/deals/sid-meiers-civilization-vii-playstation-5-fur-1582eur-amazon-prime-joybuy-pllus-2891350?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=sid-meiers-civilization-vii-playstation-5-fur-1582eur-amazon-prime-joybuy-pllus-2891350"
-  },
-  "2894954": {
-   "id": "2894954",
-   "raw": "161° - Little Nightmares III [PS5] PlayStation 5 Amazon Prime",
-   "title": "Little Nightmares III PlayStation 5",
-   "grad": 161,
-   "price": 16.3,
-   "cat": "Gaming",
-   "hints": [],
-   "pub": 1797225732.0,
-   "quelle": "https://www.mydealz.de/deals/little-nightmares-iii-ps5-playstation-5-amazon-prime-2894954?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=little-nightmares-iii-ps5-playstation-5-amazon-prime-2894954"
-  },
-  "2894944": {
-   "id": "2894944",
-   "raw": "217° - (Amazon Kindle) Eyes - Die Augenzeugin | Thriller mit abgeschlossenem Fall | eBook | 4,2*>1360 Bew.",
-   "title": "Eyes Die Augenzeugin",
-   "grad": 217,
-   "price": null,
-   "cat": "Sport & Freizeit",
-   "hints": [],
-   "pub": 1797206423.0,
-   "quelle": "https://www.mydealz.de/deals/amazon-kindle-eyes-die-augenzeugin-thriller-mit-abgeschlossenem-fall-ebook-421360-bew-2894944?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=amazon-kindle-eyes-die-augenzeugin-thriller-mit-abgeschlossenem-fall-ebook-421360-bew-2894944"
-  },
-  "2894948": {
-   "id": "2894948",
-   "raw": "Clair Obscur: Expedition 33 PlayStation 5 | Amazon Spanien",
-   "title": "Clair Obscur: Expedition 33 PlayStation 5",
-   "grad": 0,
-   "price": 28.37,
-   "cat": "Gaming",
-   "hints": [],
-   "pub": 1797202970.0,
-   "quelle": "https://www.mydealz.de/deals/clair-obscur-expedition-33-playstation-5-amazon-spanien-2894948?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=clair-obscur-expedition-33-playstation-5-amazon-spanien-2894948"
-  },
-  "2894946": {
-   "id": "2894946",
-   "raw": "151° - Dune Awakening (Day 1 Edition) ►28,38€ | Disc | Playstation 5 | PS5 | Amazon ES",
-   "title": "Dune Awakening",
-   "grad": 151,
-   "price": 28.38,
-   "cat": "Gaming",
-   "hints": [],
-   "pub": 1797223998.0,
-   "quelle": "https://www.mydealz.de/deals/dune-awakening-day-1-edition-2838eur-disc-playstation-5-ps5-amazon-es-2894946?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=dune-awakening-day-1-edition-2838eur-disc-playstation-5-ps5-amazon-es-2894946"
-  },
-  "2894940": {
-   "id": "2894940",
-   "raw": "165° - Gothic Remake ►24,30€ | Disc | PlayStation 5 | PS5 | Amazon ES Prime",
-   "title": "Gothic Remake Disc",
-   "grad": 165,
-   "price": 24.3,
-   "cat": "Gaming",
-   "hints": [],
-   "pub": 1797211048.0,
-   "quelle": "https://www.mydealz.de/deals/gothic-remake-2430eur-disc-playstation-5-ps5-amazon-es-2894940?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=gothic-remake-2430eur-disc-playstation-5-ps5-amazon-es-2894940"
-  },
-  "2894939": {
-   "id": "2894939",
-   "raw": "137° - Clair Obscur: Expedition 33 ►28,37€ / Amazon ES oder Media Markt ►29,99€ abholen | Disc | PlayStation 5 | PS5 | Metacritic 92 / 9.4 - Prime",
-   "title": "Clair Obscur: Expedition 33 / ES oder Media Markt abholen",
-   "grad": 137,
-   "price": 28.37,
-   "cat": "Gaming",
-   "hints": [],
-   "pub": 1797221869.0,
-   "quelle": "https://www.mydealz.de/deals/clair-obscur-expedition-33-2837eur-disc-playstation-5-ps5-amazon-es-metacritic-92-94-2894939?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=clair-obscur-expedition-33-2837eur-disc-playstation-5-ps5-amazon-es-metacritic-92-94-2894939"
-  },
-  "2894969": {
-   "id": "2894969",
-   "raw": "121° - Bluey's Happy Snaps Deluxe Edition für Nintendo Switch 2 (GKC) - Amazon ES -Prime",
-   "title": "Bluey's Happy Snaps Deluxe Edition für Nintendo Switch 2",
-   "grad": 121,
-   "price": 24.3,
-   "cat": "Gaming",
-   "hints": [],
-   "pub": 1797226392.0,
-   "quelle": "https://www.mydealz.de/deals/blueys-happy-snaps-deluxe-edition-fur-nintendo-switch-2-gkc-amazon-es-2894969?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=blueys-happy-snaps-deluxe-edition-fur-nintendo-switch-2-gkc-amazon-es-2894969"
-  },
-  "2894968": {
-   "id": "2894968",
-   "raw": "Marvel's Wolverine PS5 Amazon Prime/ JoyBuy in der App für 24,99€",
-   "title": "Marvel's Wolverine PS5 / JoyBuy in der App",
-   "grad": 0,
-   "price": 29.99,
-   "cat": "Gaming",
-   "hints": [],
-   "pub": 1797205001.0,
-   "quelle": "https://www.mydealz.de/deals/marvels-wolverine-ps5-amazon-prime-2894968?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=marvels-wolverine-ps5-amazon-prime-2894968"
-  },
   "2894964": {
    "id": "2894964",
    "raw": "127° - Lacoste Stencil Collection Edelstahlarmband für Herren",
@@ -1354,17 +1055,6 @@
    "hints": [],
    "pub": 1797235807.0,
    "quelle": "https://www.mydealz.de/deals/lacoste-stencil-collection-edelstahlarmband-fur-herren-2894964?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lacoste-stencil-collection-edelstahlarmband-fur-herren-2894964"
-  },
-  "2894962": {
-   "id": "2894962",
-   "raw": "Nex Playground – Das aktive Spielsystem für Kinder und Familien",
-   "title": "Nex Playground Das aktive Spielsystem für Kinder und Familien",
-   "grad": 0,
-   "price": 254.99,
-   "cat": "Gaming",
-   "hints": [],
-   "pub": 1797204383.0,
-   "quelle": "https://www.mydealz.de/deals/nex-playground-das-aktive-spielsystem-fur-kinder-und-familien-2894962?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=nex-playground-das-aktive-spielsystem-fur-kinder-und-familien-2894962"
   },
   "2894981": {
    "id": "2894981",
@@ -1388,17 +1078,6 @@
    "pub": 1797238828.0,
    "quelle": "https://www.mydealz.de/deals/prophete-fahrrad-led-scheinwerfer-15-lux-mit-ein-ausschalter-abnehmbarem-reflektor-stvzo-zugelassen-prime-2894972?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=prophete-fahrrad-led-scheinwerfer-15-lux-mit-ein-ausschalter-abnehmbarem-reflektor-stvzo-zugelassen-prime-2894972"
   },
-  "2894980": {
-   "id": "2894980",
-   "raw": "178° - Xbox Wireless Controller – Forza Horizon 6 Limited Edition ~ 64,99€ | Series X|S, One, PCs und cloudfähige Geräte | Amazon / MMS Abholung",
-   "title": "Xbox Wireless Controller",
-   "grad": 178,
-   "price": 64.99,
-   "cat": "Gaming",
-   "hints": [],
-   "pub": 1797223459.0,
-   "quelle": "https://www.mydealz.de/deals/xbox-wireless-controller-forza-horizon-6-limited-edition-series-xs-one-pcs-und-cloudfahige-gerate-6499-2894980?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=xbox-wireless-controller-forza-horizon-6-limited-edition-series-xs-one-pcs-und-cloudfahige-gerate-6499-2894980"
-  },
   "2894997": {
    "id": "2894997",
    "raw": "106° - Einhell GE-ST 36/40 Li E Akku-Schneefräse für 199 € inkl. Versand (Idealo: 224,99 €) Achtung: ohne Akku!!!",
@@ -1410,17 +1089,6 @@
    "pub": 1797259587.0,
    "quelle": "https://www.mydealz.de/deals/prime-einhell-schneefrase-ge-st-3640-li-e-2894997?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=prime-einhell-schneefrase-ge-st-3640-li-e-2894997"
   },
-  "2895015": {
-   "id": "2895015",
-   "raw": "158° - Kneipp Wirkdusche/Pflegedusche Sammeldeal: Gute Nacht / Kleine Auszeit / Lieblingsmensch je 2,09€ • Du bist wunderbar / Goodbye Stress 1,98",
-   "title": "Kneipp Wirkdusche/Pflegedusche Sammeldeal: Gute Nacht / Kleine Auszeit",
-   "grad": 158,
-   "price": 2.09,
-   "cat": "Beauty & Pflege",
-   "hints": [],
-   "pub": 1797229833.0,
-   "quelle": "https://www.mydealz.de/deals/kneipp-wirkduschepflegedusche-sammeldeal-gute-nacht-kleine-auszeit-lieblingsmensch-je-209eur-du-bist-wunderbar-goodbye-stress-198-2895015?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=kneipp-wirkduschepflegedusche-sammeldeal-gute-nacht-kleine-auszeit-lieblingsmensch-je-209eur-du-bist-wunderbar-goodbye-stress-198-2895015"
-  },
   "2894983": {
    "id": "2894983",
    "raw": "195° - AIDEA Mikrofasertücher, streifenfreie Reinigungstücher, 24 Stück Fusselfreie und streifenfreie Tücher für Haus, Küche, Auto & Fenster PRIME",
@@ -1431,17 +1099,6 @@
    "hints": [],
    "pub": 1797234347.0,
    "quelle": "https://www.mydealz.de/deals/aidea-mikrofasertucher-streifenfreie-reinigungstucher-24-stuck-fusselfreie-und-streifenfreie-tucher-fur-haus-kuche-auto-fenster-prime-2894983?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=aidea-mikrofasertucher-streifenfreie-reinigungstucher-24-stuck-fusselfreie-und-streifenfreie-tucher-fur-haus-kuche-auto-fenster-prime-2894983"
-  },
-  "2895042": {
-   "id": "2895042",
-   "raw": "213° - (Amazon Prime) Falke Cozyshoe Herren Merino Hausschuhe (Gr. 43/44)",
-   "title": "Falke Cozyshoe Herren Merino Hausschuhe",
-   "grad": 213,
-   "price": 21.1,
-   "cat": "Mode",
-   "hints": [],
-   "pub": 1797229323.0,
-   "quelle": "https://www.mydealz.de/deals/amazon-prime-falke-cozyshoe-herren-merino-hausschuhe-gr-4344-2895042?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=amazon-prime-falke-cozyshoe-herren-merino-hausschuhe-gr-4344-2895042"
   },
   "2895039": {
    "id": "2895039",
@@ -1456,17 +1113,6 @@
    "pub": 1797235827.0,
    "quelle": "https://www.mydealz.de/deals/duschdas-2-in-1-duschgel-shampoo-ice-kick-6x-225-ml-prime-spar-abo-2895039?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=duschdas-2-in-1-duschgel-shampoo-ice-kick-6x-225-ml-prime-spar-abo-2895039"
   },
-  "2894977": {
-   "id": "2894977",
-   "raw": "KreativeKraft Golf Adventskalender 2026 Männer Teenager, 24 Zubehörteile Weihnachts Countdown Kalender für Golfer, mit Socken etc. PRIME",
-   "title": "KreativeKraft Golf Adventskalender 2026 Männer Teenager",
-   "grad": 0,
-   "price": 10.82,
-   "cat": "Haushalt",
-   "hints": [],
-   "pub": 1797225056.0,
-   "quelle": "https://www.mydealz.de/deals/kreativekraft-golf-adventskalender-2026-manner-teenager-24-zubehorteile-weihnachts-countdown-kalender-fur-golfer-mit-socken-etc-prime-2894977?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kreativekraft-golf-adventskalender-2026-manner-teenager-24-zubehorteile-weihnachts-countdown-kalender-fur-golfer-mit-socken-etc-prime-2894977"
-  },
   "2895038": {
    "id": "2895038",
    "raw": "101° - Thor - Love And Thunder 4K Blu-ray (Edition Steelbook) >> Prime",
@@ -1477,39 +1123,6 @@
    "hints": [],
    "pub": 1797283225.0,
    "quelle": "https://www.mydealz.de/deals/thor-love-and-thunder-4k-blu-ray-edition-steelbook-prime-2895038?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=thor-love-and-thunder-4k-blu-ray-edition-steelbook-prime-2895038"
-  },
-  "2894999": {
-   "id": "2894999",
-   "raw": "Twilight Imperium 4. Edition - Thunder’s Edge, Brettspiel, Erweiterung",
-   "title": "Twilight Imperium 4. Edition",
-   "grad": 0,
-   "price": 74.3,
-   "cat": null,
-   "hints": [],
-   "pub": 1797224455.0,
-   "quelle": "https://www.mydealz.de/deals/twilight-imperium-4-edition-thunders-edge-brettspiel-erweiterung-2894999?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=twilight-imperium-4-edition-thunders-edge-brettspiel-erweiterung-2894999"
-  },
-  "2895034": {
-   "id": "2895034",
-   "raw": "310° - Löwenzahn - Gesamtedition mit Peter Lustig / 73 Folgen der Kult-Reihe mit Peter Lustig incl. Postkarte - DVD @ Prime",
-   "title": "Löwenzahn Gesamtedition mit Peter Lustig / 73 Folgen der Kult-Reihe",
-   "grad": 310,
-   "price": 49.0,
-   "cat": "Sport & Freizeit",
-   "hints": [],
-   "pub": 1797227475.0,
-   "quelle": "https://www.mydealz.de/deals/lowenzahn-gesamtedition-mit-peter-lustig-73-folgen-der-kult-reihe-mit-peter-lustig-incl-postkarte-dvd-at-prime-2895034?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lowenzahn-gesamtedition-mit-peter-lustig-73-folgen-der-kult-reihe-mit-peter-lustig-incl-postkarte-dvd-at-prime-2895034"
-  },
-  "2895031": {
-   "id": "2895031",
-   "raw": "188° - Victorinox Taschenmesser Evolution 10 Multitool 13 (Prime)",
-   "title": "Victorinox Taschenmesser Evolution 10 Multitool 13",
-   "grad": 188,
-   "price": 20.86,
-   "cat": "Sport & Freizeit",
-   "hints": [],
-   "pub": 1797232593.0,
-   "quelle": "https://www.mydealz.de/deals/victorinox-taschenmesser-evolution-10-multitool-13-prime-2895031?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=victorinox-taschenmesser-evolution-10-multitool-13-prime-2895031"
   },
   "2895029": {
    "id": "2895029",
@@ -1522,30 +1135,6 @@
    "pub": 1797289222.0,
    "quelle": "https://www.mydealz.de/deals/top-gun-1986-top-gun-maverick-2-filme-als-set-4k-hdr-digital-tom-cruise-at-amazon-video-2895029?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=top-gun-1986-top-gun-maverick-2-filme-als-set-4k-hdr-digital-tom-cruise-at-amazon-video-2895029"
   },
-  "2893089": {
-   "id": "2893089",
-   "raw": "278° - Braun 3-in-1 ShaverCare Reinigungskartuschen, Scherkopfreiniger, 6er Pack [Prime]",
-   "title": "Braun 3-in-1 ShaverCare Reinigungskartuschen",
-   "grad": 278,
-   "price": 15.96,
-   "cat": "Beauty & Pflege",
-   "hints": [],
-   "pub": 1797226959.0,
-   "quelle": "https://www.mydealz.de/deals/braun-3-in-1-shavercare-reinigungskartuschen-scherkopfreiniger-6er-pack-prime-2893089?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=braun-3-in-1-shavercare-reinigungskartuschen-scherkopfreiniger-6er-pack-prime-2893089"
-  },
-  "2856703": {
-   "id": "2856703",
-   "raw": "1278° - Haribo Primavera Erdbeeren (175 g) (Spar-Abo Prime)",
-   "title": "Haribo Primavera Erdbeeren",
-   "grad": 1278,
-   "price": 0.8,
-   "cat": "Haushalt",
-   "hints": [
-    "nur im Spar-Abo"
-   ],
-   "pub": 1797226589.0,
-   "quelle": "https://www.mydealz.de/deals/haribo-primavera-erdbeeren-175-g-spar-abo-prime-2856703?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=haribo-primavera-erdbeeren-175-g-spar-abo-prime-2856703"
-  },
   "2895050": {
    "id": "2895050",
    "raw": "137° - [Amazon/Mediamarkt & Saturn Abholung] Dragon Quest VII: Reimagined",
@@ -1556,39 +1145,6 @@
    "hints": [],
    "pub": 1797237018.0,
    "quelle": "https://www.mydealz.de/deals/amazonmediamarkt-saturn-abholung-2895050?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=amazonmediamarkt-saturn-abholung-2895050"
-  },
-  "2872481": {
-   "id": "2872481",
-   "raw": "319° - [Prime] UGREEN USB C auf DisplayPort Kabel 2m DP 1.4 8K 60Hz 4K 240Hz 144Hz Type C Thunderbolt 5/4/3 unterstützt HDR VRR komp. mit Iphone",
-   "title": "UGREEN USB C auf DisplayPort Kabel 2m DP 1.4 8K 60Hz 4K 240Hz 144Hz",
-   "grad": 319,
-   "price": 13.67,
-   "cat": "Technik",
-   "hints": [],
-   "pub": 1797227934.0,
-   "quelle": "https://www.mydealz.de/deals/prime-ugreen-usb-c-auf-displayport-kabel-2m-dp-14-8k-60hz-4k-240hz-144hz-type-c-thunderbolt-543-unterstutzt-hdr-vrr-komp-mit-iphone-2872481?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=prime-ugreen-usb-c-auf-displayport-kabel-2m-dp-14-8k-60hz-4k-240hz-144hz-type-c-thunderbolt-543-unterstutzt-hdr-vrr-komp-mit-iphone-2872481"
-  },
-  "2895058": {
-   "id": "2895058",
-   "raw": "368° - ASTRO BOT PS5 [Prime]",
-   "title": "ASTRO BOT PS5",
-   "grad": 368,
-   "price": 29.99,
-   "cat": "Gaming",
-   "hints": [],
-   "pub": 1797229894.0,
-   "quelle": "https://www.mydealz.de/deals/astro-bot-ps5-2895058?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=astro-bot-ps5-2895058"
-  },
-  "2895057": {
-   "id": "2895057",
-   "raw": "PHILIPS Multigroom Series 9000 All-in-One 23-teiliger Barttrimmer, Haarschneider, und OneBlade-Trimmer",
-   "title": "PHILIPS Multigroom Series 9000 All-in-One 23-teiliger Barttrimmer",
-   "grad": 0,
-   "price": 79.99,
-   "cat": "Beauty & Pflege",
-   "hints": [],
-   "pub": 1797228128.0,
-   "quelle": "https://www.mydealz.de/deals/philips-multigroom-series-9000-all-in-one-23-teiliger-barttrimmer-haarschneider-und-oneblade-trimmer-2895057?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=philips-multigroom-series-9000-all-in-one-23-teiliger-barttrimmer-haarschneider-und-oneblade-trimmer-2895057"
   },
   "2895054": {
    "id": "2895054",
@@ -1623,28 +1179,6 @@
    "pub": 1797237178.0,
    "quelle": "https://www.mydealz.de/deals/comfee-60l-mini-gefrierschrank-rcu60wh3euc-freistehend-eek-d-35-db-inverter-3-facher-weiss-2895064?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=comfee-60l-mini-gefrierschrank-rcu60wh3euc-freistehend-eek-d-35-db-inverter-3-facher-weiss-2895064"
   },
-  "2895063": {
-   "id": "2895063",
-   "raw": "181° - [Amazon Prime/Mediamarkt/Saturn] Life is Strange: Reunion Xbox Series X/Ps5",
-   "title": "Life is Strange: Reunion Xbox Series X/Ps5",
-   "grad": 181,
-   "price": 24.99,
-   "cat": "Gaming",
-   "hints": [],
-   "pub": 1797232036.0,
-   "quelle": "https://www.mydealz.de/deals/amazon-primemediamarktsaturn-life-is-strange-reunion-xbox-series-x-2895063?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=amazon-primemediamarktsaturn-life-is-strange-reunion-xbox-series-x-2895063"
-  },
-  "2895062": {
-   "id": "2895062",
-   "raw": "172° - (Prime) LEGO Technic BMW M4 GT3 EVO Rennwagen (42226, 747 Teile)",
-   "title": "LEGO Technic BMW M4 GT3 EVO Rennwagen",
-   "grad": 172,
-   "price": 39.99,
-   "cat": null,
-   "hints": [],
-   "pub": 1797231811.0,
-   "quelle": "https://www.mydealz.de/deals/lego-technic-bmw-m4-gt3-evo-rennwagen-42226-747-teile-2895062?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lego-technic-bmw-m4-gt3-evo-rennwagen-42226-747-teile-2895062"
-  },
   "2895077": {
    "id": "2895077",
    "raw": "107° - Shure Beta 58A dynamisches Supernieren-Gesangsmikrofon – 151,13 € Versandkostenfrei",
@@ -1655,28 +1189,6 @@
    "hints": [],
    "pub": 1797271282.0,
    "quelle": "https://www.mydealz.de/deals/shure-beta-58a-dynamisches-supernieren-gesangsmikrofon-15113-eur-versandkostenfrei-2895077?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=shure-beta-58a-dynamisches-supernieren-gesangsmikrofon-15113-eur-versandkostenfrei-2895077"
-  },
-  "2895089": {
-   "id": "2895089",
-   "raw": "[Amazon Prime] PAW PATROL Air Rescue Pup Squad Flughafentower mit Chase Racer und Bürgermeister Figur für 16,80 € statt 39,99 €",
-   "title": "PAW PATROL Air Rescue Pup Squad Flughafentower mit Chase Racer und",
-   "grad": 0,
-   "price": 16.8,
-   "cat": null,
-   "hints": [],
-   "pub": 1797232580.0,
-   "quelle": "https://www.mydealz.de/deals/amazon-prime-paw-patrol-air-rescue-pup-squad-flughafentower-mit-chase-racer-und-burgermeister-figur-fur-1680-eur-statt-3999-eur-2895089?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=amazon-prime-paw-patrol-air-rescue-pup-squad-flughafentower-mit-chase-racer-und-burgermeister-figur-fur-1680-eur-statt-3999-eur-2895089"
-  },
-  "2895088": {
-   "id": "2895088",
-   "raw": "BLACKROLL FASCIA GUN Massagepistole",
-   "title": "BLACKROLL FASCIA GUN Massagepistole",
-   "grad": 0,
-   "price": 109.89,
-   "cat": "Beauty & Pflege",
-   "hints": [],
-   "pub": 1797232576.0,
-   "quelle": "https://www.mydealz.de/deals/blackroll-fascia-gun-massagepistole-2895088?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=blackroll-fascia-gun-massagepistole-2895088"
   },
   "2895085": {
    "id": "2895085",
@@ -1721,41 +1233,6 @@
    "hints": [],
    "pub": 1797236902.0,
    "quelle": "https://www.mydealz.de/deals/victorinox-ypso-sparschaler-gemuseschaler-mit-zackenschliff-schwarz-prime-2895096?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=victorinox-ypso-sparschaler-gemuseschaler-mit-zackenschliff-schwarz-prime-2895096"
-  },
-  "2895092": {
-   "id": "2895092",
-   "raw": "[Amazon Prime] Mattel Disney Princess Ultimate Princess 13er Set mit 13 beweglichen Modepuppen und Zubehör für 122,19 €",
-   "title": "Mattel Disney Princess Ultimate Princess 13er Set mit 13 beweglichen",
-   "grad": 0,
-   "price": 122.19,
-   "cat": null,
-   "hints": [],
-   "pub": 1797232816.0,
-   "quelle": "https://www.mydealz.de/deals/amazon-prime-mattel-disney-princess-ultimate-princess-13er-set-mit-13-beweglichen-modepuppen-und-zubehor-fur-12219-eur-statt-19499-eur-2895092?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=amazon-prime-mattel-disney-princess-ultimate-princess-13er-set-mit-13-beweglichen-modepuppen-und-zubehor-fur-12219-eur-statt-19499-eur-2895092"
-  },
-  "2895091": {
-   "id": "2895091",
-   "raw": "[Amazon Prime] Super Mario Bowser Plüschfigur 27 cm für 31,89 €",
-   "title": "Super Mario Bowser Plüschfigur 27 cm",
-   "grad": 0,
-   "price": 31.89,
-   "cat": null,
-   "hints": [],
-   "pub": 1797232708.0,
-   "quelle": "https://www.mydealz.de/deals/amazon-prime-super-mario-bowser-pluschfigur-27-cm-fur-3189-eur-statt-4999-eur-2895091?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=amazon-prime-super-mario-bowser-pluschfigur-27-cm-fur-3189-eur-statt-4999-eur-2895091"
-  },
-  "2895082": {
-   "id": "2895082",
-   "raw": "ESN Magnesiumbisglycinat 120 Kapseln - (Personalsierter Code?) (Prime Spar-Abo)",
-   "title": "ESN Magnesiumbisglycinat 120 Kapseln",
-   "grad": 0,
-   "price": 8.92,
-   "cat": "Haushalt",
-   "hints": [
-    "nur im Spar-Abo"
-   ],
-   "pub": 1797231968.0,
-   "quelle": "https://www.mydealz.de/deals/esn-magnesiumbisglycinat-120-kapseln-mit-194-mg-magnesium-pro-tagesportion-2895082?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=esn-magnesiumbisglycinat-120-kapseln-mit-194-mg-magnesium-pro-tagesportion-2895082"
   },
   "2895112": {
    "id": "2895112",
@@ -2014,14 +1491,14 @@
   },
   "2895130": {
    "id": "2895130",
-   "raw": "[Amazon] Echo Show 8 (2025) + Ring Battery Video Doorbell 2K (2. Gen.) im Bundle für 139,99€ (PVG: 196,85€)",
+   "raw": "119° - [Amazon] Echo Show 8 (2025) + Ring Battery Video Doorbell 2K (2. Gen.) im Bundle für 139,99€ (PVG: 196,85€)",
    "title": "Echo Show 8 (2025) + Ring Battery Video Doorbell 2K (2. Gen.) im",
-   "grad": 0,
+   "grad": 119,
    "price": 139.99,
    "cat": "Technik",
    "hints": [],
-   "pub": 1797238091.0,
-   "quelle": "https://www.mydealz.de/deals/amazon-echo-show-8-2025-ring-battery-video-doorbell-2k-2-gen-im-bundle-fur-13999eur-pvg-19685eur-2895130?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=amazon-echo-show-8-2025-ring-battery-video-doorbell-2k-2-gen-im-bundle-fur-13999eur-pvg-19685eur-2895130"
+   "pub": 1797334986.0,
+   "quelle": "https://www.mydealz.de/deals/amazon-echo-show-8-2025-ring-battery-video-doorbell-2k-2-gen-im-bundle-fur-13999eur-pvg-19685eur-2895130?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=amazon-echo-show-8-2025-ring-battery-video-doorbell-2k-2-gen-im-bundle-fur-13999eur-pvg-19685eur-2895130"
   },
   "2860466": {
    "id": "2860466",
@@ -2920,14 +2397,14 @@
   },
   "2895383": {
    "id": "2895383",
-   "raw": "Tommy Hilfiger Chino Denton Slim Straight 35x32 Ivory Petal (Prime)",
-   "title": "Tommy Hilfiger Chino Denton Slim Straight 35x32 Ivory Petal",
-   "grad": 0,
-   "price": 13.32,
+   "raw": "103° - Tommy Hilfiger Chino Denton Slim Straight 32x34 Khaki (Prime)",
+   "title": "Tommy Hilfiger Chino Denton Slim Straight 32x34 Khaki",
+   "grad": 103,
+   "price": 19.28,
    "cat": "Mode",
    "hints": [],
-   "pub": 1797258905.0,
-   "quelle": "https://www.mydealz.de/deals/tommy-hilfiger-chino-denton-slim-straight-35x20-ivory-petal-2895383?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=tommy-hilfiger-chino-denton-slim-straight-35x20-ivory-petal-2895383"
+   "pub": 1797341969.0,
+   "quelle": "https://www.mydealz.de/deals/tommy-hilfiger-chino-denton-slim-straight-35x20-ivory-petal-2895383?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=tommy-hilfiger-chino-denton-slim-straight-35x20-ivory-petal-2895383"
   },
   "2895382": {
    "id": "2895382",
@@ -2942,14 +2419,14 @@
   },
   "2895380": {
    "id": "2895380",
-   "raw": "SteelSeries Aerox 3 (2022)8.500 DPI Farbe: Snow oder Schwarz (Prime)",
+   "raw": "128° - SteelSeries Aerox 3 (2022)8.500 DPI Farbe: Snow oder Schwarz (Prime)",
    "title": "SteelSeries Aerox 3",
-   "grad": 0,
+   "grad": 128,
    "price": 35.0,
    "cat": "Gaming",
    "hints": [],
-   "pub": 1797258445.0,
-   "quelle": "https://www.mydealz.de/deals/steelseries-aerox-3-20228500-dpi-farbe-snow-oder-schwarz-2895380?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=steelseries-aerox-3-20228500-dpi-farbe-snow-oder-schwarz-2895380"
+   "pub": 1797333658.0,
+   "quelle": "https://www.mydealz.de/deals/steelseries-aerox-3-20228500-dpi-farbe-snow-oder-schwarz-2895380?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=steelseries-aerox-3-20228500-dpi-farbe-snow-oder-schwarz-2895380"
   },
   "2895373": {
    "id": "2895373",
@@ -3063,14 +2540,14 @@
   },
   "2895426": {
    "id": "2895426",
-   "raw": "The Last Kingdom - Die komplette Serie inkl. Spielfilm (19x Blu-ray, 1x 4K UHD) für 74,40€ (Amazon)",
+   "raw": "120° - The Last Kingdom - Die komplette Serie inkl. Spielfilm (19x Blu-ray, 1x 4K UHD) für 74,40€ (Amazon)",
    "title": "The Last Kingdom",
-   "grad": 0,
+   "grad": 120,
    "price": 74.4,
    "cat": "Sport & Freizeit",
    "hints": [],
-   "pub": 1797262613.0,
-   "quelle": "https://www.mydealz.de/deals/the-last-kingdom-die-komplette-serie-inkl-spielfilm-19x-blu-ray-1x-4k-uhd-fur-7440eur-amazon-2895426?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=the-last-kingdom-die-komplette-serie-inkl-spielfilm-19x-blu-ray-1x-4k-uhd-fur-7440eur-amazon-2895426"
+   "pub": 1797325545.0,
+   "quelle": "https://www.mydealz.de/deals/the-last-kingdom-die-komplette-serie-inkl-spielfilm-19x-blu-ray-1x-4k-uhd-fur-7440eur-amazon-2895426?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=the-last-kingdom-die-komplette-serie-inkl-spielfilm-19x-blu-ray-1x-4k-uhd-fur-7440eur-amazon-2895426"
   },
   "2895417": {
    "id": "2895417",
@@ -3649,14 +3126,14 @@
   },
   "2895616": {
    "id": "2895616",
-   "raw": "Bosch Stubby Schraubendreher Set 6-teilig; PH/PZ/TX/SL; S2-Stahl; Hohes Drehmoment; Farbcodiert; Magnetische Spitze (Prime)",
+   "raw": "112° - Bosch Stubby Schraubendreher Set 6-teilig; PH/PZ/TX/SL; S2-Stahl; Hohes Drehmoment; Farbcodiert; Magnetische Spitze (Prime)",
    "title": "Bosch Stubby Schraubendreher Set 6-teilig; PH/PZ/TX/SL; S2-Stahl;",
-   "grad": 0,
+   "grad": 112,
    "price": 9.73,
    "cat": "Garten & Baumarkt",
    "hints": [],
-   "pub": 1797285604.0,
-   "quelle": "https://www.mydealz.de/deals/bosch-stubby-schraubendreher-set-6-teilig-phpztxsl-s2-stahl-hohes-drehmoment-farbcodiert-magnetische-spitze-prime-2895616?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=bosch-stubby-schraubendreher-set-6-teilig-phpztxsl-s2-stahl-hohes-drehmoment-farbcodiert-magnetische-spitze-prime-2895616"
+   "pub": 1797340527.0,
+   "quelle": "https://www.mydealz.de/deals/bosch-stubby-schraubendreher-set-6-teilig-phpztxsl-s2-stahl-hohes-drehmoment-farbcodiert-magnetische-spitze-prime-2895616?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=bosch-stubby-schraubendreher-set-6-teilig-phpztxsl-s2-stahl-hohes-drehmoment-farbcodiert-magnetische-spitze-prime-2895616"
   },
   "2895628": {
    "id": "2895628",
@@ -3671,9 +3148,9 @@
   },
   "2895651": {
    "id": "2895651",
-   "raw": "132° - LEGO DUPLO Löschauto mit Schlauch und Feuerwehrmann 10473",
+   "raw": "140° - LEGO DUPLO Löschauto mit Schlauch und Feuerwehrmann 10473",
    "title": "LEGO DUPLO Löschauto mit Schlauch und Feuerwehrmann 10473",
-   "grad": 132,
+   "grad": 140,
    "price": 18.99,
    "cat": null,
    "hints": [],
@@ -3893,14 +3370,14 @@
   },
   "2895707": {
    "id": "2895707",
-   "raw": "[Amazon] Bosch Smart Home Controller Generation II (8750002101) - Steuerzentrale mit Matter-Unterstützung für 64,85€ statt 92,84",
+   "raw": "144° - [Amazon] Bosch Smart Home Controller Generation II (8750002101) - Steuerzentrale mit Matter-Unterstützung für 64,85€ statt 92,84",
    "title": "Bosch Smart Home Controller Generation II",
-   "grad": 0,
+   "grad": 144,
    "price": 64.85,
    "cat": "Technik",
    "hints": [],
-   "pub": 1797311635.0,
-   "quelle": "https://www.mydealz.de/deals/amazon-bosch-smart-home-controller-generation-ii-8750002101-steuerzentrale-mit-matter-unterstutzung-fur-6485eur-statt-9284-2895707?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=amazon-bosch-smart-home-controller-generation-ii-8750002101-steuerzentrale-mit-matter-unterstutzung-fur-6485eur-statt-9284-2895707"
+   "pub": 1797325122.0,
+   "quelle": "https://www.mydealz.de/deals/amazon-bosch-smart-home-controller-generation-ii-8750002101-steuerzentrale-mit-matter-unterstutzung-fur-6485eur-statt-9284-2895707?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=amazon-bosch-smart-home-controller-generation-ii-8750002101-steuerzentrale-mit-matter-unterstutzung-fur-6485eur-statt-9284-2895707"
   },
   "2855907": {
    "id": "2855907",
@@ -3986,9 +3463,9 @@
   },
   "2895743": {
    "id": "2895743",
-   "raw": "103° - tesafilm Transparent Klebeband Vorratspack (8 Rollen à 33 m x 19 mm = 264 m, Modell 57405-00002) per Spar-Abo (Prime)",
+   "raw": "115° - tesafilm Transparent Klebeband Vorratspack (8 Rollen à 33 m x 19 mm = 264 m, Modell 57405-00002) per Spar-Abo (Prime)",
    "title": "tesafilm Transparent Klebeband Vorratspack",
-   "grad": 103,
+   "grad": 115,
    "price": 7.44,
    "cat": "Haushalt",
    "hints": [
@@ -4010,9 +3487,9 @@
   },
   "2895725": {
    "id": "2895725",
-   "raw": "117° - MORE Nutrition Chunky Flavour Geschmackspulver (3 Sorten: Vanilla Perfection 150 g, Salted Caramel 150 g & Dark Cookie Crumble 170 g) per",
+   "raw": "138° - MORE Nutrition Chunky Flavour Geschmackspulver (3 Sorten: Vanilla Perfection 150 g, Salted Caramel 150 g & Dark Cookie Crumble 170 g) per",
    "title": "MORE Nutrition Chunky Flavour Geschmackspulver",
-   "grad": 117,
+   "grad": 138,
    "price": 8.54,
    "cat": "Sport & Freizeit",
    "hints": [],
@@ -4043,9 +3520,9 @@
   },
   "2895764": {
    "id": "2895764",
-   "raw": "218° - Victorinox Taschenmesser Navy Camouflage, Klein, Classic SD, Multitool, Swiss Army Knife, 7 Funktionen, Klinge, Nagelfeile [Prime]",
+   "raw": "242° - Victorinox Taschenmesser Navy Camouflage, Klein, Classic SD, Multitool, Swiss Army Knife, 7 Funktionen, Klinge, Nagelfeile [Prime]",
    "title": "Victorinox Taschenmesser Navy Camouflage",
-   "grad": 218,
+   "grad": 242,
    "price": 17.78,
    "cat": "Sport & Freizeit",
    "hints": [],
@@ -4054,9 +3531,9 @@
   },
   "2895763": {
    "id": "2895763",
-   "raw": "104° - WIHA Drehmoment Schraubendreher easyTorque (36229) I fix eingestellt I 0,5 Nm 17,99€ ODER 0,6 Nm 19,99€ | Werkzeug (Prime)",
+   "raw": "135° - WIHA Drehmoment Schraubendreher easyTorque (36229) I fix eingestellt I 0,5 Nm 17,99€ ODER 0,6 Nm 19,99€ | Werkzeug (Prime)",
    "title": "WIHA Drehmoment Schraubendreher easyTorque",
-   "grad": 104,
+   "grad": 135,
    "price": 17.99,
    "cat": "Garten & Baumarkt",
    "hints": [],
@@ -4065,9 +3542,9 @@
   },
   "2895756": {
    "id": "2895756",
-   "raw": "149° - ROCKBROS Fahrradklingel Retro Fahrrad Glocke 120 dB (Prime)",
+   "raw": "186° - ROCKBROS Fahrradklingel Retro Fahrrad Glocke 120 dB (Prime)",
    "title": "ROCKBROS Fahrradklingel Retro Fahrrad Glocke 120 dB",
-   "grad": 149,
+   "grad": 186,
    "price": 10.99,
    "cat": "Sport & Freizeit",
    "hints": [],
@@ -4100,36 +3577,36 @@
   },
   "2895784": {
    "id": "2895784",
-   "raw": "Metapen A8 iPad Stift 2018-2026, Magnetisch, Schnellladung",
+   "raw": "111° - Metapen A8 iPad Stift 2018-2026, Magnetisch, Schnellladung",
    "title": "Metapen A8 iPad Stift 2018-2026",
-   "grad": 0,
+   "grad": 111,
    "price": 16.99,
    "cat": "Technik",
    "hints": [],
-   "pub": 1797321015.0,
-   "quelle": "https://www.mydealz.de/deals/metapen-a8-ipad-stift-2018-2026-magnetisch-schnellladung-2895784?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=metapen-a8-ipad-stift-2018-2026-magnetisch-schnellladung-2895784"
+   "pub": 1797338905.0,
+   "quelle": "https://www.mydealz.de/deals/metapen-a8-ipad-stift-2018-2026-magnetisch-schnellladung-2895784?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=metapen-a8-ipad-stift-2018-2026-magnetisch-schnellladung-2895784"
   },
   "2895779": {
    "id": "2895779",
-   "raw": "Einhell TH-OS 1016 Multischleifer (100 W, inkl. Schleifpapier, Staubabsaugung) für 22,80 € [Amazon Prime]",
+   "raw": "121° - Einhell TH-OS 1016 Multischleifer (100 W, inkl. Schleifpapier, Staubabsaugung) für 22,80 € [Amazon Prime]",
    "title": "Einhell TH-OS 1016 Multischleifer",
-   "grad": 0,
+   "grad": 121,
    "price": 22.8,
    "cat": "Garten & Baumarkt",
    "hints": [],
-   "pub": 1797320919.0,
-   "quelle": "https://www.mydealz.de/deals/einhell-th-os-1016-multischleifer-100-w-inkl-schleifpapier-staubabsaugung-fur-2280-eur-amazon-prime-2895779?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=einhell-th-os-1016-multischleifer-100-w-inkl-schleifpapier-staubabsaugung-fur-2280-eur-amazon-prime-2895779"
+   "pub": 1797339281.0,
+   "quelle": "https://www.mydealz.de/deals/einhell-th-os-1016-multischleifer-100-w-inkl-schleifpapier-staubabsaugung-fur-2280-eur-amazon-prime-2895779?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=einhell-th-os-1016-multischleifer-100-w-inkl-schleifpapier-staubabsaugung-fur-2280-eur-amazon-prime-2895779"
   },
   "2895775": {
    "id": "2895775",
-   "raw": "Mammut Alto Guide HS Hooded Jacket Herren (3-Lagen Hardshell, 20.000 mm Wassersäule)",
+   "raw": "160° - Mammut Alto Guide HS Hooded Jacket Herren (3-Lagen Hardshell, 20.000 mm Wassersäule)",
    "title": "Mammut Alto Guide HS Hooded Jacket Herren",
-   "grad": 0,
+   "grad": 160,
    "price": 153.1,
    "cat": "Sport & Freizeit",
    "hints": [],
-   "pub": 1797320377.0,
-   "quelle": "https://www.mydealz.de/deals/mammut-alto-guide-hs-hooded-jacket-herren-3-lagen-hardshell-20000-mm-wassersaule-2895775?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=mammut-alto-guide-hs-hooded-jacket-herren-3-lagen-hardshell-20000-mm-wassersaule-2895775"
+   "pub": 1797326551.0,
+   "quelle": "https://www.mydealz.de/deals/mammut-alto-guide-hs-hooded-jacket-herren-3-lagen-hardshell-20000-mm-wassersaule-2895775?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=mammut-alto-guide-hs-hooded-jacket-herren-3-lagen-hardshell-20000-mm-wassersaule-2895775"
   },
   "2895768": {
    "id": "2895768",
@@ -4144,9 +3621,9 @@
   },
   "2872678": {
    "id": "2872678",
-   "raw": "252° - [Prime] UGREEN Displayport Dummy Plug 4K@60Hz 1080P@120Hz EDID Emulator 2 Stück Headless Ghost virtueller Monitor Emulator Krypto",
+   "raw": "311° - [Prime] UGREEN Displayport Dummy Plug 4K@60Hz 1080P@120Hz EDID Emulator 2 Stück Headless Ghost virtueller Monitor Emulator Krypto",
    "title": "UGREEN Displayport Dummy Plug 4K@60Hz 1080P@120Hz EDID Emulator 2",
-   "grad": 252,
+   "grad": 311,
    "price": 8.39,
    "cat": "Technik",
    "hints": [],
@@ -4166,20 +3643,20 @@
   },
   "2895774": {
    "id": "2895774",
-   "raw": "EA FC 27 PS5 [PRIME]",
+   "raw": "140° - EA FC 27 PS5 [PRIME]",
    "title": "EA FC 27 PS5",
-   "grad": 0,
+   "grad": 140,
    "price": 37.99,
    "cat": "Gaming",
    "hints": [],
-   "pub": 1797320191.0,
-   "quelle": "https://www.mydealz.de/deals/ea-fc-27-ps5-2895774?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ea-fc-27-ps5-2895774"
+   "pub": 1797331686.0,
+   "quelle": "https://www.mydealz.de/deals/ea-fc-27-ps5-2895774?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ea-fc-27-ps5-2895774"
   },
   "2884286": {
    "id": "2884286",
-   "raw": "410° - [Prime] Jack & Jones 2er-Pack nur 13,30€ Pro Hose Herren Male Chino Hose verschiedene Grössen Chinohosen",
+   "raw": "485° - [Prime] Jack & Jones 2er-Pack nur 13,30€ Pro Hose Herren Male Chino Hose verschiedene Grössen Chinohosen",
    "title": "Jack & Jones 2er-Pack Pro Hose Herren Male Chino Hose verschiedene",
-   "grad": 410,
+   "grad": 485,
    "price": 26.6,
    "cat": "Mode",
    "hints": [],
@@ -4188,14 +3665,14 @@
   },
   "2895811": {
    "id": "2895811",
-   "raw": "Amazon Luna Controller",
+   "raw": "129° - Amazon Luna Controller",
    "title": "Luna Controller",
-   "grad": 0,
+   "grad": 129,
    "price": 44.99,
    "cat": "Gaming",
    "hints": [],
-   "pub": 1797324609.0,
-   "quelle": "https://www.mydealz.de/deals/amazon-luna-controller-2895811?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=amazon-luna-controller-2895811"
+   "pub": 1797332381.0,
+   "quelle": "https://www.mydealz.de/deals/amazon-luna-controller-2895811?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=amazon-luna-controller-2895811"
   },
   "2895816": {
    "id": "2895816",
@@ -4221,14 +3698,14 @@
   },
   "2895809": {
    "id": "2895809",
-   "raw": "The Elf on the Shelf: Weihnachtshelden (Nintendo Switch, USK 0) (Prime)",
+   "raw": "125° - The Elf on the Shelf: Weihnachtshelden (Nintendo Switch, USK 0) (Prime)",
    "title": "The Elf on the Shelf: Weihnachtshelden",
-   "grad": 0,
+   "grad": 125,
    "price": 9.99,
    "cat": "Gaming",
    "hints": [],
-   "pub": 1797323765.0,
-   "quelle": "https://www.mydealz.de/deals/the-elf-on-the-shelf-weihnachtshelden-nintendo-switch-usk-0-prime-2895809?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=the-elf-on-the-shelf-weihnachtshelden-nintendo-switch-usk-0-prime-2895809"
+   "pub": 1797328547.0,
+   "quelle": "https://www.mydealz.de/deals/the-elf-on-the-shelf-weihnachtshelden-nintendo-switch-usk-0-prime-2895809?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=the-elf-on-the-shelf-weihnachtshelden-nintendo-switch-usk-0-prime-2895809"
   },
   "2895808": {
    "id": "2895808",
@@ -4243,25 +3720,641 @@
   },
   "2895805": {
    "id": "2895805",
-   "raw": "Brennenstuhl Bremounta Steckdosenleiste 5-fach mit USB-Ladefunktion - 3M Kabel - Prime",
+   "raw": "251° - Brennenstuhl Bremounta Steckdosenleiste 5-fach mit USB-Ladefunktion - 3M Kabel - Prime",
    "title": "Brennenstuhl Bremounta Steckdosenleiste 5-fach mit USB-Ladefunktion",
-   "grad": 0,
+   "grad": 251,
    "price": 7.56,
    "cat": "Garten & Baumarkt",
    "hints": [],
-   "pub": 1797323395.0,
-   "quelle": "https://www.mydealz.de/deals/brennenstuhl-bremounta-steckdosenleiste-5-fach-mit-usb-ladefunktion-3m-kabel-prime-2895805?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=brennenstuhl-bremounta-steckdosenleiste-5-fach-mit-usb-ladefunktion-3m-kabel-prime-2895805"
+   "pub": 1797325397.0,
+   "quelle": "https://www.mydealz.de/deals/brennenstuhl-bremounta-steckdosenleiste-5-fach-mit-usb-ladefunktion-3m-kabel-prime-2895805?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=brennenstuhl-bremounta-steckdosenleiste-5-fach-mit-usb-ladefunktion-3m-kabel-prime-2895805"
   },
   "2895804": {
    "id": "2895804",
-   "raw": "Samsung Galaxy Tab S10 Lite AI Tablet mit 3 Jahren Garantie 128 GB",
+   "raw": "122° - Samsung Galaxy Tab S10 Lite AI Tablet mit 3 Jahren Garantie 128 GB",
    "title": "Samsung Galaxy Tab S10 Lite AI Tablet mit 3 Jahren Garantie 128 GB",
-   "grad": 0,
+   "grad": 122,
    "price": 313.0,
    "cat": "Technik",
    "hints": [],
-   "pub": 1797323350.0,
-   "quelle": "https://www.mydealz.de/deals/samsung-galaxy-tab-s10-lite-ai-tablet-mit-3-jahren-garantie-128-gb-2895804?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=samsung-galaxy-tab-s10-lite-ai-tablet-mit-3-jahren-garantie-128-gb-2895804"
+   "pub": 1797332783.0,
+   "quelle": "https://www.mydealz.de/deals/samsung-galaxy-tab-s10-lite-ai-tablet-mit-3-jahren-garantie-128-gb-2895804?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=samsung-galaxy-tab-s10-lite-ai-tablet-mit-3-jahren-garantie-128-gb-2895804"
+  },
+  "2892970": {
+   "id": "2892970",
+   "raw": "311° - Videospiel Sammeldeal – Games für unter 15€ Physische Spiele, Retail-Versionen, Videospiele - Nintendo - Playstation - Xbox",
+   "title": "Videospiel Sammeldeal Games für unter Physische Spiele",
+   "grad": 311,
+   "price": null,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1797326243.0,
+   "quelle": "https://www.mydealz.de/deals/games-sammeldeal-games-fur-unter-15eur-physische-spiele-retail-versionen-videospiele-gaming-deals-2892970?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=games-sammeldeal-games-fur-unter-15eur-physische-spiele-retail-versionen-videospiele-gaming-deals-2892970"
+  },
+  "2895836": {
+   "id": "2895836",
+   "raw": "207° - WINMAU Plasma Dartboard-Lichtpaket - Schwarzes 360-Grad-Licht mit schwarzer Pro-Line-Dartboard-Umrandung [Prime]",
+   "title": "WINMAU Plasma Dartboard-Lichtpaket",
+   "grad": 207,
+   "price": 89.95,
+   "cat": "Sport & Freizeit",
+   "hints": [],
+   "pub": 1797327793.0,
+   "quelle": "https://www.mydealz.de/deals/winmau-plasma-dartboard-lichtpaket-schwarzes-360-grad-licht-mit-schwarzer-pro-line-dartboard-umrandung-prime-2895836?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=winmau-plasma-dartboard-lichtpaket-schwarzes-360-grad-licht-mit-schwarzer-pro-line-dartboard-umrandung-prime-2895836"
+  },
+  "2895830": {
+   "id": "2895830",
+   "raw": "136° - Mepal Müslibecher Ellipse 300 ml • Joghurtbecher to go • Nordic Blue • spülmaschinen- & mikrowellengeeignet • Prime",
+   "title": "Mepal Müslibecher Ellipse 300 ml • Joghurtbecher to go • Nordic Blue •",
+   "grad": 136,
+   "price": 10.49,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1797329992.0,
+   "quelle": "https://www.mydealz.de/deals/mepal-muslibecher-ellipse-300-ml-joghurtbecher-to-go-nordic-blue-spulmaschinen-mikrowellengeeignet-prime-2895830?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=mepal-muslibecher-ellipse-300-ml-joghurtbecher-to-go-nordic-blue-spulmaschinen-mikrowellengeeignet-prime-2895830"
+  },
+  "2895827": {
+   "id": "2895827",
+   "raw": "106° - ASUS PROART X870E-Creator WiFi Mainboard Sockel AM5",
+   "title": "ASUS PROART X870E-Creator WiFi Mainboard Sockel AM5",
+   "grad": 106,
+   "price": 369.0,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1797341933.0,
+   "quelle": "https://www.mydealz.de/deals/asus-proart-x870e-creator-wifi-mainboard-sockel-am5-2895827?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=asus-proart-x870e-creator-wifi-mainboard-sockel-am5-2895827"
+  },
+  "2895825": {
+   "id": "2895825",
+   "raw": "140° - [Prime] UGREEN FineTrack MagCards Kartenhalter & Tracker Karte (nur iOS) | MagSafe, Aufladbar, RFID-Schutz, 2 Kartenfächer, 110 dB Alarm",
+   "title": "UGREEN FineTrack MagCards Kartenhalter & Tracker Karte",
+   "grad": 140,
+   "price": 35.99,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1797329998.0,
+   "quelle": "https://www.mydealz.de/deals/prime-ugreen-finetrack-magcards-kartenhalter-tracker-karte-nur-ios-magsafe-aufladbar-rfid-schutz-2-kartenfacher-110-db-alarm-2895825?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=prime-ugreen-finetrack-magcards-kartenhalter-tracker-karte-nur-ios-magsafe-aufladbar-rfid-schutz-2-kartenfacher-110-db-alarm-2895825"
+  },
+  "2895854": {
+   "id": "2895854",
+   "raw": "THOMY Delikatess-Senf, mittelscharf, Grillen, zum Würzen 200ml (0,93€ bei 5 Abos im Sparabo Prime)",
+   "title": "THOMY Delikatess-Senf",
+   "grad": 0,
+   "price": 1.04,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1797328270.0,
+   "quelle": "https://www.mydealz.de/deals/thomy-delikatess-senf-mittelscharf-grillen-zum-wurzen-200ml-bei-5-abos-im-sparabo-prime-2895854?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=thomy-delikatess-senf-mittelscharf-grillen-zum-wurzen-200ml-bei-5-abos-im-sparabo-prime-2895854"
+  },
+  "2895853": {
+   "id": "2895853",
+   "raw": "Touhou Spell Carnival – Standard Edition (PS5) Prime",
+   "title": "Touhou Spell Carnival",
+   "grad": 0,
+   "price": 13.24,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1797328160.0,
+   "quelle": "https://www.mydealz.de/deals/touhou-spell-carnival-standard-edition-ps5-prime-2895853?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=touhou-spell-carnival-standard-edition-ps5-prime-2895853"
+  },
+  "2895846": {
+   "id": "2895846",
+   "raw": "128° - [Amazon] WMF Lono Crêperie (1.600 W, Cromargan-Gehäuse, abnehmbare Platte Ø 33 cm, inkl. Teigverteiler & Crêpe-Wender)",
+   "title": "WMF Lono Crêperie",
+   "grad": 128,
+   "price": 55.99,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1797332853.0,
+   "quelle": "https://www.mydealz.de/deals/amazon-wmf-lono-creperie-1600-w-cromargan-gehause-abnehmbare-platte-o-33-cm-inkl-teigverteiler-crepe-wender-2895846?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=amazon-wmf-lono-creperie-1600-w-cromargan-gehause-abnehmbare-platte-o-33-cm-inkl-teigverteiler-crepe-wender-2895846"
+  },
+  "2841020": {
+   "id": "2841020",
+   "raw": "586° - Valor Mortis - Playstation 5 für 25,88€ (Amazon.fr)",
+   "title": "Valor Mortis Playstation 5",
+   "grad": 586,
+   "price": 25.88,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1797329498.0,
+   "quelle": "https://www.mydealz.de/deals/vorbestellung-valor-mortis-playstation-5-fur-3383eur-amazonfr-2841020?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=vorbestellung-valor-mortis-playstation-5-fur-3383eur-amazonfr-2841020"
+  },
+  "2887770": {
+   "id": "2887770",
+   "raw": "473° - Elden Ring Tarnished Edition - Nintendo Switch 2 (GKC) für 46,22€ (Amazon.es)",
+   "title": "Elden Ring Tarnished Edition",
+   "grad": 473,
+   "price": 46.22,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1797329277.0,
+   "quelle": "https://www.mydealz.de/deals/elden-ring-tarnished-edition-nintendo-switch-2-gkc-fur-4866eur-amazones-2887770?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=elden-ring-tarnished-edition-nintendo-switch-2-gkc-fur-4866eur-amazones-2887770"
+  },
+  "2895822": {
+   "id": "2895822",
+   "raw": "337° - Flipper Zero Multi-Tool",
+   "title": "Flipper Zero Multi-Tool",
+   "grad": 337,
+   "price": 152.15,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1797329020.0,
+   "quelle": "https://www.mydealz.de/deals/flippet-zero-multi-tool-2895822?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=flippet-zero-multi-tool-2895822"
+  },
+  "2895875": {
+   "id": "2895875",
+   "raw": "185° - STAR WARS Zero Company - Playstation 5 für 29,20€ (Amazon.es)",
+   "title": "STAR WARS Zero Company",
+   "grad": 185,
+   "price": 29.2,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1797334944.0,
+   "quelle": "https://www.mydealz.de/deals/star-wars-zero-company-playstation-5-fur-2920eur-amazonfr-2895875?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=star-wars-zero-company-playstation-5-fur-2920eur-amazonfr-2895875"
+  },
+  "2895872": {
+   "id": "2895872",
+   "raw": "139° - [Prime] Baseus Enerfill 100W + 240W Kabel Aktion USB-C Ladegerät Schnellladegerät Picogo 2M PD3.0 PPS QC4.0 Netzteil Charger",
+   "title": "Baseus Enerfill 100W + 240W Kabel Aktion USB-C Ladegerät",
+   "grad": 139,
+   "price": 28.99,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1797338800.0,
+   "quelle": "https://www.mydealz.de/deals/prime-baseus-enerfill-100w-240w-kabel-aktion-usb-c-ladegerat-schnellladegerat-picogo-2m-pd30-pps-qc40-netzteil-charger-2895872?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=prime-baseus-enerfill-100w-240w-kabel-aktion-usb-c-ladegerat-schnellladegerat-picogo-2m-pd30-pps-qc40-netzteil-charger-2895872"
+  },
+  "2895868": {
+   "id": "2895868",
+   "raw": "172° - Brennenstuhl Ecolor Steckdosenleiste 3-Fach mit Countdown Timer USB A und C, Mehrfachsteckdose, 2x schaltbar und 1x permanent (Prime)",
+   "title": "Brennenstuhl Ecolor Steckdosenleiste 3-Fach mit Countdown Timer USB A",
+   "grad": 172,
+   "price": 13.19,
+   "cat": "Garten & Baumarkt",
+   "hints": [],
+   "pub": 1797332898.0,
+   "quelle": "https://www.mydealz.de/deals/brennenstuhl-ecolor-steckdosenleiste-3-fach-mit-countdown-timer-usb-a-und-c-mehrfachsteckdose-2x-schaltbar-und-1x-permanent-prime-2895868?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=brennenstuhl-ecolor-steckdosenleiste-3-fach-mit-countdown-timer-usb-a-und-c-mehrfachsteckdose-2x-schaltbar-und-1x-permanent-prime-2895868"
+  },
+  "2895867": {
+   "id": "2895867",
+   "raw": "123° - Midea V5 Waschmaschine 10 kg – WiFi & Schnellwäsche (EEK A, 1400 U/min, Steam Wash, Woolmark, weiß) | Amazon Prime",
+   "title": "Midea V5 Waschmaschine 10 kg",
+   "grad": 123,
+   "price": 400.98,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1797332386.0,
+   "quelle": "https://www.mydealz.de/deals/midea-v5-waschmaschine-10-kg-wifi-schnellwasche-eek-a-1400-umin-steam-wash-woolmark-weiss-amazon-prime-2895867?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=midea-v5-waschmaschine-10-kg-wifi-schnellwasche-eek-a-1400-umin-steam-wash-woolmark-weiss-amazon-prime-2895867"
+  },
+  "2895864": {
+   "id": "2895864",
+   "raw": "131° - WORKPRO Japansäge 250 mm mit 0,6 mm SK5-Klinge, doppelseitiger Zahnung & Holzgriff – weitere Modelle reduziert [Prime]",
+   "title": "WORKPRO Japansäge 250 mm mit 0",
+   "grad": 131,
+   "price": 13.7,
+   "cat": "Garten & Baumarkt",
+   "hints": [],
+   "pub": 1797338516.0,
+   "quelle": "https://www.mydealz.de/deals/workpro-japansage-250-mm-mit-06-mm-sk5-klinge-doppelseitiger-zahnung-holzgriff-weitere-modelle-reduziert-prime-2895864?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=workpro-japansage-250-mm-mit-06-mm-sk5-klinge-doppelseitiger-zahnung-holzgriff-weitere-modelle-reduziert-prime-2895864"
+  },
+  "2895893": {
+   "id": "2895893",
+   "raw": "Paladone Fortnite RGB-Logo-Lampe mit Farbwechsel für 17,49€ (Amazon Prime)",
+   "title": "Paladone Fortnite RGB-Logo-Lampe mit Farbwechsel",
+   "grad": 0,
+   "price": 17.49,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1797331777.0,
+   "quelle": "https://www.mydealz.de/deals/paladone-fortnite-rgb-logo-lampe-mit-farbwechsel-fur-1749eur-amazon-prime-2895893?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=paladone-fortnite-rgb-logo-lampe-mit-farbwechsel-fur-1749eur-amazon-prime-2895893"
+  },
+  "2895890": {
+   "id": "2895890",
+   "raw": "128° - Beast of Reincarnation - Playstation 5 für 36,52€ (Amazon.es)",
+   "title": "Beast of Reincarnation",
+   "grad": 128,
+   "price": 36.52,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1797338826.0,
+   "quelle": "https://www.mydealz.de/deals/beast-of-reincarnation-playstation-5-fur-3652eur-amazones-2895890?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=beast-of-reincarnation-playstation-5-fur-3652eur-amazones-2895890"
+  },
+  "2895887": {
+   "id": "2895887",
+   "raw": "[Prime] Braun Elektrorasierer Scherkopf Series 5 54B",
+   "title": "Braun Elektrorasierer Scherkopf Series 5 54B",
+   "grad": 0,
+   "price": 17.59,
+   "cat": "Beauty & Pflege",
+   "hints": [],
+   "pub": 1797331019.0,
+   "quelle": "https://www.mydealz.de/deals/prime-braun-elektrorasierer-scherkopf-series-5-54b-2895887?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=prime-braun-elektrorasierer-scherkopf-series-5-54b-2895887"
+  },
+  "2895884": {
+   "id": "2895884",
+   "raw": "109° - The Rogue Prince of Persia Inmortal Edition - Nintendo Switch für 20,90€ (Amazon.fr)",
+   "title": "The Rogue Prince of Persia Inmortal Edition",
+   "grad": 109,
+   "price": 20.9,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1797344115.0,
+   "quelle": "https://www.mydealz.de/deals/the-rogue-prince-of-persia-inmortal-edition-nintendo-switch-fur-2090eur-amazonfr-2895884?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=the-rogue-prince-of-persia-inmortal-edition-nintendo-switch-fur-2090eur-amazonfr-2895884"
+  },
+  "2895883": {
+   "id": "2895883",
+   "raw": "ANOTHER HENDRICK’S – Premium‑Gin – mit Orangenblüte & Kakao- Gin‑Geschenk – 44% vol. – 70 cl. (21.01€ bei 5Abos im SparAbo & Prime)",
+   "title": "ANOTHER HENDRICK’S Premium‑Gin",
+   "grad": 0,
+   "price": 24.72,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1797330771.0,
+   "quelle": "https://www.mydealz.de/deals/another-hendricks-premiumgin-mit-orangenblute-kakao-gingeschenk-44-vol-70-cl-2101eur-bei-5abos-im-sparabo-prime-2895883?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=another-hendricks-premiumgin-mit-orangenblute-kakao-gingeschenk-44-vol-70-cl-2101eur-bei-5abos-im-sparabo-prime-2895883"
+  },
+  "2895880": {
+   "id": "2895880",
+   "raw": "Little Nightmares Enhanced - Complete Edition - Nintendo Switch 2 (GKC) für 18,58€ (Amazon.es)",
+   "title": "Little Nightmares Enhanced",
+   "grad": 0,
+   "price": 18.58,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1797330657.0,
+   "quelle": "https://www.mydealz.de/deals/little-nightmares-enhanced-complete-edition-nintendo-switch-2-gkc-fur-1858eur-amazones-2895880?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=little-nightmares-enhanced-complete-edition-nintendo-switch-2-gkc-fur-1858eur-amazones-2895880"
+  },
+  "2895879": {
+   "id": "2895879",
+   "raw": "Amazon Basics Ratschenschraubendreher-Bit-Set, 73-teilig, mit 3-fach-Ratschenfunktion & rutschfestem Griff [Prime]",
+   "title": "Basics Ratschenschraubendreher-Bit-Set",
+   "grad": 0,
+   "price": 11.19,
+   "cat": "Garten & Baumarkt",
+   "hints": [],
+   "pub": 1797330643.0,
+   "quelle": "https://www.mydealz.de/deals/amazon-basics-ratschenschraubendreher-bit-set-73-teilig-mit-3-fach-ratschenfunktion-rutschfestem-griff-prime-2895879?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=amazon-basics-ratschenschraubendreher-bit-set-73-teilig-mit-3-fach-ratschenfunktion-rutschfestem-griff-prime-2895879"
+  },
+  "2895742": {
+   "id": "2895742",
+   "raw": "109° - [Prime] JACK & JONES Male Chino Hose Relaxed Fit | 98% Baumwolle | fast alle Größen!! Jpstkane Barret Chinohose",
+   "title": "JACK & JONES Male Chino Hose Relaxed Fit",
+   "grad": 109,
+   "price": 23.99,
+   "cat": "Mode",
+   "hints": [],
+   "pub": 1797332372.0,
+   "quelle": "https://www.mydealz.de/deals/prime-jack-jones-male-chino-hose-relaxed-fit-98-baumwolle-fast-alle-grossen-jpstkane-barret-chinohose-2895742?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=prime-jack-jones-male-chino-hose-relaxed-fit-98-baumwolle-fast-alle-grossen-jpstkane-barret-chinohose-2895742"
+  },
+  "2895904": {
+   "id": "2895904",
+   "raw": "113° - Klarstein 2in1 Induktionskochfeld mit integriertem Dunstabzug (4 Kochzonen, 88x62cm, 6000W, ThermoBoost & Flexzone, EEK A, Touch-Steuerung)",
+   "title": "Klarstein 2in1 Induktionskochfeld mit integriertem Dunstabzug",
+   "grad": 113,
+   "price": 369.99,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1797338811.0,
+   "quelle": "https://www.mydealz.de/deals/klarstein-2in1-induktionskochfeld-mit-integriertem-dunstabzug-4-kochzonen-88x62cm-6000w-thermoboost-flexzone-eek-a-touch-steuerung-2895904?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=klarstein-2in1-induktionskochfeld-mit-integriertem-dunstabzug-4-kochzonen-88x62cm-6000w-thermoboost-flexzone-eek-a-touch-steuerung-2895904"
+  },
+  "2895902": {
+   "id": "2895902",
+   "raw": "VAUDE Bike Facemask Warm II – Winddichte Gesichtsmaske mit Fleece für Fahrrad & Motorrad - Größe L [Prime]",
+   "title": "VAUDE Bike Facemask Warm II",
+   "grad": 0,
+   "price": 20.93,
+   "cat": "Sport & Freizeit",
+   "hints": [],
+   "pub": 1797332862.0,
+   "quelle": "https://www.mydealz.de/deals/vaude-bike-facemask-warm-ii-winddichte-gesichtsmaske-mit-fleece-fur-fahrrad-motorrad-prime-2895902?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=vaude-bike-facemask-warm-ii-winddichte-gesichtsmaske-mit-fleece-fur-fahrrad-motorrad-prime-2895902"
+  },
+  "2895901": {
+   "id": "2895901",
+   "raw": "131° - [Sammeldeal] Blumfeldt Feuerschalen & Feuerkörbe im Angebot (Amazon) z.B. Blumfeldt Feuerschale 66 cm mit Grillrost",
+   "title": "Blumfeldt Feuerschalen & Feuerkörbe im z.B. Blumfeldt Feuerschale 66",
+   "grad": 131,
+   "price": 119.99,
+   "cat": "Garten & Baumarkt",
+   "hints": [],
+   "pub": 1797335915.0,
+   "quelle": "https://www.mydealz.de/deals/sammeldeal-blumfeldt-feuerschalen-feuerkorbe-im-angebot-amazon-zb-blumfeldt-feuerschale-66-cm-mit-grillrost-2895901?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=sammeldeal-blumfeldt-feuerschalen-feuerkorbe-im-angebot-amazon-zb-blumfeldt-feuerschale-66-cm-mit-grillrost-2895901"
+  },
+  "2895900": {
+   "id": "2895900",
+   "raw": "No Sleep For Kaname Date - From AI The Somnium Files Aiba Edition - Nintend Switch 2 (GKC) für 19,47€ (Amazon Prime)",
+   "title": "No Sleep For Kaname Date",
+   "grad": 0,
+   "price": 19.47,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1797332582.0,
+   "quelle": "https://www.mydealz.de/deals/no-sleep-for-kaname-date-from-ai-the-somnium-files-aiba-edition-nintend-switch-2-gkc-fur-1947eur-amazon-prime-2895900?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=no-sleep-for-kaname-date-from-ai-the-somnium-files-aiba-edition-nintend-switch-2-gkc-fur-1947eur-amazon-prime-2895900"
+  },
+  "2877938": {
+   "id": "2877938",
+   "raw": "208° - Home Pilot RolloTron Classic Minigurt: Elektrischer Gurtwickler für Rollläden bis 5 m² – Nachrüstung mit Zeitschaltuhr | Made in Germany",
+   "title": "Home Pilot RolloTron Classic Minigurt: Elektrischer Gurtwickler für",
+   "grad": 208,
+   "price": 58.51,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1797335351.0,
+   "quelle": "https://www.mydealz.de/deals/home-pilot-rollotron-classic-minigurt-elektrischer-gurtwickler-fur-rollladen-bis-5-m2-nachrustung-mit-zeitschaltuhr-made-in-germany-2877938?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=home-pilot-rollotron-classic-minigurt-elektrischer-gurtwickler-fur-rollladen-bis-5-m2-nachrustung-mit-zeitschaltuhr-made-in-germany-2877938"
+  },
+  "2856552": {
+   "id": "2856552",
+   "raw": "313° - Star Wars: Outlaws Gold Edition - Nintendo Switch 2 für 25,90€ (Amazon.es)",
+   "title": "Star Wars: Outlaws Gold Edition",
+   "grad": 313,
+   "price": 25.9,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1797334052.0,
+   "quelle": "https://www.mydealz.de/deals/star-wars-outlaws-gold-edition-nintendo-switch-fur-3550eur-amazones-2856552?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=star-wars-outlaws-gold-edition-nintendo-switch-fur-3550eur-amazones-2856552"
+  },
+  "2895923": {
+   "id": "2895923",
+   "raw": "JOMA Record II Kurzarm-T-Shirt Fluorid Türkis, 102223.013.M (Amazon Prime)",
+   "title": "JOMA Record II Kurzarm-T-Shirt Fluorid Türkis",
+   "grad": 0,
+   "price": 7.49,
+   "cat": "Mode",
+   "hints": [],
+   "pub": 1797335425.0,
+   "quelle": "https://www.mydealz.de/deals/record-ii-kurzarm-t-shirt-fluorid-turkis-102223013m-amazon-prime-2895923?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=record-ii-kurzarm-t-shirt-fluorid-turkis-102223013m-amazon-prime-2895923"
+  },
+  "2895911": {
+   "id": "2895911",
+   "raw": "123° - Let’s School – PlayStation 5 Schul-Simulation Prime",
+   "title": "Let’s School PlayStation 5 Schul-Simulation",
+   "grad": 123,
+   "price": 6.97,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1797339053.0,
+   "quelle": "https://www.mydealz.de/deals/lets-school-playstation-5-schul-simulation-2895911?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lets-school-playstation-5-schul-simulation-2895911"
+  },
+  "2895936": {
+   "id": "2895936",
+   "raw": "Braun Multigroom All-in-One Series 7, 12-in-1 Trimmer, AIO7545, Grau, Rasierer (Prime)",
+   "title": "Braun Multigroom All-in-One Series 7",
+   "grad": 0,
+   "price": 59.99,
+   "cat": "Beauty & Pflege",
+   "hints": [],
+   "pub": 1797337534.0,
+   "quelle": "https://www.mydealz.de/deals/braun-multigroom-all-in-one-series-7-12-in-1-trimmer-aio7545-grau-rasierer-prime-2895936?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=braun-multigroom-all-in-one-series-7-12-in-1-trimmer-aio7545-grau-rasierer-prime-2895936"
+  },
+  "2895933": {
+   "id": "2895933",
+   "raw": "SONGMICS Laptop Rucksack, schulrucksack, 15,6 Zoll, 30 L, mit USB-Anschluss",
+   "title": "SONGMICS Laptop Rucksack",
+   "grad": 0,
+   "price": 18.99,
+   "cat": "Mode",
+   "hints": [],
+   "pub": 1797337430.0,
+   "quelle": "https://www.mydealz.de/deals/songmics-laptop-rucksack-schulrucksack-156-zoll-30-l-mit-usb-anschluss-2895933?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=songmics-laptop-rucksack-schulrucksack-156-zoll-30-l-mit-usb-anschluss-2895933"
+  },
+  "2895932": {
+   "id": "2895932",
+   "raw": "Amazfit Active 3 Premium (Atlas Blau)",
+   "title": "Amazfit Active 3 Premium",
+   "grad": 0,
+   "price": 129.99,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1797337267.0,
+   "quelle": "https://www.mydealz.de/deals/amazfit-active-3-premium-atlas-blau-2895932?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=amazfit-active-3-premium-atlas-blau-2895932"
+  },
+  "2895929": {
+   "id": "2895929",
+   "raw": "131° - Alexa-Sprachfernbedienung für Fire TV für 14,99€ / Neue Generation für 15,99€ (Amazon Prime)",
+   "title": "Alexa-Sprachfernbedienung für Fire TV / Neue Generation",
+   "grad": 131,
+   "price": 14.99,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1797340107.0,
+   "quelle": "https://www.mydealz.de/deals/alexa-sprachfernbedienung-von-amazon-fur-fire-tv-fur-1499eur-amazon-prime-2895929?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=alexa-sprachfernbedienung-von-amazon-fur-fire-tv-fur-1499eur-amazon-prime-2895929"
+  },
+  "2895928": {
+   "id": "2895928",
+   "raw": "Philips Senseo Maestro CSA260/10 • Kaffeepadmaschine • Weiß • 1,2 L Wassertank • Coffee Boost & Intense Plus • Prime",
+   "title": "Philips Senseo Maestro CSA260/10 • Kaffeepadmaschine • Weiß • 1",
+   "grad": 0,
+   "price": 67.0,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1797336081.0,
+   "quelle": "https://www.mydealz.de/deals/philips-senseo-maestro-csa26010-kaffeepadmaschine-weiss-12-l-wassertank-coffee-boost-intense-plus-prime-2895928?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=philips-senseo-maestro-csa26010-kaffeepadmaschine-weiss-12-l-wassertank-coffee-boost-intense-plus-prime-2895928"
+  },
+  "2895927": {
+   "id": "2895927",
+   "raw": "116° - Wiltec Schmutzwasserpumpe – 7.000 l/h, 400 W, 7,5 m Förderhöhe (mit Schwimmerschalter, für Fremdkörper bis Ø 5 mm, IPX8, 10 m Kabel)",
+   "title": "Wiltec Schmutzwasserpumpe 7.000 l/h",
+   "grad": 116,
+   "price": 23.92,
+   "cat": "Garten & Baumarkt",
+   "hints": [],
+   "pub": 1797339235.0,
+   "quelle": "https://www.mydealz.de/deals/wiltec-schmutzwasserpumpe-7000-lh-400-w-75-m-forderhohe-mit-schwimmerschalter-fur-fremdkorper-bis-o-5-mm-ipx8-10-m-kabel-2895927?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=wiltec-schmutzwasserpumpe-7000-lh-400-w-75-m-forderhohe-mit-schwimmerschalter-fur-fremdkorper-bis-o-5-mm-ipx8-10-m-kabel-2895927"
+  },
+  "2895958": {
+   "id": "2895958",
+   "raw": "Trigema Sweatshirt in Waffeloptik (Rundhalsausschnitt, schwarz, 100 % Baumwolle)",
+   "title": "Trigema Sweatshirt in Waffeloptik",
+   "grad": 0,
+   "price": 43.65,
+   "cat": "Mode",
+   "hints": [],
+   "pub": 1797339304.0,
+   "quelle": "https://www.mydealz.de/deals/trigema-sweatshirt-in-waffeloptik-rundhalsausschnitt-schwarz-100-baumwolle-2895958?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=trigema-sweatshirt-in-waffeloptik-rundhalsausschnitt-schwarz-100-baumwolle-2895958"
+  },
+  "2895951": {
+   "id": "2895951",
+   "raw": "Klarstein DryFy Grand Smart 70L Luftentfeuchter (70 L/Tag, 8-Liter-Tank, WLAN-App, 24h-Timer, bis 90 m²)",
+   "title": "Klarstein DryFy Grand Smart 70L Luftentfeuchter",
+   "grad": 0,
+   "price": 259.99,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1797338790.0,
+   "quelle": "https://www.mydealz.de/deals/klarstein-dryfy-grand-smart-70l-luftentfeuchter-70-ltag-8-liter-tank-wlan-app-24h-timer-bis-90-m2-2895951?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=klarstein-dryfy-grand-smart-70l-luftentfeuchter-70-ltag-8-liter-tank-wlan-app-24h-timer-bis-90-m2-2895951"
+  },
+  "2895949": {
+   "id": "2895949",
+   "raw": "Rambo - First Blood 4K Blu-ray für 15,45€ (Amazon.fr)",
+   "title": "Rambo First Blood 4K Blu-ray",
+   "grad": 0,
+   "price": 15.45,
+   "cat": "Sport & Freizeit",
+   "hints": [],
+   "pub": 1797338550.0,
+   "quelle": "https://www.mydealz.de/deals/rambo-first-blood-4k-blu-ray-fur-1545eur-amazonfr-2895949?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=rambo-first-blood-4k-blu-ray-fur-1545eur-amazonfr-2895949"
+  },
+  "2895946": {
+   "id": "2895946",
+   "raw": "Need for Speed Unbound PS5 @Amazon Prime",
+   "title": "Need for Speed Unbound PS5 @",
+   "grad": 0,
+   "price": 18.02,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1797338351.0,
+   "quelle": "https://www.mydealz.de/deals/need-for-speed-unbound-ps5-at-amazon-prime-2895946?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=need-for-speed-unbound-ps5-at-amazon-prime-2895946"
+  },
+  "2895939": {
+   "id": "2895939",
+   "raw": "[Prime] LISEN 12V USB Adapter / Zigarettenanzünder-Schnellladegerät | USB-C- & -A-Anschluss | PD 3.0 (36W) & QC 3.0 (18W), Aluminium-Gehäuse",
+   "title": "LISEN 12V USB Adapter / Zigarettenanzünder-Schnellladegerät",
+   "grad": 0,
+   "price": 4.99,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1797337759.0,
+   "quelle": "https://www.mydealz.de/deals/prime-lisen-12v-usb-adapter-zigarettenanzunder-schnellladegerat-usb-c-a-anschluss-pd-30-36w-qc-30-18w-aluminium-gehause-2895939?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=prime-lisen-12v-usb-adapter-zigarettenanzunder-schnellladegerat-usb-c-a-anschluss-pd-30-36w-qc-30-18w-aluminium-gehause-2895939"
+  },
+  "2895968": {
+   "id": "2895968",
+   "raw": "129° - Everlast 1910 Classic Boxhandschuhe – Leder-Trainingshandschuhe für Sandsack & Pratzen (14 oz, Klettverschluss, dreifache Schaumpolsterung)",
+   "title": "Everlast 1910 Classic Boxhandschuhe",
+   "grad": 129,
+   "price": 63.89,
+   "cat": "Sport & Freizeit",
+   "hints": [],
+   "pub": 1797343165.0,
+   "quelle": "https://www.mydealz.de/deals/everlast-1910-classic-boxhandschuhe-leder-trainingshandschuhe-fur-sandsack-pratzen-14-oz-klettverschluss-dreifache-schaumpolsterung-2895968?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=everlast-1910-classic-boxhandschuhe-leder-trainingshandschuhe-fur-sandsack-pratzen-14-oz-klettverschluss-dreifache-schaumpolsterung-2895968"
+  },
+  "2895963": {
+   "id": "2895963",
+   "raw": "215° - Google Pixel 11 Pro XL | 256GB | Grün | Prime Student | Versand Spanien [Amazon.es]",
+   "title": "Google Pixel 11 Pro XL",
+   "grad": 215,
+   "price": 778.91,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1797342165.0,
+   "quelle": "https://www.mydealz.de/deals/google-pixel-11-pro-xl-256gb-grun-prime-student-versand-spanien-amazones-2895963?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=google-pixel-11-pro-xl-256gb-grun-prime-student-versand-spanien-amazones-2895963"
+  },
+  "2893282": {
+   "id": "2893282",
+   "raw": "112° - Indiana Jones - 4-Movie Collection - 4 Filme als Set - 4K Blu-ray + Blu @ Amazon | Starship Troopers - Blu ~8,07€ @ Prime",
+   "title": "Indiana Jones 4-Movie Collection",
+   "grad": 112,
+   "price": 60.07,
+   "cat": "Sport & Freizeit",
+   "hints": [],
+   "pub": 1797342661.0,
+   "quelle": "https://www.mydealz.de/deals/indiana-jones-4-movie-collection-4-filme-als-set-4k-blu-ray-blu-at-amazon-2893282?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=indiana-jones-4-movie-collection-4-filme-als-set-4k-blu-ray-blu-at-amazon-2893282"
+  },
+  "2891956": {
+   "id": "2891956",
+   "raw": "104° - Worx Vision Cloud WR305E, 2WD Mähroboter ohne Begrenzungskabel, 500 m² | Prime",
+   "title": "Worx Vision Cloud WR305E",
+   "grad": 104,
+   "price": 588.99,
+   "cat": "Garten & Baumarkt",
+   "hints": [],
+   "pub": 1797342526.0,
+   "quelle": "https://www.mydealz.de/deals/worx-vision-cloud-wr305e-2wd-mahroboter-ohne-begrenzungskabel-500-m2-prime-2891956?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=worx-vision-cloud-wr305e-2wd-mahroboter-ohne-begrenzungskabel-500-m2-prime-2891956"
+  },
+  "2875076": {
+   "id": "2875076",
+   "raw": "108° - HUDORA Vario Turnreck - 7-fach höhenverstellbar",
+   "title": "HUDORA Vario Turnreck",
+   "grad": 108,
+   "price": 84.3,
+   "cat": "Sport & Freizeit",
+   "hints": [],
+   "pub": 1797342507.0,
+   "quelle": "https://www.mydealz.de/deals/hudora-vario-turnreck-7-fach-hohenverstellbar-2875076?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=hudora-vario-turnreck-7-fach-hohenverstellbar-2875076"
+  },
+  "2889714": {
+   "id": "2889714",
+   "raw": "104° - Bosch PRO Akku-Winkelschleifer GWS 18V-8",
+   "title": "Bosch PRO Akku-Winkelschleifer GWS 18V-8",
+   "grad": 104,
+   "price": 91.65,
+   "cat": "Garten & Baumarkt",
+   "hints": [],
+   "pub": 1797342416.0,
+   "quelle": "https://www.mydealz.de/deals/bosch-pro-akku-winkelschleifer-gws-18v-8-2889714?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=bosch-pro-akku-winkelschleifer-gws-18v-8-2889714"
+  },
+  "2892052": {
+   "id": "2892052",
+   "raw": "126° - Prime: KS Tools Mobile Werkstatt-Handlampe, knickbar, 550 Lumen, Powerbank-Funktion",
+   "title": "KS Tools Mobile Werkstatt-Handlampe",
+   "grad": 126,
+   "price": 23.64,
+   "cat": "Garten & Baumarkt",
+   "hints": [],
+   "pub": 1797342407.0,
+   "quelle": "https://www.mydealz.de/deals/prime-ks-tools-mobile-werkstatt-handlampe-knickbar-550-lumen-2892052?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=prime-ks-tools-mobile-werkstatt-handlampe-knickbar-550-lumen-2892052"
+  },
+  "2893357": {
+   "id": "2893357",
+   "raw": "109° - Schiesser Herren 5 PACK Boxershorts Baumwolle Multipack - 95/5",
+   "title": "Schiesser Herren 5 PACK Boxershorts Baumwolle Multipack",
+   "grad": 109,
+   "price": 33.42,
+   "cat": "Mode",
+   "hints": [],
+   "pub": 1797342033.0,
+   "quelle": "https://www.mydealz.de/deals/schiesser-herren-5-pack-boxershorts-baumwolle-multipack-955-2893357?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=schiesser-herren-5-pack-boxershorts-baumwolle-multipack-955-2893357"
+  },
+  "2895984": {
+   "id": "2895984",
+   "raw": "NORTIV 8 Herren Lederstiefel | taktische Stiefel, Militärstil, wasserdichte Membran, Gummispitze, Arch Support, 4 Farben, Gr. 39–48 (Prime)",
+   "title": "NORTIV 8 Herren Lederstiefel",
+   "grad": 0,
+   "price": 37.79,
+   "cat": "Mode",
+   "hints": [],
+   "pub": 1797342435.0,
+   "quelle": "https://www.mydealz.de/deals/nortiv-8-herren-lederstiefel-taktische-stiefel-militarstil-wasserdichte-membran-gummispitze-arch-support-4-farben-gr-39-48-prime-2895984?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=nortiv-8-herren-lederstiefel-taktische-stiefel-militarstil-wasserdichte-membran-gummispitze-arch-support-4-farben-gr-39-48-prime-2895984"
+  },
+  "2895983": {
+   "id": "2895983",
+   "raw": "Trigema Troyer Waffeloptik Saphir",
+   "title": "Trigema Troyer Waffeloptik Saphir",
+   "grad": 0,
+   "price": 55.38,
+   "cat": "Mode",
+   "hints": [],
+   "pub": 1797342408.0,
+   "quelle": "https://www.mydealz.de/deals/trigema-troyer-waffeloptik-saphir-2895983?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=trigema-troyer-waffeloptik-saphir-2895983"
+  },
+  "2895980": {
+   "id": "2895980",
+   "raw": "109° - Metroid Prime 4: Beyond - Nintendo Switch 2 Edition ►34,35€ | Physisch | (Mit Nintendo Switch 1 spielbar) Amazon Prime",
+   "title": "Metroid 4: Beyond",
+   "grad": 109,
+   "price": 34.35,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1797344397.0,
+   "quelle": "https://www.mydealz.de/deals/metroid-prime-4-beyond-nintendo-switch-2-edition-physisch-amazon-prime-2895980?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=metroid-prime-4-beyond-nintendo-switch-2-edition-physisch-amazon-prime-2895980"
+  },
+  "2896001": {
+   "id": "2896001",
+   "raw": "[Prime /Sparabo ] NESCAFÉ Grande Filterkaffee 500 g",
+   "title": "NESCAFÉ Grande Filterkaffee 500 g",
+   "grad": 0,
+   "price": 4.29,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1797343993.0,
+   "quelle": "https://www.mydealz.de/deals/prime-sparabo-nescafe-grande-filterkaffee-500-g-2896001?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=prime-sparabo-nescafe-grande-filterkaffee-500-g-2896001"
+  },
+  "2896000": {
+   "id": "2896000",
+   "raw": "EasySMX S10C Switch 2 Controller Pro mit Wake-up, Hall-Joysticks, mechanischen Tasten, 9-Achsen-Gyroskop & 1000-mAh-Akku [Prime]",
+   "title": "EasySMX S10C Switch 2 Controller Pro mit Wake-up",
+   "grad": 0,
+   "price": 29.99,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1797343645.0,
+   "quelle": "https://www.mydealz.de/deals/easysmx-s10c-switch-2-controller-pro-mit-wake-up-hall-joysticks-mechanischen-tasten-9-achsen-gyroskop-1000-mah-akku-prime-2896000?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=easysmx-s10c-switch-2-controller-pro-mit-wake-up-hall-joysticks-mechanischen-tasten-9-achsen-gyroskop-1000-mah-akku-prime-2896000"
   }
  }
 }
