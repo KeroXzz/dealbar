@@ -1216,7 +1216,7 @@
   "2904585"
  ],
  "vs_slot": "2027-01-01 08:00",
- "vs_poll": 1798795533.5446086,
+ "vs_poll": 1798815524.5407002,
  "vs_pool": {
   "2903776": {
    "id": "2903776",
@@ -1273,17 +1273,6 @@
    "pub": 1798704709.0,
    "quelle": "https://www.mydealz.de/deals/meross-ir-lesekopf-stromzahler-auslesen-wlan-mit-home-assistant-app-2904026?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=meross-ir-lesekopf-stromzahler-auslesen-wlan-mit-home-assistant-app-2904026"
   },
-  "2904121": {
-   "id": "2904121",
-   "raw": "136° - LEGO Speed Champions 77256 Delorean Zeitmaschine aus Zurück in die Zukunft @ Prime / 19,49€ @ Alternate",
-   "title": "LEGO Speed Champions 77256 Delorean Zeitmaschine aus Zurück in die",
-   "grad": 136,
-   "price": 18.99,
-   "cat": null,
-   "hints": [],
-   "pub": 1798667305.0,
-   "quelle": "https://www.mydealz.de/deals/lego-speed-champions-77256-delorean-zeitmaschine-aus-zuruck-in-die-zukunft-at-prime-1949eur-at-alternate-2904121?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lego-speed-champions-77256-delorean-zeitmaschine-aus-zuruck-in-die-zukunft-at-prime-1949eur-at-alternate-2904121"
-  },
   "2904120": {
    "id": "2904120",
    "raw": "108° - Big Potato Lass Dich Nicht Erwischen – Partyspiel mit geheimen Missionen (2–10 Spieler, ab 10 Jahren, ca. 30 Min., 186 Missionen) Prime",
@@ -1295,83 +1284,6 @@
    "pub": 1798701833.0,
    "quelle": "https://www.mydealz.de/deals/big-potato-lass-dich-nicht-erwischen-partyspiel-mit-geheimen-missionen-2-10-spieler-ab-10-jahren-ca-30-min-186-missionen-prime-2904120?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=big-potato-lass-dich-nicht-erwischen-partyspiel-mit-geheimen-missionen-2-10-spieler-ab-10-jahren-ca-30-min-186-missionen-prime-2904120"
   },
-  "2904311": {
-   "id": "2904311",
-   "raw": "142° - Prime/Mediamarkt: Joy Division - Closer Vinyl LP",
-   "title": "Mediamarkt: Joy Division",
-   "grad": 142,
-   "price": 18.99,
-   "cat": "Sport & Freizeit",
-   "hints": [],
-   "pub": 1798673478.0,
-   "quelle": "https://www.mydealz.de/deals/primemediamarkt-joy-division-closer-vinyl-lp-2904311?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=primemediamarkt-joy-division-closer-vinyl-lp-2904311"
-  },
-  "2904302": {
-   "id": "2904302",
-   "raw": "410° - Tommy Hilfiger Herren T-Shirt Kurzarm Core Stretch Slim Fit Größe M; Größe XXL - 16,80€ (prime)",
-   "title": "Tommy Hilfiger Herren T-Shirt Kurzarm Core Stretch Slim Fit Größe M;",
-   "grad": 410,
-   "price": 15.8,
-   "cat": "Mode",
-   "hints": [],
-   "pub": 1798670035.0,
-   "quelle": "https://www.mydealz.de/deals/tommy-hilfiger-herren-t-shirt-kurzarm-core-stretch-slim-fit-grosse-m-grosse-xxl-1680eur-prime-2904302?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=tommy-hilfiger-herren-t-shirt-kurzarm-core-stretch-slim-fit-grosse-m-grosse-xxl-1680eur-prime-2904302"
-  },
-  "2904242": {
-   "id": "2904242",
-   "raw": "142° - KESPER Schneidebrett aus FSC-Bambus mit Saftrille & farbigem Rand (40 x 30 x 1,6 cm) [Prime]",
-   "title": "KESPER Schneidebrett aus FSC-Bambus mit Saftrille & farbigem Rand",
-   "grad": 142,
-   "price": 8.0,
-   "cat": "Haushalt",
-   "hints": [],
-   "pub": 1798669761.0,
-   "quelle": "https://www.mydealz.de/deals/kesper-schneidebrett-aus-fsc-bambus-mit-saftrille-farbigem-rand-40-x-30-x-16-cm-prime-2904242?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=kesper-schneidebrett-aus-fsc-bambus-mit-saftrille-farbigem-rand-40-x-30-x-16-cm-prime-2904242"
-  },
-  "2904301": {
-   "id": "2904301",
-   "raw": "162° - 18 Paar Spontex Feeling Haushaltshandschuhe, Größe S (6-6-1/2) für alle feinfühligen Putz- und Pflegearbeiten im Haushalt (Prime)",
-   "title": "18 Paar Spontex Feeling Haushaltshandschuhe",
-   "grad": 162,
-   "price": 11.0,
-   "cat": "Haushalt",
-   "hints": [],
-   "pub": 1798667911.0,
-   "quelle": "https://www.mydealz.de/deals/18-paar-spontex-feeling-haushaltshandschuhe-grosse-s-6-6-12-fur-alle-feinfuhligen-putz-und-pflegearbeiten-im-haushalt-prime-2904301?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=18-paar-spontex-feeling-haushaltshandschuhe-grosse-s-6-6-12-fur-alle-feinfuhligen-putz-und-pflegearbeiten-im-haushalt-prime-2904301"
-  },
-  "2904277": {
-   "id": "2904277",
-   "raw": "149° - [Amazon] Le Creuset 3-ply Edelstahl-Kochgeschirrset 4-teilig (96209100001000) für 305,87€ inkl. Versand (sonst ab 479,00€)",
-   "title": "Le Creuset 3-ply Edelstahl-Kochgeschirrset 4-teilig",
-   "grad": 149,
-   "price": 305.87,
-   "cat": "Haushalt",
-   "hints": [],
-   "pub": 1798667462.0,
-   "quelle": "https://www.mydealz.de/deals/amazon-le-creuset-3-ply-edelstahl-kochgeschirrset-4-teilig-96209100001000-fur-30587eur-inkl-versand-sonst-ab-47900eur-2904277?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=amazon-le-creuset-3-ply-edelstahl-kochgeschirrset-4-teilig-96209100001000-fur-30587eur-inkl-versand-sonst-ab-47900eur-2904277"
-  },
-  "2904290": {
-   "id": "2904290",
-   "raw": "151° - Predator 5-Movie Collection (5x 4K Ultra-HD + 5x Blu-ray)",
-   "title": "Predator 5-Movie Collection",
-   "grad": 151,
-   "price": 53.1,
-   "cat": "Sport & Freizeit",
-   "hints": [],
-   "pub": 1798667343.0,
-   "quelle": "https://www.mydealz.de/deals/predator-5-movie-collection-5x-4k-ultra-hd-5x-blu-ray-2904290?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=predator-5-movie-collection-5x-4k-ultra-hd-5x-blu-ray-2904290"
-  },
-  "2904298": {
-   "id": "2904298",
-   "raw": "228° - Geox Schuhe Mädchen (Prime)",
-   "title": "Geox Schuhe Mädchen",
-   "grad": 228,
-   "price": 22.73,
-   "cat": "Mode",
-   "hints": [],
-   "pub": 1798667166.0,
-   "quelle": "https://www.mydealz.de/deals/geox-schuhe-madchen-prime-2904298?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=geox-schuhe-madchen-prime-2904298"
-  },
   "2904352": {
    "id": "2904352",
    "raw": "170° - Adidas Herren Terrex Multi Climacool Half Zip Long Sleeve in 5 Farben Gr XS bis XXL (Prime/trekkinn)",
@@ -1382,17 +1294,6 @@
    "hints": [],
    "pub": 1798711433.0,
    "quelle": "https://www.mydealz.de/deals/adidas-herren-terrex-multi-climacool-half-zip-long-sleeve-in-5-farben-gr-xs-bis-xxl-primetrekkinn-2904352?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=adidas-herren-terrex-multi-climacool-half-zip-long-sleeve-in-5-farben-gr-xs-bis-xxl-primetrekkinn-2904352"
-  },
-  "2904351": {
-   "id": "2904351",
-   "raw": "[Prime] Tommy Hilfiger Herren Ledergürtel New Denton 3.5 (Braun / Dark Tan) für 22€",
-   "title": "Tommy Hilfiger Herren Ledergürtel New Denton 3.5",
-   "grad": 0,
-   "price": 22.0,
-   "cat": "Mode",
-   "hints": [],
-   "pub": 1798673450.0,
-   "quelle": "https://www.mydealz.de/deals/prime-tommy-hilfiger-herren-ledergurtel-new-denton-35-braun-dark-tan-fur-22eur-2904351?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=prime-tommy-hilfiger-herren-ledergurtel-new-denton-35-braun-dark-tan-fur-22eur-2904351"
   },
   "2904345": {
    "id": "2904345",
@@ -1437,19 +1338,6 @@
    "hints": [],
    "pub": 1798695947.0,
    "quelle": "https://www.mydealz.de/deals/robin-hood-directors-cut-kinofassung-blu-ray-fur-6eur-amazon-prime-2904357?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=robin-hood-directors-cut-kinofassung-blu-ray-fur-6eur-amazon-prime-2904357"
-  },
-  "2904362": {
-   "id": "2904362",
-   "raw": "500 g Creatin Monohydrat Pulver für 5,56 € im Spar-Abo (Amazon)",
-   "title": "500 g Creatin Monohydrat Pulver im",
-   "grad": 0,
-   "price": 5.56,
-   "cat": "Sport & Freizeit",
-   "hints": [
-    "nur im Spar-Abo"
-   ],
-   "pub": 1798676056.0,
-   "quelle": "https://www.mydealz.de/deals/500-g-creatin-monohydrat-pulver-fur-556-eur-im-spar-abo-amazon-2904362?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=500-g-creatin-monohydrat-pulver-fur-556-eur-im-spar-abo-amazon-2904362"
   },
   "2904376": {
    "id": "2904376",
@@ -2091,14 +1979,14 @@
   },
   "2904634": {
    "id": "2904634",
-   "raw": "LEGO Technic Koenigsegg Sadairs Spear 42232",
+   "raw": "106° - LEGO Technic Koenigsegg Sadairs Spear 42232",
    "title": "LEGO Technic Koenigsegg Sadairs Spear 42232",
-   "grad": 0,
+   "grad": 106,
    "price": 319.99,
    "cat": null,
    "hints": [],
-   "pub": 1798727447.0,
-   "quelle": "https://www.mydealz.de/deals/lego-technic-koenigsegg-sadairs-spear-42232-2904634?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lego-technic-koenigsegg-sadairs-spear-42232-2904634"
+   "pub": 1798812934.0,
+   "quelle": "https://www.mydealz.de/deals/lego-technic-koenigsegg-sadairs-spear-42232-2904634?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lego-technic-koenigsegg-sadairs-spear-42232-2904634"
   },
   "2904631": {
    "id": "2904631",
@@ -2135,16 +2023,16 @@
   },
   "2904649": {
    "id": "2904649",
-   "raw": "ESN Omega 3 - 300 Stk (Sparabo) Tiefpreis! - prime (Personalisiert)",
+   "raw": "123° - ESN Omega 3 - 300 Stk (Sparabo) Tiefpreis! - prime (Personalisiert)",
    "title": "ESN Omega 3",
-   "grad": 0,
+   "grad": 123,
    "price": 30.41,
    "cat": "Haushalt",
    "hints": [
     "personalisierter Preis"
    ],
-   "pub": 1798729284.0,
-   "quelle": "https://www.mydealz.de/deals/esn-omega-3-300-stk-sparabo-evtl-personalisiert-2904649?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=esn-omega-3-300-stk-sparabo-evtl-personalisiert-2904649"
+   "pub": 1798798222.0,
+   "quelle": "https://www.mydealz.de/deals/esn-omega-3-300-stk-sparabo-evtl-personalisiert-2904649?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=esn-omega-3-300-stk-sparabo-evtl-personalisiert-2904649"
   },
   "2904645": {
    "id": "2904645",
@@ -2291,14 +2179,14 @@
   },
   "2904697": {
    "id": "2904697",
-   "raw": "Connex PKW Rettungsmesser (COXB897951) – Klappmesser mit Gurtschneider & Glasbrecher [Prime]",
+   "raw": "144° - Connex PKW Rettungsmesser (COXB897951) – Klappmesser mit Gurtschneider & Glasbrecher [Prime]",
    "title": "Connex PKW Rettungsmesser",
-   "grad": 0,
+   "grad": 144,
    "price": 8.37,
    "cat": "Haushalt",
    "hints": [],
-   "pub": 1798738642.0,
-   "quelle": "https://www.mydealz.de/deals/connex-pkw-rettungsmesser-coxb897951-klappmesser-mit-gurtschneider-glasbrecher-prime-2904697?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=connex-pkw-rettungsmesser-coxb897951-klappmesser-mit-gurtschneider-glasbrecher-prime-2904697"
+   "pub": 1798798080.0,
+   "quelle": "https://www.mydealz.de/deals/connex-pkw-rettungsmesser-coxb897951-klappmesser-mit-gurtschneider-glasbrecher-prime-2904697?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=connex-pkw-rettungsmesser-coxb897951-klappmesser-mit-gurtschneider-glasbrecher-prime-2904697"
   },
   "2904696": {
    "id": "2904696",
@@ -2368,14 +2256,14 @@
   },
   "2904709": {
    "id": "2904709",
-   "raw": "Fuchs Professional - Wacholderbeeren ganz 500 g im großen Beutel / 730 ml FLYING GOOSE Sriracha Spicy Mayoo Sauce, extra scharfe Mayonnaise",
+   "raw": "102° - Fuchs Professional - Wacholderbeeren ganz 500 g im großen Beutel / 730 ml FLYING GOOSE Sriracha Spicy Mayoo Sauce, extra scharfe Mayonnaise",
    "title": "Fuchs Professional Wacholderbeeren ganz 500 g im großen Beutel / 730",
-   "grad": 0,
+   "grad": 102,
    "price": 9.97,
    "cat": "Haushalt",
    "hints": [],
-   "pub": 1798741805.0,
-   "quelle": "https://www.mydealz.de/deals/fuchs-professional-wacholderbeeren-ganz-500-g-im-grossen-beutel-730-ml-flying-goose-sriracha-spicy-mayoo-sauce-extra-scharfe-mayonnaise-2904709?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=fuchs-professional-wacholderbeeren-ganz-500-g-im-grossen-beutel-730-ml-flying-goose-sriracha-spicy-mayoo-sauce-extra-scharfe-mayonnaise-2904709"
+   "pub": 1798815022.0,
+   "quelle": "https://www.mydealz.de/deals/fuchs-professional-wacholderbeeren-ganz-500-g-im-grossen-beutel-730-ml-flying-goose-sriracha-spicy-mayoo-sauce-extra-scharfe-mayonnaise-2904709?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=fuchs-professional-wacholderbeeren-ganz-500-g-im-grossen-beutel-730-ml-flying-goose-sriracha-spicy-mayoo-sauce-extra-scharfe-mayonnaise-2904709"
   },
   "2904707": {
    "id": "2904707",
@@ -2500,9 +2388,9 @@
   },
   "2904746": {
    "id": "2904746",
-   "raw": "118° - Happy New Year - Abba [Vinyl] (Prime)",
+   "raw": "123° - Happy New Year - Abba [Vinyl] (Prime)",
    "title": "Happy New Year",
-   "grad": 118,
+   "grad": 123,
    "price": 15.99,
    "cat": "Sport & Freizeit",
    "hints": [],
@@ -2511,14 +2399,14 @@
   },
   "2904763": {
    "id": "2904763",
-   "raw": "[prime] JOREST 152 in 1 Feinmechaniker Schraubendreher Set, Weihnachtsgeschenke für Männer, Mini Werkzeug mit Torx Triwing Bits, Reparatur",
+   "raw": "108° - [prime] JOREST 152 in 1 Feinmechaniker Schraubendreher Set, Weihnachtsgeschenke für Männer, Mini Werkzeug mit Torx Triwing Bits, Reparatur",
    "title": "JOREST 152 in 1 Feinmechaniker Schraubendreher Set",
-   "grad": 0,
+   "grad": 108,
    "price": 24.64,
    "cat": "Garten & Baumarkt",
    "hints": [],
-   "pub": 1798761479.0,
-   "quelle": "https://www.mydealz.de/deals/prime-jorest-152-in-1-feinmechaniker-schraubendreher-set-weihnachtsgeschenke-fur-manner-mini-werkzeug-mit-torx-triwing-bits-reparatur-2904763?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=prime-jorest-152-in-1-feinmechaniker-schraubendreher-set-weihnachtsgeschenke-fur-manner-mini-werkzeug-mit-torx-triwing-bits-reparatur-2904763"
+   "pub": 1798803074.0,
+   "quelle": "https://www.mydealz.de/deals/prime-jorest-152-in-1-feinmechaniker-schraubendreher-set-weihnachtsgeschenke-fur-manner-mini-werkzeug-mit-torx-triwing-bits-reparatur-2904763?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=prime-jorest-152-in-1-feinmechaniker-schraubendreher-set-weihnachtsgeschenke-fur-manner-mini-werkzeug-mit-torx-triwing-bits-reparatur-2904763"
   },
   "2904779": {
    "id": "2904779",
@@ -2579,9 +2467,9 @@
   },
   "2887769": {
    "id": "2887769",
-   "raw": "444° - New Era Herren Cap League Essential 940 Neyyan - schwarz / beige / pink - [ Prime ]",
+   "raw": "468° - New Era Herren Cap League Essential 940 Neyyan - schwarz / beige / pink - [ Prime ]",
    "title": "New Era Herren Cap League Essential 940 Neyyan",
-   "grad": 444,
+   "grad": 468,
    "price": 12.99,
    "cat": "Mode",
    "hints": [],
@@ -2614,22 +2502,22 @@
   },
   "2904816": {
    "id": "2904816",
-   "raw": "RUF Gelatine Pulver, Speise-Gelatine 220 Bloom für 1,5 Liter Flüssigkeit (Prime Spar-Abo)",
+   "raw": "109° - RUF Gelatine Pulver, Speise-Gelatine 220 Bloom für 1,5 Liter Flüssigkeit (Prime Spar-Abo)",
    "title": "RUF Gelatine Pulver",
-   "grad": 0,
+   "grad": 109,
    "price": 0.49,
    "cat": "Haushalt",
    "hints": [
     "nur im Spar-Abo"
    ],
-   "pub": 1798790400.0,
-   "quelle": "https://www.mydealz.de/deals/ruf-gelatine-pulver-speise-gelatine-220-bloom-fur-15-liter-flussigkeit-prime-spar-abo-2904816?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ruf-gelatine-pulver-speise-gelatine-220-bloom-fur-15-liter-flussigkeit-prime-spar-abo-2904816"
+   "pub": 1798812571.0,
+   "quelle": "https://www.mydealz.de/deals/ruf-gelatine-pulver-speise-gelatine-220-bloom-fur-15-liter-flussigkeit-prime-spar-abo-2904816?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ruf-gelatine-pulver-speise-gelatine-220-bloom-fur-15-liter-flussigkeit-prime-spar-abo-2904816"
   },
   "2880158": {
    "id": "2880158",
-   "raw": "268° - Game of Thrones - Die komplette Serie - 4K Blu-ray - deutscher Ton @ Amazon France",
+   "raw": "367° - Game of Thrones - Die komplette Serie - 4K Blu-ray - deutscher Ton @ Amazon France",
    "title": "Game of Thrones",
-   "grad": 268,
+   "grad": 367,
    "price": 139.76,
    "cat": "Sport & Freizeit",
    "hints": [],
@@ -2660,14 +2548,14 @@
   },
   "2904839": {
    "id": "2904839",
-   "raw": "Stanley Kubrick Collection - 4 Filme auf 4K Blu-ray - dt. Ton - 2001, Full Metal Jacket, Shining, Uhrwerk Orange @ Amazon France",
+   "raw": "131° - Stanley Kubrick Collection - 4 Filme auf 4K Blu-ray - dt. Ton - 2001, Full Metal Jacket, Shining, Uhrwerk Orange @ Amazon France",
    "title": "Stanley Kubrick Collection",
-   "grad": 0,
+   "grad": 131,
    "price": 39.56,
    "cat": "Sport & Freizeit",
    "hints": [],
-   "pub": 1798792572.0,
-   "quelle": "https://www.mydealz.de/deals/stanley-kubrick-collection-4-filme-auf-4k-blu-ray-dt-ton-2001-full-metal-jacket-shining-uhrwerk-orange-at-amazon-france-2904839?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=stanley-kubrick-collection-4-filme-auf-4k-blu-ray-dt-ton-2001-full-metal-jacket-shining-uhrwerk-orange-at-amazon-france-2904839"
+   "pub": 1798805782.0,
+   "quelle": "https://www.mydealz.de/deals/stanley-kubrick-collection-4-filme-auf-4k-blu-ray-dt-ton-2001-full-metal-jacket-shining-uhrwerk-orange-at-amazon-france-2904839?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=stanley-kubrick-collection-4-filme-auf-4k-blu-ray-dt-ton-2001-full-metal-jacket-shining-uhrwerk-orange-at-amazon-france-2904839"
   },
   "2904862": {
    "id": "2904862",
@@ -2682,14 +2570,14 @@
   },
   "2904856": {
    "id": "2904856",
-   "raw": "Blukar Taschenlampe LED Mini 7,0 Watt 1800 mAh EDC Torch mit Magnetbasis & Clip 5 Lichtmodi, Memory Function, Wasserdicht - Prime",
+   "raw": "174° - Blukar Taschenlampe LED Mini 7,0 Watt 1800 mAh EDC Torch mit Magnetbasis & Clip 5 Lichtmodi, Memory Function, Wasserdicht - Prime",
    "title": "Blukar Taschenlampe LED Mini 7",
-   "grad": 0,
+   "grad": 174,
    "price": 9.99,
    "cat": "Sport & Freizeit",
    "hints": [],
-   "pub": 1798794347.0,
-   "quelle": "https://www.mydealz.de/deals/blukar-taschenlampe-led-mini-70-watt-1800-mah-edc-torch-mit-magnetbasis-clip-5-lichtmodi-memory-function-wasserdicht-2904856?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=blukar-taschenlampe-led-mini-70-watt-1800-mah-edc-torch-mit-magnetbasis-clip-5-lichtmodi-memory-function-wasserdicht-2904856"
+   "pub": 1798800554.0,
+   "quelle": "https://www.mydealz.de/deals/blukar-taschenlampe-led-mini-70-watt-1800-mah-edc-torch-mit-magnetbasis-clip-5-lichtmodi-memory-function-wasserdicht-2904856?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=blukar-taschenlampe-led-mini-70-watt-1800-mah-edc-torch-mit-magnetbasis-clip-5-lichtmodi-memory-function-wasserdicht-2904856"
   },
   "2904852": {
    "id": "2904852",
@@ -2701,6 +2589,384 @@
    "hints": [],
    "pub": 1798793860.0,
    "quelle": "https://www.mydealz.de/deals/tosy-picture-cube-6-in-1-magnetisches-bilderpuzzle-5-motive-zur-auswahl-48-blocke-fur-949-eur-80-blocke-fur-1187-eur-prime-2904852?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=tosy-picture-cube-6-in-1-magnetisches-bilderpuzzle-5-motive-zur-auswahl-48-blocke-fur-949-eur-80-blocke-fur-1187-eur-prime-2904852"
+  },
+  "2865725": {
+   "id": "2865725",
+   "raw": "559° - TRS Knoblauchpulver - 100% Reiner Knoblauch Gemahlen, 100 g (Spar-Abo mögl Prime/joybuy)",
+   "title": "TRS Knoblauchpulver 100% Reiner Knoblauch Gemahlen",
+   "grad": 559,
+   "price": 1.42,
+   "cat": "Haushalt",
+   "hints": [
+    "nur im Spar-Abo"
+   ],
+   "pub": 1798795617.0,
+   "quelle": "https://www.mydealz.de/deals/trs-knoblauchpulver-100-reiner-knoblauch-gemahlen-100-g-spar-abo-mogl-primejoybuy-2865725?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=trs-knoblauchpulver-100-reiner-knoblauch-gemahlen-100-g-spar-abo-mogl-primejoybuy-2865725"
+  },
+  "2904871": {
+   "id": "2904871",
+   "raw": "212° - HARIBO - Maoam Cola Kracher - Kaubonbon - Dose mit 1,2 kg (Spar-Abo Prime)",
+   "title": "HARIBO Maoam Cola Kracher",
+   "grad": 212,
+   "price": 6.83,
+   "cat": "Haushalt",
+   "hints": [
+    "nur im Spar-Abo"
+   ],
+   "pub": 1798798985.0,
+   "quelle": "https://www.mydealz.de/deals/haribo-maoam-cola-kracher-kaubonbon-dose-mit-12-kg-spar-abo-prime-2904871?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=haribo-maoam-cola-kracher-kaubonbon-dose-mit-12-kg-spar-abo-prime-2904871"
+  },
+  "2904870": {
+   "id": "2904870",
+   "raw": "130° - LEGO Ideas 21372 - La Catrina | 1212 Klemmbausteine | ca. 43cm hoch | 5,2ct/Teil",
+   "title": "LEGO Ideas 21372",
+   "grad": 130,
+   "price": 62.87,
+   "cat": null,
+   "hints": [],
+   "pub": 1798805566.0,
+   "quelle": "https://www.mydealz.de/deals/lego-ideas-21372-la-catrina-1212-klemmbausteine-ca-43cm-hoch-52ctteil-2904870?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lego-ideas-21372-la-catrina-1212-klemmbausteine-ca-43cm-hoch-52ctteil-2904870"
+  },
+  "2904869": {
+   "id": "2904869",
+   "raw": "(Prime) Calvin Klein Damen Retro Runner Schuhe Größe 38",
+   "title": "Calvin Klein Damen Retro Runner Schuhe Größe 38",
+   "grad": 0,
+   "price": 20.9,
+   "cat": "Mode",
+   "hints": [],
+   "pub": 1798796360.0,
+   "quelle": "https://www.mydealz.de/deals/calvin-klein-damen-retro-runner-schuhe-grosse-38-2904869?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=calvin-klein-damen-retro-runner-schuhe-grosse-38-2904869"
+  },
+  "2904868": {
+   "id": "2904868",
+   "raw": "(Prime) JAKO Allround Trainingshose Herren Größe 36",
+   "title": "JAKO Allround Trainingshose Herren Größe 36",
+   "grad": 0,
+   "price": 8.19,
+   "cat": "Sport & Freizeit",
+   "hints": [],
+   "pub": 1798796184.0,
+   "quelle": "https://www.mydealz.de/deals/prime-jako-allround-trainingshose-herren-grosse-36-2904868?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=prime-jako-allround-trainingshose-herren-grosse-36-2904868"
+  },
+  "2904864": {
+   "id": "2904864",
+   "raw": "(Prime) Joseph Joseph Tota - Trio 90-Liter-Wäschesortierkorb mit Deckel, 3 herausnehmbare Wäschesäcke mit Griffen, Ecru Beige",
+   "title": "Joseph Joseph Tota",
+   "grad": 0,
+   "price": 93.0,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1798795758.0,
+   "quelle": "https://www.mydealz.de/deals/prime-joseph-joseph-tota-trio-90-liter-waschesortierkorb-mit-deckel-3-herausnehmbare-waschesacke-mit-griffen-ecru-beige-2904864?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=prime-joseph-joseph-tota-trio-90-liter-waschesortierkorb-mit-deckel-3-herausnehmbare-waschesacke-mit-griffen-ecru-beige-2904864"
+  },
+  "2903801": {
+   "id": "2903801",
+   "raw": "107° - Versprochen ist Versprochen (1996) - Blu-ray - Arnold Schwarzenegger | Prime",
+   "title": "Versprochen ist Versprochen",
+   "grad": 107,
+   "price": 8.07,
+   "cat": "Sport & Freizeit",
+   "hints": [],
+   "pub": 1798796566.0,
+   "quelle": "https://www.mydealz.de/deals/versprochen-ist-versprochen-1996-blu-ray-arnold-schwarzenegger-prime-2903801?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=versprochen-ist-versprochen-1996-blu-ray-arnold-schwarzenegger-prime-2903801"
+  },
+  "2904887": {
+   "id": "2904887",
+   "raw": "119° - The Dark Knight | Trilogie | inkl. Batman Begins, Dark Knight Rises | 4K Blu-ray | deutscher Ton | Amazon France | Dune 1 + 2 ~26,82€ (OV)",
+   "title": "The Dark Knight",
+   "grad": 119,
+   "price": 32.32,
+   "cat": "Sport & Freizeit",
+   "hints": [],
+   "pub": 1798803110.0,
+   "quelle": "https://www.mydealz.de/deals/the-dark-knight-trilogie-inkl-batman-begins-dark-knight-rises-4k-blu-ray-deutscher-ton-amazon-france-nolan-bale-2904887?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=the-dark-knight-trilogie-inkl-batman-begins-dark-knight-rises-4k-blu-ray-deutscher-ton-amazon-france-nolan-bale-2904887"
+  },
+  "2904885": {
+   "id": "2904885",
+   "raw": "150° - Bose QuietComfort Ultra (2. Gen.) Noise-Cancelling Kopfhörer (Farben Cherry Chocolate, Driftwood Sand und Olive Green)",
+   "title": "Bose QuietComfort Ultra",
+   "grad": 150,
+   "price": 264.69,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1798803597.0,
+   "quelle": "https://www.mydealz.de/deals/bose-quietcomfort-ultra-2-gen-noise-cancelling-kopfhorer-farben-cherry-chocolate-driftwood-sand-und-olive-green-2904885?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=bose-quietcomfort-ultra-2-gen-noise-cancelling-kopfhorer-farben-cherry-chocolate-driftwood-sand-und-olive-green-2904885"
+  },
+  "2904883": {
+   "id": "2904883",
+   "raw": "Mortal Kombat: Legacy Kollection - Nintendo Switch 2 ~30,34€ PRIME USK 18 / alternativ Amazon Spain PEGI ~28,63€",
+   "title": "Mortal Kombat: Legacy Kollection",
+   "grad": 0,
+   "price": 30.34,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1798797634.0,
+   "quelle": "https://www.mydealz.de/deals/mortal-kombat-legacy-kollection-nintendo-switch-2-3034eur-prime-usk-18-alternativ-amazon-spain-pegi-2863eur-2904883?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=mortal-kombat-legacy-kollection-nintendo-switch-2-3034eur-prime-usk-18-alternativ-amazon-spain-pegi-2863eur-2904883"
+  },
+  "2904881": {
+   "id": "2904881",
+   "raw": "147° - [Amazon] Xiaomi Redmi Note 17 Pro Max 5G (8+256 GB, Cloud Blush)",
+   "title": "Xiaomi Redmi Note 17 Pro Max 5G",
+   "grad": 147,
+   "price": 349.77,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1798805755.0,
+   "quelle": "https://www.mydealz.de/deals/amazon-xiaomi-redmi-note-17-pro-max-5g-8256-gb-cloud-blush-2904881?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=amazon-xiaomi-redmi-note-17-pro-max-5g-8256-gb-cloud-blush-2904881"
+  },
+  "2904906": {
+   "id": "2904906",
+   "raw": "Skechers Damen D'Lux Walker 3.0 Pure Flow Slip-In Turnschuhe (Natural, Gr. 36–40) (Prime)",
+   "title": "Skechers Damen D'Lux Walker 3.0 Pure Flow Slip-In Turnschuhe",
+   "grad": 0,
+   "price": 37.25,
+   "cat": "Mode",
+   "hints": [],
+   "pub": 1798799996.0,
+   "quelle": "https://www.mydealz.de/deals/skechers-damen-dlux-walker-30-pure-flow-slip-in-turnschuhe-natural-gr-36-40-prime-2904906?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=skechers-damen-dlux-walker-30-pure-flow-slip-in-turnschuhe-natural-gr-36-40-prime-2904906"
+  },
+  "2904901": {
+   "id": "2904901",
+   "raw": "168° - Mepal - Müslibecher Ellipse - 300 ml - Nordic sage Praktischer Joghurtbecher/Müsli to go - Unterteilung für Joghurt & Müsli (Prime/Galaxus)",
+   "title": "Mepal Müslibecher Ellipse",
+   "grad": 168,
+   "price": 9.89,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1798811693.0,
+   "quelle": "https://www.mydealz.de/deals/mepal-muslibecher-ellipse-300-ml-nordic-sage-praktischer-joghurtbechermusli-to-go-unterteilung-fur-joghurt-musli-primegalaxus-2904901?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=mepal-muslibecher-ellipse-300-ml-nordic-sage-praktischer-joghurtbechermusli-to-go-unterteilung-fur-joghurt-musli-primegalaxus-2904901"
+  },
+  "2904899": {
+   "id": "2904899",
+   "raw": "Sigg Total Color Trinkflasche (0,6 l, Anthrazit) - Prime",
+   "title": "Sigg Total Color Trinkflasche",
+   "grad": 0,
+   "price": 13.56,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1798799572.0,
+   "quelle": "https://www.mydealz.de/deals/sigg-total-color-trinkflasche-06-l-anthrazit-2904899?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sigg-total-color-trinkflasche-06-l-anthrazit-2904899"
+  },
+  "2904898": {
+   "id": "2904898",
+   "raw": "Mattel S.O.S. Affenalarm: Kinderspiel - Prime",
+   "title": "Mattel S.O.S. Affenalarm: Kinderspiel",
+   "grad": 0,
+   "price": 16.99,
+   "cat": null,
+   "hints": [],
+   "pub": 1798799185.0,
+   "quelle": "https://www.mydealz.de/deals/mattel-sos-affenalarm-kinderspiel-2904898?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=mattel-sos-affenalarm-kinderspiel-2904898"
+  },
+  "2904895": {
+   "id": "2904895",
+   "raw": "Kosmos The Gang Das kooperative Pokerspiel / Gesellschaftsspiel - Prime",
+   "title": "Kosmos The Gang Das kooperative Pokerspiel / Gesellschaftsspiel",
+   "grad": 0,
+   "price": 11.06,
+   "cat": null,
+   "hints": [],
+   "pub": 1798799142.0,
+   "quelle": "https://www.mydealz.de/deals/kosmos-the-gang-das-kooperative-pokerspiel-gesellschaftsspiel-at-amazon-prime-2904895?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kosmos-the-gang-das-kooperative-pokerspiel-gesellschaftsspiel-at-amazon-prime-2904895"
+  },
+  "2903878": {
+   "id": "2903878",
+   "raw": "112° - Fanttik S2 Pro Elektroschrauber-Set, 6 Nm, 7 Drehmomentstufen, 20 Bits, 90°-Winkeladapter, USB-C",
+   "title": "Fanttik S2 Pro Elektroschrauber-Set",
+   "grad": 112,
+   "price": 53.5,
+   "cat": "Garten & Baumarkt",
+   "hints": [],
+   "pub": 1798802185.0,
+   "quelle": "https://www.mydealz.de/deals/fanttik-s2-pro-elektroschrauber-set-6-nm-7-drehmomentstufen-20-bits-90-winkeladapter-usb-c-2903878?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=fanttik-s2-pro-elektroschrauber-set-6-nm-7-drehmomentstufen-20-bits-90-winkeladapter-usb-c-2903878"
+  },
+  "2903778": {
+   "id": "2903778",
+   "raw": "165° - INIU 30W USB C Ladegerät, Dual-Port GaN Schnellladegerät mit 1,5m 60W Kabel",
+   "title": "INIU 30W USB C Ladegerät",
+   "grad": 165,
+   "price": 7.96,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1798800880.0,
+   "quelle": "https://www.mydealz.de/deals/iniu-30w-usb-c-ladegerat-dual-port-gan-schnellladegerat-mit-15m-60w-kabel-2903778?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=iniu-30w-usb-c-ladegerat-dual-port-gan-schnellladegerat-mit-15m-60w-kabel-2903778"
+  },
+  "2904946": {
+   "id": "2904946",
+   "raw": "GOURMET Gold Feine Pastete mit Gemüse Katzenfutter (12 x 85 g) – 4 Sorten zur Auswahl (Prime)",
+   "title": "GOURMET Gold Feine Pastete mit Gemüse Katzenfutter",
+   "grad": 0,
+   "price": 5.13,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1798802414.0,
+   "quelle": "https://www.mydealz.de/deals/gourmet-gold-feine-pastete-mit-gemuse-katzenfutter-12-x-85-g-4-sorten-zur-auswahl-prime-2904946?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=gourmet-gold-feine-pastete-mit-gemuse-katzenfutter-12-x-85-g-4-sorten-zur-auswahl-prime-2904946"
+  },
+  "2904968": {
+   "id": "2904968",
+   "raw": "STABILO point 88 Fineliner 40er Pack (40 verschiedene Farben, 0,4 mm) (Prime)",
+   "title": "STABILO point 88 Fineliner 40er Pack",
+   "grad": 0,
+   "price": 23.56,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1798803581.0,
+   "quelle": "https://www.mydealz.de/deals/stabilo-point-88-fineliner-40er-pack-40-verschiedene-farben-04-mm-prime-2904968?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=stabilo-point-88-fineliner-40er-pack-40-verschiedene-farben-04-mm-prime-2904968"
+  },
+  "2905017": {
+   "id": "2905017",
+   "raw": "Hitster Schlager Party – Partyspiel für Erwachsene mit 300+ Hits, ab 16+ Musikspiel zum Scannen & Erinnern PRIME",
+   "title": "Hitster Schlager Party",
+   "grad": 0,
+   "price": 14.99,
+   "cat": null,
+   "hints": [],
+   "pub": 1798806150.0,
+   "quelle": "https://www.mydealz.de/deals/hitster-schlager-party-partyspiel-fur-erwachsene-mit-300-hits-ab-16-musikspiel-zum-scannen-erinnern-prime-2905017?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=hitster-schlager-party-partyspiel-fur-erwachsene-mit-300-hits-ab-16-musikspiel-zum-scannen-erinnern-prime-2905017"
+  },
+  "2905013": {
+   "id": "2905013",
+   "raw": "Calvin Klein Herren Umhängetasche Bold Camera Bag Elegant, Blau (Blue Nights) (Prime)",
+   "title": "Calvin Klein Herren Umhängetasche Bold Camera Bag Elegant",
+   "grad": 0,
+   "price": 28.04,
+   "cat": "Mode",
+   "hints": [],
+   "pub": 1798805787.0,
+   "quelle": "https://www.mydealz.de/deals/calvin-klein-herren-umhangetasche-bold-camera-bag-elegant-blau-blue-nights-prime-2905013?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=calvin-klein-herren-umhangetasche-bold-camera-bag-elegant-blau-blue-nights-prime-2905013"
+  },
+  "2904999": {
+   "id": "2904999",
+   "raw": "HORI Plüschtasche (Kirby) Tragetasche für Nintendo Switch 2 in Kirby Form - Offiziell Nintendo Lizenziert Amazon Prime myMediaMarkt",
+   "title": "HORI Plüschtasche",
+   "grad": 0,
+   "price": 33.61,
+   "cat": "Gaming",
+   "hints": [],
+   "pub": 1798805366.0,
+   "quelle": "https://www.mydealz.de/deals/hori-pluschtasche-kirby-tragetasche-fur-nintendo-switch-2-in-kirby-form-offiziell-nintendo-lizenziert-amazon-prime-mymediamarkt-2904999?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=hori-pluschtasche-kirby-tragetasche-fur-nintendo-switch-2-in-kirby-form-offiziell-nintendo-lizenziert-amazon-prime-mymediamarkt-2904999"
+  },
+  "2905043": {
+   "id": "2905043",
+   "raw": "131° - I Loved You First: A Spicy Small Town Single Dad Second Chance Romance / Gratis Ebook / Amazon Kindle / 4,4* > 5.300 Bewertungen",
+   "title": "I Loved You First: A Spicy Small Town Single Dad Second Chance Romance",
+   "grad": 131,
+   "price": null,
+   "cat": "Sport & Freizeit",
+   "hints": [],
+   "pub": 1798814393.0,
+   "quelle": "https://www.mydealz.de/deals/i-loved-you-first-a-spicy-small-town-single-dad-second-chance-romance-gratis-ebook-amazon-kindle-44-5300-bewertungen-2905043?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=i-loved-you-first-a-spicy-small-town-single-dad-second-chance-romance-gratis-ebook-amazon-kindle-44-5300-bewertungen-2905043"
+  },
+  "2905040": {
+   "id": "2905040",
+   "raw": "161° - Barely a Bride / Gratis Ebook / Amazon Kindle / 4,3* > 7.300 Bewertungen",
+   "title": "Barely a Bride / Gratis Ebook / Kindle / 4",
+   "grad": 161,
+   "price": null,
+   "cat": "Sport & Freizeit",
+   "hints": [],
+   "pub": 1798811281.0,
+   "quelle": "https://www.mydealz.de/deals/barely-a-bride-gratis-ebook-amazon-kindle-43-7300-bewertungen-2905040?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=barely-a-bride-gratis-ebook-amazon-kindle-43-7300-bewertungen-2905040"
+  },
+  "2905036": {
+   "id": "2905036",
+   "raw": "[Amazon Prime] Pet Shop Boys - A Man From The Future - Vinyl LP",
+   "title": "Pet Shop Boys",
+   "grad": 0,
+   "price": 16.53,
+   "cat": "Sport & Freizeit",
+   "hints": [],
+   "pub": 1798807224.0,
+   "quelle": "https://www.mydealz.de/deals/amazon-prime-pet-shop-boys-a-man-from-the-future-vinyl-lp-2905036?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=amazon-prime-pet-shop-boys-a-man-from-the-future-vinyl-lp-2905036"
+  },
+  "2905080": {
+   "id": "2905080",
+   "raw": "Amazon Prime/Mediamarkt lokal LEITZ IQ Home P-4 Aktenvernichter, Weiß",
+   "title": "Mediamarkt lokal LEITZ IQ Home P-4 Aktenvernichter",
+   "grad": 0,
+   "price": 31.08,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1798809792.0,
+   "quelle": "https://www.mydealz.de/deals/amazonmediamarkt-lokal-leitz-iq-home-p-4-aktenvernichter-weiss-2905080?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=amazonmediamarkt-lokal-leitz-iq-home-p-4-aktenvernichter-weiss-2905080"
+  },
+  "2905072": {
+   "id": "2905072",
+   "raw": "153° - [Amazon Prime] TFA Dostmann Digitales Mini, Hygrometer, Feuchtigkeit & Temperatur, zur Raumklimakontrolle, inkl Batterie",
+   "title": "TFA Dostmann Digitales Mini",
+   "grad": 153,
+   "price": 3.99,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1798812302.0,
+   "quelle": "https://www.mydealz.de/deals/amazon-prime-tfa-dostmann-digitales-mini-hygrometer-feuchtigkeit-temperatur-zur-raumklimakontrolle-inkl-batterie-2905072?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=amazon-prime-tfa-dostmann-digitales-mini-hygrometer-feuchtigkeit-temperatur-zur-raumklimakontrolle-inkl-batterie-2905072"
+  },
+  "2905087": {
+   "id": "2905087",
+   "raw": "GIGABYTE B850M DS3H Mainboard (AM5, mATX, DDR5) - PCIe 5.0 x16 & M.2, 2.5GbE LAN, 8+2+2 VRM, Q-Flash Plus",
+   "title": "GIGABYTE B850M DS3H Mainboard",
+   "grad": 0,
+   "price": 102.69,
+   "cat": "Technik",
+   "hints": [],
+   "pub": 1798810636.0,
+   "quelle": "https://www.mydealz.de/deals/gigabyte-b850m-ds3h-mainboard-am5-matx-ddr5-pcie-50-x16-m2-25gbe-lan-822-vrm-q-flash-plus-2905087?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=gigabyte-b850m-ds3h-mainboard-am5-matx-ddr5-pcie-50-x16-m2-25gbe-lan-822-vrm-q-flash-plus-2905087"
+  },
+  "2905120": {
+   "id": "2905120",
+   "raw": "Dream Reach 3 St. Axt mit Carbon-Holzgriff, hochwertig & robust, carbonisierter Holzgriff, für Camping & Wandern, Gartengeräte PRIME",
+   "title": "Dream Reach 3 St. Axt mit Carbon-Holzgriff",
+   "grad": 0,
+   "price": 17.09,
+   "cat": "Garten & Baumarkt",
+   "hints": [],
+   "pub": 1798813078.0,
+   "quelle": "https://www.mydealz.de/deals/dream-reach-3-st-axt-mit-carbon-holzgriff-hochwertig-robust-carbonisierter-holzgriff-fur-camping-wandern-gartengerate-prime-2905120?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=dream-reach-3-st-axt-mit-carbon-holzgriff-hochwertig-robust-carbonisierter-holzgriff-fur-camping-wandern-gartengerate-prime-2905120"
+  },
+  "2905112": {
+   "id": "2905112",
+   "raw": "AIDEA Mikrofasertücher, streifenfrei, 10 Stück, Blau,30 x 30 cm Allzweck-Mikrofasertücher, Wiederverwendbare PRIME",
+   "title": "AIDEA Mikrofasertücher",
+   "grad": 0,
+   "price": 5.0,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1798812153.0,
+   "quelle": "https://www.mydealz.de/deals/aidea-mikrofasertucher-streifenfrei-10-stuck-blau30-x-30-cm-allzweck-mikrofasertucher-wiederverwendbare-prime-2905112?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=aidea-mikrofasertucher-streifenfrei-10-stuck-blau30-x-30-cm-allzweck-mikrofasertucher-wiederverwendbare-prime-2905112"
+  },
+  "2905104": {
+   "id": "2905104",
+   "raw": "Wmcaps Mütze mit LED Licht und Ohrenklappen, gefüttert, Type-C, mit LED Stirnlampe, wiederaufladbar, Innenfutter – für Angeln, Jagd PRIME",
+   "title": "Wmcaps Mütze mit LED Licht und Ohrenklappen",
+   "grad": 0,
+   "price": 7.99,
+   "cat": "Mode",
+   "hints": [],
+   "pub": 1798811954.0,
+   "quelle": "https://www.mydealz.de/deals/wmcaps-mutze-mit-led-licht-und-ohrenklappen-gefuttert-type-c-mit-led-stirnlampe-wiederaufladbar-innenfutter-fur-angeln-jagd-prime-2905104?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=wmcaps-mutze-mit-led-licht-und-ohrenklappen-gefuttert-type-c-mit-led-stirnlampe-wiederaufladbar-innenfutter-fur-angeln-jagd-prime-2905104"
+  },
+  "2905106": {
+   "id": "2905106",
+   "raw": "RED Dragon Darts – Luke Humphries 'Coolhand' TX1, 22g, 90% Tungsten (Prime)",
+   "title": "RED Dragon Darts",
+   "grad": 0,
+   "price": 37.9,
+   "cat": "Sport & Freizeit",
+   "hints": [],
+   "pub": 1798811829.0,
+   "quelle": "https://www.mydealz.de/deals/red-dragon-darts-luke-humphries-coolhand-tx1-22g-90-tungsten-prime-2905106?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=red-dragon-darts-luke-humphries-coolhand-tx1-22g-90-tungsten-prime-2905106"
+  },
+  "2905132": {
+   "id": "2905132",
+   "raw": "Lachs für die Katz Tranquille Trockenfutter (Amazon Prime)",
+   "title": "Lachs für die Katz Tranquille Trockenfutter",
+   "grad": 0,
+   "price": 14.46,
+   "cat": "Haushalt",
+   "hints": [],
+   "pub": 1798814045.0,
+   "quelle": "https://www.mydealz.de/deals/lachs-fur-die-katze-amazon-prime-2905132?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lachs-fur-die-katze-amazon-prime-2905132"
   }
  }
 }
